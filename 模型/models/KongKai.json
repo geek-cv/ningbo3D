@@ -1,0 +1,44 @@
+{
+  "id": "7dfe53b7",
+  "name": "KongKai",
+  "boundingBox": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.05,
+      0.06,
+      0.03
+    ]
+  },
+  "description": "",
+  "stateAspects": [
+    {
+      "aspectName": "默认",
+      "affectingProperties": [
+        "COLOR"
+      ],
+      "stateValues": [],
+      "textStateSetting": {
+        "targetPartName": "",
+        "pivotPosition": [
+          0,
+          0,
+          0
+        ],
+        "fontSize": 0.2,
+        "fontColor": [
+          255,
+          255,
+          255
+        ],
+        "fontWeight": "REGULAR"
+      }
+    }
+  ],
+  "categories": {
+    "默认标签组": "长沙2_信号设备室"
+  }
+}

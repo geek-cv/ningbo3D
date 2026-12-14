@@ -1,0 +1,43 @@
+{
+  "id": "4f5a3312",
+  "name": "Ditie_YingDaQi",
+  "categories": {
+    "默认标签组": "线路设备"
+  },
+  "boundingBox": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.36,
+      0.09,
+      0.73
+    ]
+  },
+  "description": "",
+  "stateAspects": [
+    {
+      "aspectName": "默认",
+      "affectingProperties": [
+        "COLOR"
+      ],
+      "stateValues": [],
+      "textStateSetting": {
+        "pivotPosition": [
+          0,
+          0,
+          0
+        ],
+        "fontSize": 0.2,
+        "fontColor": [
+          255,
+          255,
+          255
+        ],
+        "fontWeight": "REGULAR"
+      }
+    }
+  ]
+}

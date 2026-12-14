@@ -1,0 +1,673 @@
+{
+  "id": "8644cdc0",
+  "name": "Train_Door_Left",
+  "categories": {
+    "默认标签组": "列车"
+  },
+  "boundingBox": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      65.36,
+      2.06,
+      0.32
+    ]
+  },
+  "description": "",
+  "stateAspects": [
+    {
+      "aspectName": "默认",
+      "affectingProperties": [
+        "POSITION"
+      ],
+      "stateValues": [
+        {
+          "name": "关",
+          "partSettings": [
+            {
+              "targetPartName": "网格015",
+              "color": [
+                24,
+                24,
+                24
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格015_1",
+              "color": [
+                0,
+                0,
+                0
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格015_2",
+              "color": [
+                213,
+                213,
+                213
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格015_3",
+              "color": [
+                231,
+                231,
+                231
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格015_4",
+              "color": [
+                206,
+                91,
+                121
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格015_5",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格015_6",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格016",
+              "color": [
+                24,
+                24,
+                24
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格016_1",
+              "color": [
+                0,
+                0,
+                0
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格016_2",
+              "color": [
+                213,
+                213,
+                213
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格016_3",
+              "color": [
+                231,
+                231,
+                231
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格016_4",
+              "color": [
+                206,
+                91,
+                121
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格016_5",
+              "color": [
+                128,
+                128,
+                128
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格016_6",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格016_7",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格016_8",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            }
+          ]
+        },
+        {
+          "name": "开",
+          "partSettings": [
+            {
+              "targetPartName": "网格015",
+              "color": [
+                24,
+                24,
+                24
+              ],
+              "position": [
+                65,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格015_1",
+              "color": [
+                0,
+                0,
+                0
+              ],
+              "position": [
+                65,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格015_2",
+              "color": [
+                213,
+                213,
+                213
+              ],
+              "position": [
+                65,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格015_3",
+              "color": [
+                231,
+                231,
+                231
+              ],
+              "position": [
+                65,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格015_4",
+              "color": [
+                206,
+                91,
+                121
+              ],
+              "position": [
+                65,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格015_5",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                65,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格015_6",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                65,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格016",
+              "color": [
+                24,
+                24,
+                24
+              ],
+              "position": [
+                -65,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格016_1",
+              "color": [
+                0,
+                0,
+                0
+              ],
+              "position": [
+                -65,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格016_2",
+              "color": [
+                213,
+                213,
+                213
+              ],
+              "position": [
+                -65,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格016_3",
+              "color": [
+                231,
+                231,
+                231
+              ],
+              "position": [
+                -65,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格016_4",
+              "color": [
+                206,
+                91,
+                121
+              ],
+              "position": [
+                -65,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格016_5",
+              "color": [
+                128,
+                128,
+                128
+              ],
+              "position": [
+                -65,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格016_6",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                -65,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格016_7",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                -65,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格016_8",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                -65,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            }
+          ]
+        }
+      ],
+      "textStateSetting": {
+        "pivotPosition": [
+          0,
+          0,
+          0
+        ],
+        "fontSize": 0.2,
+        "fontColor": [
+          255,
+          255,
+          255
+        ],
+        "fontWeight": "REGULAR",
+        "defaultContent": "状态文字",
+        "textAlign": "center",
+        "verticalAlign": "center",
+        "areaSize": [
+          1,
+          0.5
+        ],
+        "padding": [
+          0.05,
+          0.05
+        ]
+      }
+    }
+  ]
+}

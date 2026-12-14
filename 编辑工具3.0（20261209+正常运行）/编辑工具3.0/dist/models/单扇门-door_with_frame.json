@@ -1,0 +1,92 @@
+{
+  "id": "15312a91",
+  "name": "单扇门-door_with_frame",
+  "tags": [],
+  "boundingBox": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.97,
+      2.06,
+      0.26
+    ]
+  },
+  "description": "",
+  "stateAspects": [
+    {
+      "aspectName": "开关",
+      "affectingProperties": [
+        "COLOR",
+        "ROTATION"
+      ],
+      "stateValues": [
+        {
+          "name": "关",
+          "partSettings": [
+            {
+              "targetPartName": "Plane004",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                -0.4351344108581543,
+                0.2489614337682724,
+                0.10139723122119904
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "开",
+          "partSettings": [
+            {
+              "targetPartName": "Plane004",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                -0.4351344108581543,
+                0.2489614337682724,
+                0.10139723122119904
+              ],
+              "rotation": [
+                0,
+                -90,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "textStateSetting": {
+        "pivotPosition": [
+          0,
+          0,
+          0
+        ],
+        "fontSize": 0.2,
+        "fontColor": [
+          255,
+          255,
+          255
+        ],
+        "fontWeight": "REGULAR"
+      }
+    }
+  ],
+  "categories": {
+    "默认标签组": "测试"
+  }
+}

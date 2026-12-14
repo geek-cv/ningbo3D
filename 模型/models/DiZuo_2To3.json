@@ -1,0 +1,56 @@
+{
+  "id": "fab4def7",
+  "name": "DiZuo_2To3",
+  "categories": {
+    "默认标签组": "轨道"
+  },
+  "boundingBox": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      69.81,
+      6.94,
+      40.32
+    ]
+  },
+  "description": "",
+  "stateAspects": [
+    {
+      "aspectName": "默认",
+      "dataPropName": "",
+      "affectingProperties": [
+        "COLOR"
+      ],
+      "stateValues": [],
+      "textStateSetting": {
+        "pivotPosition": [
+          0,
+          0,
+          0
+        ],
+        "fontSize": 0.2,
+        "fontColor": [
+          255,
+          255,
+          255
+        ],
+        "fontWeight": "REGULAR",
+        "defaultContent": "状态文字",
+        "textAlign": "center",
+        "verticalAlign": "center",
+        "areaSize": [
+          1,
+          0.5
+        ],
+        "padding": [
+          0.05,
+          0.05
+        ],
+        "backgroundUrl": ""
+      }
+    }
+  ]
+}

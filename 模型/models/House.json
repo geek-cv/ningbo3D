@@ -1,0 +1,44 @@
+{
+  "id": "24a46676",
+  "name": "House",
+  "categories": {
+    "默认标签组": "房子"
+  },
+  "boundingBox": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      12.32,
+      3.21,
+      7.79
+    ]
+  },
+  "description": "",
+  "stateAspects": [
+    {
+      "aspectName": "默认",
+      "affectingProperties": [
+        "COLOR"
+      ],
+      "stateValues": [],
+      "textStateSetting": {
+        "targetPartName": "",
+        "pivotPosition": [
+          0,
+          0,
+          0
+        ],
+        "fontSize": 0.2,
+        "fontColor": [
+          255,
+          255,
+          255
+        ],
+        "fontWeight": "REGULAR"
+      }
+    }
+  ]
+}

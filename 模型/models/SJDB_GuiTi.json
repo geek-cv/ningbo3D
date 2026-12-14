@@ -1,0 +1,611 @@
+{
+  "id": "68dff62b",
+  "name": "SJDB_GuiTi",
+  "categories": {
+    "默认标签组": "宁8_信号设备室",
+    "机柜类型": "三级等保"
+  },
+  "boundingBox": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.6,
+      2.3,
+      1.06
+    ]
+  },
+  "description": "",
+  "stateAspects": [
+    {
+      "aspectName": "开关",
+      "dataPropName": "",
+      "affectingProperties": [
+        "ROTATION"
+      ],
+      "stateValues": [
+        {
+          "name": "关",
+          "dataPropValue": "",
+          "partSettings": [
+            {
+              "targetPartName": "qianmen_网格011",
+              "color": [
+                61,
+                61,
+                55
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "qianmen_网格011_1",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "houmen_网格012",
+              "color": [
+                61,
+                61,
+                55
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "houmen_网格012_1",
+              "color": [
+                61,
+                61,
+                55
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格013",
+              "color": [
+                61,
+                61,
+                55
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格013_1",
+              "color": [
+                61,
+                61,
+                55
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格013_2",
+              "color": [
+                61,
+                61,
+                55
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            }
+          ]
+        },
+        {
+          "name": "开",
+          "dataPropValue": "",
+          "partSettings": [
+            {
+              "targetPartName": "qianmen_网格011",
+              "color": [
+                61,
+                61,
+                55
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                -90
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "qianmen_网格011_1",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                -90
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "houmen_网格012",
+              "color": [
+                61,
+                61,
+                55
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "houmen_网格012_1",
+              "color": [
+                61,
+                61,
+                55
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格013",
+              "color": [
+                61,
+                61,
+                55
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格013_1",
+              "color": [
+                61,
+                61,
+                55
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格013_2",
+              "color": [
+                61,
+                61,
+                55
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            }
+          ]
+        }
+      ],
+      "textStateSetting": {
+        "pivotPosition": [
+          0,
+          0,
+          0
+        ],
+        "fontSize": 0.2,
+        "fontColor": [
+          255,
+          255,
+          255
+        ],
+        "fontWeight": "REGULAR",
+        "defaultContent": "状态文字",
+        "textAlign": "center",
+        "verticalAlign": "center",
+        "areaSize": [
+          1,
+          0.5
+        ],
+        "padding": [
+          0.05,
+          0.05
+        ],
+        "backgroundUrl": ""
+      }
+    },
+    {
+      "aspectName": "颜色",
+      "dataPropName": "",
+      "affectingProperties": [
+        "COLOR"
+      ],
+      "stateValues": [
+        {
+          "name": "蓝",
+          "dataPropValue": "",
+          "partSettings": [
+            {
+              "targetPartName": "qianmen_网格011",
+              "color": [
+                34,
+                64,
+                160
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "qianmen_网格011_1",
+              "color": [
+                34,
+                64,
+                160
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "houmen_网格012",
+              "color": [
+                34,
+                64,
+                160
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格013",
+              "color": [
+                34,
+                64,
+                160
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格013_1",
+              "color": [
+                34,
+                64,
+                160
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格013_2",
+              "color": [
+                34,
+                64,
+                160
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            }
+          ]
+        },
+        {
+          "name": "黑",
+          "dataPropValue": "",
+          "partSettings": [
+            {
+              "targetPartName": "qianmen_网格011",
+              "color": [
+                0,
+                0,
+                0
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "qianmen_网格011_1",
+              "color": [
+                0,
+                0,
+                0
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "houmen_网格012",
+              "color": [
+                0,
+                0,
+                0
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格013",
+              "color": [
+                0,
+                0,
+                0
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格013_1",
+              "color": [
+                0,
+                0,
+                0
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格013_2",
+              "color": [
+                0,
+                0,
+                0
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            }
+          ]
+        }
+      ],
+      "textStateSetting": {
+        "pivotPosition": [
+          0,
+          0.5,
+          0
+        ],
+        "fontSize": 0.1,
+        "fontColor": [
+          255,
+          255,
+          255
+        ],
+        "fontWeight": "REGULAR",
+        "defaultContent": "状态文字",
+        "textAlign": "center",
+        "verticalAlign": "center",
+        "areaSize": [
+          1,
+          0.5
+        ],
+        "padding": [
+          0.05,
+          0.05
+        ],
+        "backgroundUrl": ""
+      }
+    }
+  ]
+}

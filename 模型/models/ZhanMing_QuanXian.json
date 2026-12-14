@@ -1,0 +1,305 @@
+{
+  "id": "a85ff761",
+  "name": "ZhanMing_QuanXian",
+  "categories": {
+    "默认标签组": "车站"
+  },
+  "boundingBox": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.14,
+      0.45,
+      0
+    ]
+  },
+  "description": "",
+  "stateAspects": [
+    {
+      "aspectName": "文字内容下",
+      "affectingProperties": [
+        "TEXT"
+      ],
+      "stateValues": [],
+      "textStateSetting": {
+        "pivotPosition": [
+          0,
+          0.16,
+          0
+        ],
+        "fontSize": 0.03,
+        "fontColor": [
+          0,
+          0,
+          0
+        ],
+        "fontWeight": "REGULAR",
+        "defaultContent": "下",
+        "textAlign": "center",
+        "verticalAlign": "center",
+        "areaSize": [
+          0.2,
+          0.1
+        ],
+        "padding": [
+          0.01,
+          0.01
+        ]
+      }
+    },
+    {
+      "aspectName": "选择模型",
+      "affectingProperties": [
+        "VISIBLE"
+      ],
+      "stateValues": [
+        {
+          "name": "结束",
+          "partSettings": [
+            {
+              "targetPartName": "XianLu_QuanXian_end",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                -0.257075876,
+                0.226750135,
+                -0.001500206
+              ],
+              "rotation": [
+                90,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "XianLu_QuanXian_Start",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                1.62124635e-7,
+                -1.90734859e-8,
+                0
+              ],
+              "rotation": [
+                90,
+                0,
+                0
+              ],
+              "visible": false
+            },
+            {
+              "targetPartName": "XianLu_QuanXian_Middle",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                -0.154245526,
+                0.226750135,
+                -0.001500206
+              ],
+              "rotation": [
+                90,
+                0,
+                0
+              ],
+              "visible": false
+            }
+          ]
+        },
+        {
+          "name": "中间",
+          "partSettings": [
+            {
+              "targetPartName": "XianLu_QuanXian_Middle",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                -0.154245526,
+                0.226750135,
+                -0.001500206
+              ],
+              "rotation": [
+                90,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "XianLu_QuanXian_end",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                -0.257075876,
+                0.226750135,
+                -0.001500206
+              ],
+              "rotation": [
+                90,
+                0,
+                0
+              ],
+              "visible": false
+            },
+            {
+              "targetPartName": "XianLu_QuanXian_Start",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                1.62124635e-7,
+                -1.90734859e-8,
+                0
+              ],
+              "rotation": [
+                90,
+                0,
+                0
+              ],
+              "visible": false
+            }
+          ]
+        },
+        {
+          "name": "开始",
+          "partSettings": [
+            {
+              "targetPartName": "XianLu_QuanXian_Start",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                1.62124635e-7,
+                -1.90734859e-8,
+                0
+              ],
+              "rotation": [
+                90,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "XianLu_QuanXian_end",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                -0.257075876,
+                0.226750135,
+                -0.001500206
+              ],
+              "rotation": [
+                90,
+                0,
+                0
+              ],
+              "visible": false
+            },
+            {
+              "targetPartName": "XianLu_QuanXian_Middle",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                -0.154245526,
+                0.226750135,
+                -0.001500206
+              ],
+              "rotation": [
+                90,
+                0,
+                0
+              ],
+              "visible": false
+            }
+          ]
+        }
+      ],
+      "textStateSetting": {
+        "pivotPosition": [
+          0,
+          0.5,
+          0
+        ],
+        "fontSize": 0.1,
+        "fontColor": [
+          255,
+          255,
+          255
+        ],
+        "fontWeight": "REGULAR",
+        "defaultContent": "状态文字",
+        "textAlign": "center",
+        "verticalAlign": "center",
+        "areaSize": [
+          1,
+          0.5
+        ],
+        "padding": [
+          0.05,
+          0.05
+        ]
+      }
+    },
+    {
+      "aspectName": "文字内容上",
+      "affectingProperties": [
+        "TEXT"
+      ],
+      "stateValues": [],
+      "textStateSetting": {
+        "pivotPosition": [
+          0,
+          0.3,
+          0
+        ],
+        "fontSize": 0.03,
+        "fontColor": [
+          0,
+          0,
+          0
+        ],
+        "fontWeight": "REGULAR",
+        "defaultContent": "上",
+        "textAlign": "center",
+        "verticalAlign": "center",
+        "areaSize": [
+          0.2,
+          0.1
+        ],
+        "padding": [
+          0.01,
+          0.01
+        ]
+      }
+    }
+  ]
+}

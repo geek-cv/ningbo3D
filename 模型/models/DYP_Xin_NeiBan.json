@@ -1,0 +1,83 @@
+{
+  "id": "0bf529aa",
+  "name": "DYP_Xin_NeiBan",
+  "categories": {
+    "默认标签组": "宁8_信号设备室",
+    "机柜类型": "DYP"
+  },
+  "boundingBox": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.17,
+      0.07,
+      0.01
+    ]
+  },
+  "description": "",
+  "stateAspects": [
+    {
+      "aspectName": "默认",
+      "dataPropName": "",
+      "affectingProperties": [
+        "TEXT"
+      ],
+      "stateValues": [
+        {
+          "name": "状态1",
+          "dataPropValue": "",
+          "partSettings": [
+            {
+              "targetPartName": "DYP_NeiBan",
+              "color": [
+                176,
+                176,
+                176
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                90,
+                0,
+                0
+              ],
+              "visible": true
+            }
+          ]
+        }
+      ],
+      "textStateSetting": {
+        "pivotPosition": [
+          0.086,
+          0.035,
+          0
+        ],
+        "fontSize": 0.018,
+        "fontColor": [
+          0,
+          0,
+          0
+        ],
+        "fontWeight": "REGULAR",
+        "defaultContent": "状态文字",
+        "textAlign": "center",
+        "verticalAlign": "center",
+        "areaSize": [
+          0.17,
+          0.07
+        ],
+        "padding": [
+          0.002,
+          0.002
+        ],
+        "backgroundUrl": ""
+      }
+    }
+  ]
+}

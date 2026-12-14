@@ -1,0 +1,44 @@
+{
+  "id": "1c9f8328",
+  "name": "占位立方体",
+  "tags": [],
+  "boundingBox": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.1,
+      0.1,
+      0.1
+    ]
+  },
+  "description": "",
+  "stateAspects": [
+    {
+      "aspectName": "默认",
+      "affectingProperties": [
+        "COLOR"
+      ],
+      "stateValues": [],
+      "textStateSetting": {
+        "pivotPosition": [
+          0,
+          0,
+          0
+        ],
+        "fontSize": 0.2,
+        "fontColor": [
+          255,
+          255,
+          255
+        ],
+        "fontWeight": "REGULAR"
+      }
+    }
+  ],
+  "categories": {
+    "宁慈线模型": "计轴柜"
+  }
+}

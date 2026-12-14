@@ -1,0 +1,711 @@
+{
+  "version": 1,
+  "name": "长沙机柜48U",
+  "models": [
+    {
+      "modelId": "47865baf",
+      "name": "柜体-长沙48U",
+      "code": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        "XYZ"
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "children": [
+        {
+          "modelId": "ab5c7b85",
+          "name": "GaiBan_1U_ChangSha_Kong",
+          "code": "",
+          "position": [
+            0.071,
+            2.613,
+            -0.07
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1.1,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "ab5c7b85",
+          "name": "GaiBan_1U_ChangSha_Kong",
+          "code": "",
+          "position": [
+            0.071,
+            2.011,
+            -0.07
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1.1,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "ab5c7b85",
+          "name": "GaiBan_1U_ChangSha_Kong",
+          "code": "",
+          "position": [
+            0.071,
+            1.029,
+            -0.072
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1.1,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "ab5c7b85",
+          "name": "GaiBan_1U_ChangSha_Kong",
+          "code": "",
+          "position": [
+            0.071,
+            0.593,
+            -0.074
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1.1,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "ab5c7b85",
+          "name": "GaiBan_1U_ChangSha_Kong",
+          "code": "",
+          "position": [
+            0.071,
+            0.047,
+            -0.071
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1.1,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "c28d9d45",
+          "name": "GaiBan_3U_ChangSha_Kong",
+          "code": "",
+          "position": [
+            0.071,
+            1.467,
+            -0.069
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1.05,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "c28d9d45",
+          "name": "GaiBan_3U_ChangSha_Kong",
+          "code": "",
+          "position": [
+            0.071,
+            0.106,
+            -0.07
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "c28d9d45",
+          "name": "GaiBan_3U_ChangSha_Kong",
+          "code": "",
+          "position": [
+            0.071,
+            0.266,
+            -0.074
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1.03,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "c28d9d45",
+          "name": "GaiBan_3U_ChangSha_Kong",
+          "code": "",
+          "position": [
+            0.071,
+            0.432,
+            -0.074
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "7b18f232",
+          "name": "LianSuo_KaCao_4U",
+          "code": "",
+          "position": [
+            0.071,
+            2.07,
+            -0.069
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "7b18f232",
+          "name": "LianSuo_KaCao_4U",
+          "code": "",
+          "position": [
+            0.071,
+            0.651,
+            -0.074
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "7b18f232",
+          "name": "LianSuo_KaCao_4U",
+          "code": "",
+          "position": [
+            0.071,
+            1.637,
+            -0.071
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "7b18f232",
+          "name": "LianSuo_KaCao_4U",
+          "code": "",
+          "position": [
+            0.071,
+            1.086,
+            -0.069
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "7dfe53b7",
+          "name": "Model_1702446654926",
+          "code": "",
+          "position": [
+            0.269,
+            0.513,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "7dfe53b7",
+          "name": "KongKai",
+          "code": "",
+          "position": [
+            0.222,
+            0.513,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "7dfe53b7",
+          "name": "KongKai",
+          "code": "",
+          "position": [
+            0.36,
+            0.513,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "7dfe53b7",
+          "name": "KongKai",
+          "code": "",
+          "position": [
+            0.314,
+            0.513,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "7dfe53b7",
+          "name": "KongKai",
+          "code": "",
+          "position": [
+            0.407,
+            0.513,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "7dfe53b7",
+          "name": "KongKai",
+          "code": "",
+          "position": [
+            0.499,
+            0.513,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "7dfe53b7",
+          "name": "KongKai",
+          "code": "",
+          "position": [
+            0.453,
+            0.513,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "bd00d93b",
+          "name": "BanKa_KBB",
+          "code": "",
+          "position": [
+            0.606,
+            2.072,
+            -0.075
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "bd00d93b",
+          "name": "BanKa_KBB",
+          "code": "",
+          "position": [
+            0.606,
+            1.635,
+            -0.075
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "84ba7698",
+          "name": "GaiBan_1U_ChangSha_II_LianSuo",
+          "code": "",
+          "position": [
+            0.071,
+            1.958,
+            -0.07
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "3f953e64",
+          "name": "LianSuo_DaoJiDanYuan_3U",
+          "code": "",
+          "position": [
+            0.071,
+            2.453,
+            -0.071
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "5c674099",
+          "name": "GaiBan_1U_ChangSha_II_QuCai",
+          "code": "",
+          "position": [
+            0.071,
+            0.975,
+            -0.07
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "d1ab13a3",
+          "name": "GaiBan_1U_ChangSha_I_LianSuo",
+          "code": "",
+          "position": [
+            0.071,
+            2.392,
+            -0.07
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1.1,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "d4543099",
+          "name": "GaiBan_1U_ChangSha_I_QuCai",
+          "code": "",
+          "position": [
+            0.071,
+            1.409,
+            -0.068
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1.1,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "1c9f8328",
+          "name": "占位立方体1",
+          "code": "Box-1",
+          "position": [
+            0.105,
+            0.651,
+            -0.075
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "1c9f8328",
+          "name": "占位立方体2",
+          "code": "Box-2",
+          "position": [
+            0.105,
+            1.085,
+            -0.073
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "1c9f8328",
+          "name": "占位立方体3",
+          "code": "Box-3",
+          "position": [
+            0.107,
+            1.637,
+            -0.067
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "children": []
+        },
+        {
+          "modelId": "1c9f8328",
+          "name": "占位立方体4",
+          "code": "Box-4",
+          "position": [
+            0.105,
+            2.07,
+            -0.072
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "children": []
+        }
+      ]
+    }
+  ]
+}

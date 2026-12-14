@@ -1,0 +1,146 @@
+{
+  "id": "bd2dfe73",
+  "name": "DYP_GuZhangBan_X",
+  "categories": {
+    "默认标签组": "宁8_信号设备室",
+    "机柜类型": "DYP"
+  },
+  "boundingBox": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.73,
+      0.18,
+      0.77
+    ]
+  },
+  "description": "",
+  "stateAspects": [
+    {
+      "aspectName": "默认",
+      "dataPropName": "",
+      "affectingProperties": [
+        "ROTATION"
+      ],
+      "stateValues": [
+        {
+          "name": "关",
+          "dataPropValue": "",
+          "partSettings": [
+            {
+              "targetPartName": "DYP_GuZhangBan_X",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                90,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "DYP_GuZhangBan_X_Men",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0.7080378532409668,
+                0.01665954478085041,
+                0
+              ],
+              "rotation": [
+                90,
+                0,
+                0
+              ],
+              "visible": true
+            }
+          ]
+        },
+        {
+          "name": "开",
+          "dataPropValue": "",
+          "partSettings": [
+            {
+              "targetPartName": "DYP_GuZhangBan_X",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                90,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "DYP_GuZhangBan_X_Men",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0.7080378532409668,
+                0.01665954478085041,
+                0
+              ],
+              "rotation": [
+                90,
+                0,
+                -90
+              ],
+              "visible": true
+            }
+          ]
+        }
+      ],
+      "textStateSetting": {
+        "pivotPosition": [
+          0,
+          0,
+          0
+        ],
+        "fontSize": 0.2,
+        "fontColor": [
+          255,
+          255,
+          255
+        ],
+        "fontWeight": "REGULAR",
+        "defaultContent": "状态文字",
+        "textAlign": "center",
+        "verticalAlign": "center",
+        "areaSize": [
+          1,
+          0.5
+        ],
+        "padding": [
+          0.05,
+          0.05
+        ],
+        "backgroundUrl": ""
+      }
+    }
+  ]
+}

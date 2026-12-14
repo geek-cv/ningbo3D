@@ -1,0 +1,32 @@
+{
+  "name": "scene-editor-web",
+  "private": true,
+  "version": "3.0.0",
+  "type": "module",
+  "description": "三维场景编辑工具 Web 版（Vue3 + Vite + TypeScript + Three.js）",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "sync:models": "node scripts/sync-reference-assets.mjs",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.1",
+    "@mcp-b/webmcp-polyfill": "^6.0.3",
+    "element-plus": "^2.8.8",
+    "pinia": "^2.2.6",
+    "three": "^0.169.0",
+    "vue": "^3.5.13",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "@types/node": "^20.17.9",
+    "@types/three": "^0.169.0",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vue-tsc": "^2.1.10"
+  }
+}

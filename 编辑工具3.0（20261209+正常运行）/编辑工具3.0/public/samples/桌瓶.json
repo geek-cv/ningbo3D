@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "name": "桌瓶2",
+  "models": [
+    {
+      "modelId": "e5b81238",
+      "name": "圆木桌-round_wooden_table_01",
+      "code": "",
+      "position": [
+        0.838,
+        -0.01,
+        0.991
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        "XYZ"
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "defaultStateSettings": [
+        {
+          "aspectName": "默认",
+          "stateValue": ""
+        }
+      ],
+      "children": []
+    },
+    {
+      "modelId": "04209820",
+      "name": "水瓶-WaterBottle",
+      "code": "",
+      "position": [
+        1.035,
+        0.993,
+        0.956
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        "XYZ"
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "defaultStateSettings": [
+        {
+          "aspectName": "默认",
+          "stateValue": ""
+        }
+      ],
+      "children": []
+    },
+    {
+      "modelId": "180f5924",
+      "name": "白色花瓶-ceramic_vase_01",
+      "code": "",
+      "position": [
+        0.718,
+        0.994,
+        1.244
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        "XYZ"
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "defaultStateSettings": [
+        {
+          "aspectName": "默认",
+          "stateValue": ""
+        }
+      ],
+      "children": []
+    }
+  ]
+}

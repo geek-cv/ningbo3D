@@ -1,0 +1,262 @@
+[
+  {
+    "id": "96c9b562",
+    "name": "4AB10"
+  },
+  {
+    "id": "328f4148",
+    "name": "6SK2"
+  },
+  {
+    "id": "301da8ba",
+    "name": "电脑001"
+  },
+  {
+    "id": "3cf355df",
+    "name": "电源屏柜(鼎汉)"
+  },
+  {
+    "id": "18d96ddf",
+    "name": "防雷分线柜(铁大)"
+  },
+  {
+    "id": "ba076c33",
+    "name": "机柜_计轴柜"
+  },
+  {
+    "id": "c6f9f849",
+    "name": "机柜_LEU"
+  },
+  {
+    "id": "2b2d87ef",
+    "name": "机柜_LEU_Ding"
+  },
+  {
+    "id": "eac80021",
+    "name": "机柜_LEU2"
+  },
+  {
+    "id": "1f54e9df",
+    "name": "九龙湖站高架站台"
+  },
+  {
+    "id": "8268852e",
+    "name": "九龙湖站高架站台顶上"
+  },
+  {
+    "id": "dd05129d",
+    "name": "九龙湖站高架站台合并"
+  },
+  {
+    "id": "565c89a5",
+    "name": "联锁开关柜（新增）"
+  },
+  {
+    "id": "73cd2c43",
+    "name": "内部"
+  },
+  {
+    "id": "bd92d4f7",
+    "name": "内部2"
+  },
+  {
+    "id": "1c9f8328",
+    "name": "占位立方体"
+  },
+  {
+    "id": "154485e7",
+    "name": "AK19"
+  },
+  {
+    "id": "cf9102a5",
+    "name": "AR32"
+  },
+  {
+    "id": "949bdc38",
+    "name": "ATS_GuiTi"
+  },
+  {
+    "id": "e1b52007",
+    "name": "BanKa_CI_DC"
+  },
+  {
+    "id": "d3426036",
+    "name": "BanKa_CI_IO"
+  },
+  {
+    "id": "6a290e58",
+    "name": "BanKa_CI_LS"
+  },
+  {
+    "id": "c3158e70",
+    "name": "BanKa_CI_XH"
+  },
+  {
+    "id": "556fbd67",
+    "name": "BanKa_DCLS_K"
+  },
+  {
+    "id": "09ccc7c5",
+    "name": "BanKa_KB"
+  },
+  {
+    "id": "036ffb86",
+    "name": "BanKa_KBB"
+  },
+  {
+    "id": "d8fb41a9",
+    "name": "BanKa_MIC"
+  },
+  {
+    "id": "234c523f",
+    "name": "BanKa_MIC_K"
+  },
+  {
+    "id": "a1bdcbaa",
+    "name": "BanKa_SDI"
+  },
+  {
+    "id": "bfcd8b1c",
+    "name": "BanKa_SDI_K"
+  },
+  {
+    "id": "6939bc12",
+    "name": "BanKa_SMG"
+  },
+  {
+    "id": "b53eb0f0",
+    "name": "BanKa_SMG_K"
+  },
+  {
+    "id": "0c408685",
+    "name": "CI_KB"
+  },
+  {
+    "id": "30d6ee52",
+    "name": "CI_KBB"
+  },
+  {
+    "id": "e4f06803",
+    "name": "CI_LS_DanYuan"
+  },
+  {
+    "id": "cdcf8030",
+    "name": "CI_XH_DanYuan"
+  },
+  {
+    "id": "3acc7d6e",
+    "name": "COM"
+  },
+  {
+    "id": "62bb4302",
+    "name": "CON1"
+  },
+  {
+    "id": "1b2e6481",
+    "name": "CPU"
+  },
+  {
+    "id": "5e96846e",
+    "name": "CRTE"
+  },
+  {
+    "id": "1e95787b",
+    "name": "dcs柜（国利网安）"
+  },
+  {
+    "id": "fd1b9925",
+    "name": "dcs柜（国利网安）2"
+  },
+  {
+    "id": "2a8601ac",
+    "name": "DYP_KB"
+  },
+  {
+    "id": "34a8b9c7",
+    "name": "ETH"
+  },
+  {
+    "id": "2b80eb9d",
+    "name": "FM"
+  },
+  {
+    "id": "5392bb47",
+    "name": "JCG"
+  },
+  {
+    "id": "05654618",
+    "name": "JCG_Ding"
+  },
+  {
+    "id": "9dbeb79a",
+    "name": "JT"
+  },
+  {
+    "id": "8509d63a",
+    "name": "JZG_ALL"
+  },
+  {
+    "id": "a20c3df1",
+    "name": "KAIGUAN"
+  },
+  {
+    "id": "7b88b0e0",
+    "name": "KB"
+  },
+  {
+    "id": "04eeaad3",
+    "name": "KB4"
+  },
+  {
+    "id": "26f21dd3",
+    "name": "KB6"
+  },
+  {
+    "id": "cf298c5d",
+    "name": "LEU_KB"
+  },
+  {
+    "id": "629022b1",
+    "name": "LEU_KB_1"
+  },
+  {
+    "id": "02bbfab0",
+    "name": "LEU_KC"
+  },
+  {
+    "id": "d7f63818",
+    "name": "MDRB"
+  },
+  {
+    "id": "16d2b0ba",
+    "name": "NT6"
+  },
+  {
+    "id": "ae30d455",
+    "name": "PSU"
+  },
+  {
+    "id": "87816847",
+    "name": "SERB"
+  },
+  {
+    "id": "dfb08807",
+    "name": "TE1"
+  },
+  {
+    "id": "78e2a44a",
+    "name": "TS"
+  },
+  {
+    "id": "8982cf8f",
+    "name": "WST8021"
+  },
+  {
+    "id": "5f3849e1",
+    "name": "ZB8"
+  },
+  {
+    "id": "61e734db",
+    "name": "XinHaoSheBeiShi"
+  }
+]

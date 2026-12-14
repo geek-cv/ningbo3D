@@ -1,0 +1,141 @@
+{
+  "id": "b9652bce",
+  "name": "ChaXin_CheLiangduan",
+  "categories": {
+    "默认标签组": "车辆段"
+  },
+  "boundingBox": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      10.76,
+      0.18,
+      2
+    ]
+  },
+  "description": "",
+  "stateAspects": [
+    {
+      "aspectName": "方向",
+      "affectingProperties": [
+        "VISIBLE"
+      ],
+      "stateValues": [
+        {
+          "name": "定位",
+          "partSettings": [
+            {
+              "targetPartName": "ChaXin_CheLiangduan_D",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                -0.000002441406195430318,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "ChaXin_CheLiangduan_F",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                -0.000002441406195430318,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": false
+            }
+          ]
+        },
+        {
+          "name": "反位",
+          "partSettings": [
+            {
+              "targetPartName": "ChaXin_CheLiangduan_D",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                -0.000002441406195430318,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": false
+            },
+            {
+              "targetPartName": "ChaXin_CheLiangduan_F",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                -0.000002441406195430318,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            }
+          ]
+        }
+      ],
+      "textStateSetting": {
+        "pivotPosition": [
+          0,
+          0,
+          0
+        ],
+        "fontSize": 0.2,
+        "fontColor": [
+          255,
+          255,
+          255
+        ],
+        "fontWeight": "REGULAR",
+        "defaultContent": "状态文字",
+        "textAlign": "center",
+        "verticalAlign": "center",
+        "areaSize": [
+          1,
+          0.5
+        ],
+        "padding": [
+          0.05,
+          0.05
+        ]
+      }
+    }
+  ]
+}

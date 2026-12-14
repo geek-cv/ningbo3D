@@ -1,0 +1,193 @@
+{
+  "id": "22109c4c",
+  "name": "DYP_Xin_Ban_09",
+  "categories": {
+    "默认标签组": "宁8_信号设备室",
+    "机柜类型": "DYP"
+  },
+  "boundingBox": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.17,
+      0.3,
+      0.01
+    ]
+  },
+  "description": "",
+  "stateAspects": [
+    {
+      "aspectName": "第一行",
+      "dataPropName": "",
+      "affectingProperties": [
+        "TEXT"
+      ],
+      "stateValues": [],
+      "textStateSetting": {
+        "pivotPosition": [
+          0.086,
+          0.277,
+          0
+        ],
+        "fontSize": 0.018,
+        "fontColor": [
+          0,
+          0,
+          0
+        ],
+        "fontWeight": "REGULAR",
+        "defaultContent": "第一行",
+        "textAlign": "center",
+        "verticalAlign": "center",
+        "areaSize": [
+          0.17,
+          0.05
+        ],
+        "padding": [
+          0.002,
+          0.002
+        ],
+        "backgroundUrl": ""
+      }
+    },
+    {
+      "aspectName": "第二行",
+      "dataPropName": "",
+      "affectingProperties": [
+        "TEXT"
+      ],
+      "stateValues": [],
+      "textStateSetting": {
+        "pivotPosition": [
+          0.086,
+          0.216,
+          0
+        ],
+        "fontSize": 0.018,
+        "fontColor": [
+          0,
+          0,
+          0
+        ],
+        "fontWeight": "REGULAR",
+        "defaultContent": "第二行",
+        "textAlign": "center",
+        "verticalAlign": "center",
+        "areaSize": [
+          0.17,
+          0.05
+        ],
+        "padding": [
+          0.002,
+          0.002
+        ],
+        "backgroundUrl": ""
+      }
+    },
+    {
+      "aspectName": "第三行",
+      "dataPropName": "",
+      "affectingProperties": [
+        "TEXT"
+      ],
+      "stateValues": [],
+      "textStateSetting": {
+        "pivotPosition": [
+          0.086,
+          0.153,
+          0
+        ],
+        "fontSize": 0.018,
+        "fontColor": [
+          0,
+          0,
+          0
+        ],
+        "fontWeight": "REGULAR",
+        "defaultContent": "第三行",
+        "textAlign": "center",
+        "verticalAlign": "center",
+        "areaSize": [
+          0.17,
+          0.05
+        ],
+        "padding": [
+          0.002,
+          0.002
+        ],
+        "backgroundUrl": ""
+      }
+    },
+    {
+      "aspectName": "第四行",
+      "dataPropName": "",
+      "affectingProperties": [
+        "TEXT"
+      ],
+      "stateValues": [],
+      "textStateSetting": {
+        "pivotPosition": [
+          0.086,
+          0.09,
+          0
+        ],
+        "fontSize": 0.018,
+        "fontColor": [
+          0,
+          0,
+          0
+        ],
+        "fontWeight": "REGULAR",
+        "defaultContent": "第四行",
+        "textAlign": "center",
+        "verticalAlign": "center",
+        "areaSize": [
+          0.17,
+          0.05
+        ],
+        "padding": [
+          0.002,
+          0.002
+        ],
+        "backgroundUrl": ""
+      }
+    },
+    {
+      "aspectName": "第五行",
+      "dataPropName": "",
+      "affectingProperties": [
+        "TEXT"
+      ],
+      "stateValues": [],
+      "textStateSetting": {
+        "pivotPosition": [
+          0.086,
+          0.026,
+          0
+        ],
+        "fontSize": 0.018,
+        "fontColor": [
+          0,
+          0,
+          0
+        ],
+        "fontWeight": "REGULAR",
+        "defaultContent": "第五行",
+        "textAlign": "center",
+        "verticalAlign": "center",
+        "areaSize": [
+          0.17,
+          0.055
+        ],
+        "padding": [
+          0.002,
+          0.002
+        ],
+        "backgroundUrl": ""
+      }
+    }
+  ]
+}

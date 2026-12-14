@@ -1,0 +1,29 @@
+{
+  "id": "e5b81238",
+  "name": "圆木桌-round_wooden_table_01",
+  "boundingBox": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      1.4,
+      1,
+      1.4
+    ]
+  },
+  "description": "",
+  "stateAspects": [
+    {
+      "aspectName": "默认",
+      "affectingProperties": [
+        "COLOR"
+      ],
+      "stateValues": []
+    }
+  ],
+  "categories": {
+    "默认标签组": "测试"
+  }
+}

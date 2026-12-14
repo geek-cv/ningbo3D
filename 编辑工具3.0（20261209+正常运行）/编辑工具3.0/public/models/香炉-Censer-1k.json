@@ -1,0 +1,54 @@
+{
+  "id": "cd895a9c",
+  "name": "香炉-Censer-1k",
+  "boundingBox": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.33,
+      0.46,
+      0.25
+    ]
+  },
+  "description": "",
+  "stateAspects": [
+    {
+      "aspectName": "默认",
+      "affectingProperties": [
+        "COLOR"
+      ],
+      "stateValues": [],
+      "textStateSetting": {
+        "pivotPosition": [
+          0,
+          0.5,
+          0
+        ],
+        "fontSize": 0.1,
+        "fontColor": [
+          255,
+          255,
+          255
+        ],
+        "fontWeight": "REGULAR",
+        "defaultContent": "状态文字",
+        "textAlign": "center",
+        "verticalAlign": "center",
+        "areaSize": [
+          1,
+          0.5
+        ],
+        "padding": [
+          0.05,
+          0.05
+        ]
+      }
+    }
+  ],
+  "categories": {
+    "默认标签组": "测试"
+  }
+}

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Book xsi:noNamespaceSchemaLocation="book.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>试车线区域</Name>
+  <RangeZoom>1</RangeZoom>
+  <ResolutionRatio>
+    <X>372.228</X>
+    <Y>127.727</Y>
+  </ResolutionRatio>
+  <PageRect index="">
+    <Name>试车线联锁区1</Name>
+    <PageName>试车线联锁区</PageName>
+    <FlipHorizontal>false</FlipHorizontal>
+    <Pos>
+      <X>20.6383</X>
+      <Y>0</Y>
+    </Pos>
+    <Width>337.107</Width>
+    <Height>127.727</Height>
+    <PageCenter>
+      <X>0</X>
+      <Y>0</Y>
+    </PageCenter>
+    <ZoomRatio>1</ZoomRatio>
+  </PageRect>
+</Book>

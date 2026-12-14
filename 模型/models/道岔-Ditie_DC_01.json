@@ -1,0 +1,283 @@
+{
+  "id": "7d71ed52",
+  "name": "道岔-Ditie_DC_01",
+  "categories": {
+    "默认标签组": "线路设备"
+  },
+  "boundingBox": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      18.16,
+      0.2,
+      3.12
+    ]
+  },
+  "description": "",
+  "stateAspects": [
+    {
+      "aspectName": "方向",
+      "affectingProperties": [
+        "VISIBLE"
+      ],
+      "stateValues": [
+        {
+          "name": "定位",
+          "partSettings": [
+            {
+              "targetPartName": "道岔-Ditie_DC_01002",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "道岔-Ditie_DC_01002_1",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "道岔-Ditie_DC_01002_2",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "道岔-Ditie_DC_01003",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": false
+            },
+            {
+              "targetPartName": "道岔-Ditie_DC_01003_1",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": false
+            },
+            {
+              "targetPartName": "道岔-Ditie_DC_01003_2",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": false
+            }
+          ]
+        },
+        {
+          "name": "反位",
+          "dataPropValue": "",
+          "partSettings": [
+            {
+              "targetPartName": "道岔-Ditie_DC_01002",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": false
+            },
+            {
+              "targetPartName": "道岔-Ditie_DC_01002_1",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": false
+            },
+            {
+              "targetPartName": "道岔-Ditie_DC_01002_2",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": false
+            },
+            {
+              "targetPartName": "道岔-Ditie_DC_01003",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "道岔-Ditie_DC_01003_1",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "道岔-Ditie_DC_01003_2",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            }
+          ]
+        }
+      ],
+      "textStateSetting": {
+        "pivotPosition": [
+          0,
+          0,
+          0
+        ],
+        "fontSize": 0.2,
+        "fontColor": [
+          255,
+          255,
+          255
+        ],
+        "fontWeight": "REGULAR"
+      }
+    }
+  ]
+}

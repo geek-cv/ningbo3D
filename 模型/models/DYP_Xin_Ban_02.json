@@ -1,0 +1,57 @@
+{
+  "id": "e8b15aa6",
+  "name": "DYP_Xin_Ban_02",
+  "categories": {
+    "默认标签组": "宁8_信号设备室",
+    "机柜类型": "DYP"
+  },
+  "boundingBox": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.17,
+      0.12,
+      0.01
+    ]
+  },
+  "description": "",
+  "stateAspects": [
+    {
+      "aspectName": "默认",
+      "dataPropName": "",
+      "affectingProperties": [
+        "TEXT"
+      ],
+      "stateValues": [],
+      "textStateSetting": {
+        "pivotPosition": [
+          0.085,
+          0.058,
+          0
+        ],
+        "fontSize": 0.018,
+        "fontColor": [
+          0,
+          0,
+          0
+        ],
+        "fontWeight": "REGULAR",
+        "defaultContent": "状态文字",
+        "textAlign": "center",
+        "verticalAlign": "center",
+        "areaSize": [
+          0.17,
+          0.12
+        ],
+        "padding": [
+          0.002,
+          0.002
+        ],
+        "backgroundUrl": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "boundingBox": {
+    "center": [
+      1638.78,
+      10.3,
+      -22.466
+    ],
+    "size": [
+      127.625,
+      0.599,
+      3.56
+    ]
+  },
+  "cameras": [],
+  "models": [
+    {
+      "modelId": "cb191cb0",
+      "name": "XianLu_GuiDao_20",
+      "code": "",
+      "position": [
+        1574.968,
+        10,
+        -22.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        "XYZ"
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "defaultStateSettings": [
+        {
+          "aspectName": "默认",
+          "stateValue": ""
+        }
+      ],
+      "visible": true,
+      "children": []
+    },
+    {
+      "modelId": "cb191cb0",
+      "name": "XianLu_GuiDao_20",
+      "code": "",
+      "position": [
+        1594.968,
+        10,
+        -22.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        "XYZ"
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "defaultStateSettings": [
+        {
+          "aspectName": "默认",
+          "stateValue": ""
+        }
+      ],
+      "visible": true,
+      "children": []
+    },
+    {
+      "modelId": "cb191cb0",
+      "name": "XianLu_GuiDao_20",
+      "code": "",
+      "position": [
+        1614.968,
+        10,
+        -22.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        "XYZ"
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "defaultStateSettings": [
+        {
+          "aspectName": "默认",
+          "stateValue": ""
+        }
+      ],
+      "visible": true,
+      "children": []
+    },
+    {
+      "modelId": "cb191cb0",
+      "name": "XianLu_GuiDao_20",
+      "code": "",
+      "position": [
+        1682.593,
+        10,
+        -22.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        "XYZ"
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "defaultStateSettings": [
+        {
+          "aspectName": "默认",
+          "stateValue": ""
+        }
+      ],
+      "visible": true,
+      "children": []
+    }
+  ],
+  "name": "4道岔"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "38abeba2",
+  "name": "GuangDa02_ZhanWai_SuiDao",
+  "categories": {
+    "默认标签组": "车站"
+  },
+  "boundingBox": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      398,
+      12.03,
+      64.29
+    ]
+  },
+  "description": "",
+  "stateAspects": [
+    {
+      "aspectName": "默认",
+      "affectingProperties": [
+        "COLOR"
+      ],
+      "stateValues": [],
+      "textStateSetting": {
+        "pivotPosition": [
+          0,
+          0,
+          0
+        ],
+        "fontSize": 0.2,
+        "fontColor": [
+          255,
+          255,
+          255
+        ],
+        "fontWeight": "REGULAR",
+        "defaultContent": "状态文字"
+      }
+    }
+  ]
+}

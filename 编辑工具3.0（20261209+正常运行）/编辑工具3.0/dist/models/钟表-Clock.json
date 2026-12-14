@@ -1,0 +1,250 @@
+{
+  "id": "0387a73c",
+  "name": "钟表-Clock",
+  "tags": [],
+  "boundingBox": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      1,
+      1,
+      0.1
+    ]
+  },
+  "description": "",
+  "stateAspects": [
+    {
+      "aspectName": "形状",
+      "affectingProperties": [
+        "VISIBLE"
+      ],
+      "stateValues": [
+        {
+          "name": "圆",
+          "partSettings": [
+            {
+              "targetPartName": "方_1",
+              "color": [
+                67,
+                63,
+                1
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": false
+            },
+            {
+              "targetPartName": "方_2",
+              "color": [
+                231,
+                229,
+                230
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": false
+            },
+            {
+              "targetPartName": "圆_1",
+              "color": [
+                67,
+                63,
+                1
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "圆_2",
+              "color": [
+                231,
+                229,
+                230
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            }
+          ]
+        },
+        {
+          "name": "方",
+          "partSettings": [
+            {
+              "targetPartName": "方_1",
+              "color": [
+                67,
+                63,
+                1
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "方_2",
+              "color": [
+                231,
+                229,
+                230
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "圆_1",
+              "color": [
+                67,
+                63,
+                1
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": false
+            },
+            {
+              "targetPartName": "圆_2",
+              "color": [
+                231,
+                229,
+                230
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": false
+            }
+          ]
+        }
+      ],
+      "textStateSetting": {
+        "pivotPosition": [
+          0,
+          0,
+          0
+        ],
+        "fontSize": 0.2,
+        "fontColor": [
+          255,
+          255,
+          255
+        ],
+        "fontWeight": "REGULAR",
+        "defaultContent": "状态文字",
+        "textAlign": "center",
+        "verticalAlign": "center",
+        "areaSize": [
+          1,
+          0.5
+        ],
+        "padding": [
+          0.05,
+          0.05
+        ]
+      }
+    },
+    {
+      "aspectName": "时间",
+      "affectingProperties": [
+        "TEXT"
+      ],
+      "stateValues": [],
+      "textStateSetting": {
+        "pivotPosition": [
+          0,
+          0.5,
+          0
+        ],
+        "fontSize": 0.25,
+        "fontColor": [
+          5,
+          5,
+          5
+        ],
+        "fontWeight": "REGULAR",
+        "defaultContent": "10:30",
+        "textAlign": "center",
+        "verticalAlign": "center",
+        "areaSize": [
+          1,
+          0.5
+        ],
+        "padding": [
+          0.05,
+          0.05
+        ]
+      }
+    }
+  ],
+  "categories": {
+    "默认标签组": "测试"
+  }
+}

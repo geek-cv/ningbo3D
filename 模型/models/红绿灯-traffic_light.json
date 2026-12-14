@@ -1,0 +1,291 @@
+{
+  "id": "f10de93c",
+  "name": "红绿灯-traffic_light",
+  "boundingBox": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.19,
+      3.23,
+      0.37
+    ]
+  },
+  "description": "",
+  "stateAspects": [
+    {
+      "aspectName": "默认",
+      "affectingProperties": [
+        "COLOR"
+      ],
+      "stateValues": [
+        {
+          "name": "红",
+          "partSettings": [
+            {
+              "targetPartName": "TrafficLight_Red",
+              "color": [
+                218,
+                65,
+                65
+              ],
+              "position": [
+                0,
+                2.37,
+                0.19
+              ],
+              "rotation": [
+                -90,
+                0,
+                -90
+              ]
+            },
+            {
+              "targetPartName": "TrafficLight_Yellow",
+              "color": [
+                63,
+                63,
+                19
+              ],
+              "position": [
+                0,
+                2.37,
+                0.19
+              ],
+              "rotation": [
+                -90,
+                0,
+                -90
+              ]
+            },
+            {
+              "targetPartName": "TrafficLight_Green",
+              "color": [
+                17,
+                63,
+                15
+              ],
+              "position": [
+                0,
+                2.37,
+                0.19
+              ],
+              "rotation": [
+                -90,
+                0,
+                -90
+              ]
+            }
+          ]
+        },
+        {
+          "name": "黄",
+          "partSettings": [
+            {
+              "targetPartName": "TrafficLight_Red",
+              "color": [
+                63,
+                16,
+                16
+              ],
+              "position": [
+                0,
+                2.37,
+                0.19
+              ],
+              "rotation": [
+                -90,
+                0,
+                -90
+              ]
+            },
+            {
+              "targetPartName": "TrafficLight_Yellow",
+              "color": [
+                188,
+                188,
+                72
+              ],
+              "position": [
+                0,
+                2.37,
+                0.19
+              ],
+              "rotation": [
+                -90,
+                0,
+                -90
+              ]
+            },
+            {
+              "targetPartName": "TrafficLight_Green",
+              "color": [
+                17,
+                63,
+                15
+              ],
+              "position": [
+                0,
+                2.37,
+                0.19
+              ],
+              "rotation": [
+                -90,
+                0,
+                -90
+              ]
+            }
+          ]
+        },
+        {
+          "name": "绿",
+          "partSettings": [
+            {
+              "targetPartName": "TrafficLight_Red",
+              "color": [
+                63,
+                16,
+                16
+              ],
+              "position": [
+                0,
+                2.37,
+                0.19
+              ],
+              "rotation": [
+                -90,
+                0,
+                -90
+              ]
+            },
+            {
+              "targetPartName": "TrafficLight_Yellow",
+              "color": [
+                63,
+                63,
+                19
+              ],
+              "position": [
+                0,
+                2.37,
+                0.19
+              ],
+              "rotation": [
+                -90,
+                0,
+                -90
+              ]
+            },
+            {
+              "targetPartName": "TrafficLight_Green",
+              "color": [
+                66,
+                188,
+                63
+              ],
+              "position": [
+                0,
+                2.37,
+                0.19
+              ],
+              "rotation": [
+                -90,
+                0,
+                -90
+              ]
+            }
+          ]
+        },
+        {
+          "name": "关机",
+          "partSettings": [
+            {
+              "targetPartName": "TrafficLight_Red",
+              "color": [
+                63,
+                16,
+                16
+              ],
+              "position": [
+                0,
+                2.37,
+                0.19
+              ],
+              "rotation": [
+                -90,
+                0,
+                -90
+              ]
+            },
+            {
+              "targetPartName": "TrafficLight_Yellow",
+              "color": [
+                63,
+                63,
+                19
+              ],
+              "position": [
+                0,
+                2.37,
+                0.19
+              ],
+              "rotation": [
+                -90,
+                0,
+                -90
+              ]
+            },
+            {
+              "targetPartName": "TrafficLight_Green",
+              "color": [
+                17,
+                63,
+                15
+              ],
+              "position": [
+                0,
+                2.37,
+                0.19
+              ],
+              "rotation": [
+                -90,
+                0,
+                -90
+              ]
+            }
+          ]
+        }
+      ],
+      "textStateSetting": {
+        "pivotPosition": [
+          0,
+          0.5,
+          0
+        ],
+        "fontSize": 0.1,
+        "fontColor": [
+          255,
+          255,
+          255
+        ],
+        "fontWeight": "REGULAR",
+        "defaultContent": "状态文字",
+        "textAlign": "center",
+        "verticalAlign": "center",
+        "areaSize": [
+          1,
+          0.5
+        ],
+        "padding": [
+          0.05,
+          0.05
+        ]
+      }
+    }
+  ],
+  "categories": {
+    "默认标签组": "测试"
+  }
+}

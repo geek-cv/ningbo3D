@@ -1,0 +1,179 @@
+{
+  "categoryGroups": [
+    {
+      "name": "默认标签组",
+      "categoryItems": [
+        {
+          "categoryName": "列车",
+          "categoryIcon": "立方体"
+        },
+        {
+          "categoryName": "房子",
+          "categoryIcon": "立方体"
+        },
+        {
+          "categoryName": "测试",
+          "categoryIcon": "猫"
+        },
+        {
+          "categoryName": "车站",
+          "categoryIcon": "家"
+        },
+        {
+          "categoryName": "车辆段",
+          "categoryIcon": "立方体"
+        },
+        {
+          "categoryName": "线路基础组件",
+          "categoryIcon": "路锥"
+        },
+        {
+          "categoryName": "长沙2_信号设备室",
+          "categoryIcon": "立方体"
+        },
+        {
+          "categoryName": "线路设备",
+          "categoryIcon": "电灯"
+        },
+        {
+          "categoryName": "备用",
+          "categoryIcon": "水晶球"
+        },
+        {
+          "categoryName": "宁8_信号设备室",
+          "categoryIcon": "香水"
+        },
+        {
+          "categoryName": "线路模版",
+          "categoryIcon": "立方体"
+        }
+      ],
+      "selItemName": "全部"
+    },
+    {
+      "name": "机柜类型",
+      "categoryItems": [
+        {
+          "categoryName": "ATS",
+          "categoryIcon": "立方体"
+        },
+        {
+          "categoryName": "DCS",
+          "categoryIcon": "立方体"
+        },
+        {
+          "categoryName": "ZC",
+          "categoryIcon": "立方体"
+        }
+      ],
+      "selItemName": "全部"
+    }
+  ],
+  "generate": {
+    "cabinet": {
+      "boardTypes": [
+        {
+          "typeName": "ACPS",
+          "modelId": "982665b1"
+        },
+        {
+          "typeName": "MIC",
+          "modelId": "c1c37abb"
+        },
+        {
+          "typeName": "SDI",
+          "modelId": "5a036b94"
+        },
+        {
+          "typeName": "SDOV",
+          "modelId": "7201b265"
+        },
+        {
+          "typeName": "SMG",
+          "modelId": "f6b92319"
+        },
+        {
+          "typeName": "KB",
+          "modelId": "03593a27"
+        },
+        {
+          "typeName": "KBB",
+          "modelId": "bd00d93b"
+        },
+        {
+          "typeName": "IO",
+          "modelId": "15312a91"
+        },
+        {
+          "typeName": "XH",
+          "modelId": "238cde49"
+        },
+        {
+          "typeName": "LS",
+          "modelId": "bd00d93b"
+        },
+        {
+          "typeName": "DC",
+          "modelId": "bd00d93b"
+        }
+      ],
+      "cabinetStep": {
+        "x": 0.8,
+        "z": 2
+      },
+      "firstCabinetPos": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "cabinetCapacityPerRow": 5,
+      "boardWidth": 0.0245
+    },
+    "station": {
+      "segmentedLoftModels": [
+        {
+          "name": "铁轨",
+          "modelId5M": "79cb1cc4",
+          "modelId20M": "cb191cb0"
+        },
+        {
+          "name": "隧道",
+          "modelId5M": "b2e31f42",
+          "modelId20M": "24b28925"
+        },
+        {
+          "name": "底座",
+          "modelId5M": "fb5275f6",
+          "modelId20M": "772c0dba"
+        }
+      ],
+      "stretchableLoftModels": [
+        {
+          "name": "管道B",
+          "modelId": "29fb9d2e",
+          "originalLength": 1
+        },
+        {
+          "name": "管道R",
+          "modelId": "8a59d457",
+          "originalLength": 1
+        },
+        {
+          "name": "管道G",
+          "modelId": "af09b279",
+          "originalLength": 1
+        }
+      ],
+      "independentModels": [
+        {
+          "name": "信号机",
+          "modelId": "bcb1d05a"
+        },
+        {
+          "name": "车站",
+          "modelId": "e5b81238"
+        }
+      ]
+    }
+  }
+}

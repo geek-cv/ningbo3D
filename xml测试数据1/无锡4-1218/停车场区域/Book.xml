@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Book xsi:noNamespaceSchemaLocation="book.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>停车场区域</Name>
+  <RangeZoom>1</RangeZoom>
+  <ResolutionRatio>
+    <X>343.972</X>
+    <Y>257.594</Y>
+  </ResolutionRatio>
+  <PageRect index="">
+    <Name>天河停车场联锁区1</Name>
+    <PageName>天河停车场联锁区</PageName>
+    <FlipHorizontal>false</FlipHorizontal>
+    <Pos>
+      <X>0</X>
+      <Y>0</Y>
+    </Pos>
+    <Width>294.587</Width>
+    <Height>257.594</Height>
+    <PageCenter>
+      <X>0</X>
+      <Y>0</Y>
+    </PageCenter>
+    <ZoomRatio>1</ZoomRatio>
+  </PageRect>
+  <PageRect index="">
+    <Name>广石路站联锁区1</Name>
+    <PageName>广石路站联锁区</PageName>
+    <FlipHorizontal>false</FlipHorizontal>
+    <Pos>
+      <X>294.587</X>
+      <Y>0</Y>
+    </Pos>
+    <Width>49.3853</Width>
+    <Height>257.594</Height>
+    <PageCenter>
+      <X>0</X>
+      <Y>0</Y>
+    </PageCenter>
+    <ZoomRatio>1</ZoomRatio>
+  </PageRect>
+</Book>

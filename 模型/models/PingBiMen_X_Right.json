@@ -1,0 +1,164 @@
+{
+  "id": "a627b700",
+  "name": "PingBiMen_X_Right",
+  "tags": [],
+  "boundingBox": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      64.65,
+      2.2,
+      0.08
+    ]
+  },
+  "description": "",
+  "stateAspects": [
+    {
+      "aspectName": "开关",
+      "affectingProperties": [
+        "POSITION"
+      ],
+      "stateValues": [
+        {
+          "name": "关",
+          "partSettings": [
+            {
+              "targetPartName": "PingBiMen_X_Right_1",
+              "color": [
+                135,
+                135,
+                135
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "targetPartName": "PingBiMen_X_Right_2",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "targetPartName": "PingBiMen_X_Right_3",
+              "color": [
+                41,
+                41,
+                41
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "开",
+          "partSettings": [
+            {
+              "targetPartName": "PingBiMen_X_Right_1",
+              "color": [
+                135,
+                135,
+                135
+              ],
+              "position": [
+                0,
+                -0.95,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "targetPartName": "PingBiMen_X_Right_2",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                -0.95,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "targetPartName": "PingBiMen_X_Right_3",
+              "color": [
+                41,
+                41,
+                41
+              ],
+              "position": [
+                0,
+                -0.95,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "textStateSetting": {
+        "pivotPosition": [
+          0,
+          0,
+          0
+        ],
+        "fontSize": 0.2,
+        "fontColor": [
+          255,
+          255,
+          255
+        ],
+        "fontWeight": "REGULAR",
+        "defaultContent": "状态文字"
+      }
+    }
+  ],
+  "categories": {
+    "默认标签组": "车站"
+  }
+}

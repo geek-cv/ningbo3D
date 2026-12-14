@@ -1,0 +1,49 @@
+{
+  "name": "轨道车站-示例",
+  "axis": "z",
+  "start": [0, 0, 0],
+  "segments": [
+    {
+      "name": "铁轨",
+      "modelName5M": "XianLu_GuiDao_5",
+      "modelName20M": "XianLu_GuiDao_20",
+      "count20M": 2,
+      "count5M": 2,
+      "offsetY": 0
+    },
+    {
+      "name": "隧道",
+      "modelName5M": "XianLu_SuiDao_5",
+      "modelName20M": "XianLu_SuiDao_20",
+      "count20M": 1,
+      "count5M": 1,
+      "offsetY": 0
+    },
+    {
+      "name": "底座",
+      "modelName5M": "XianLu_DiZuo_5",
+      "modelName20M": "XianLu_DiZuo_20",
+      "count20M": 2,
+      "count5M": 2,
+      "offsetY": -0.2
+    }
+  ],
+  "station": {
+    "modelName": "House",
+    "name": "站厅",
+    "position": [6, 0, 46]
+  },
+  "devices": [
+    {
+      "modelName": "CheZhan_HuJiaoQi",
+      "name": "站台呼叫器",
+      "position": [1.5, 2, 46]
+    },
+    {
+      "modelName": "ATS_GuiTi",
+      "name": "站内ATS柜",
+      "position": [3, 0, 46],
+      "state": { "开关": "关" }
+    }
+  ]
+}

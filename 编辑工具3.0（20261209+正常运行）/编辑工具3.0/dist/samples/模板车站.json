@@ -1,0 +1,1615 @@
+{
+  "version": 1,
+  "boundingBox": {
+    "center": [
+      6.499,
+      5.603,
+      -0.044
+    ],
+    "size": [
+      125,
+      12.789,
+      24.993
+    ]
+  },
+  "cameras": [],
+  "models": [
+    {
+      "modelId": "39e0b491",
+      "name": "车站_杜花路",
+      "code": "杜花路",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        "XYZ"
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "defaultStateSettings": [
+        {
+          "aspectName": "默认",
+          "stateValue": ""
+        }
+      ],
+      "visible": true,
+      "children": [
+        {
+          "modelId": "490f3c65",
+          "name": "信号设备室",
+          "code": "",
+          "position": [
+            -37.575,
+            3.539,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "80d4c881",
+          "name": "Station_Ding",
+          "code": "",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": false,
+          "children": []
+        },
+        {
+          "modelId": "86e8c3c9",
+          "name": "DuanMen",
+          "code": "",
+          "position": [
+            -34.445,
+            1.897,
+            3.029
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "86e8c3c9",
+          "name": "DuanMen",
+          "code": "",
+          "position": [
+            -34.427,
+            1.897,
+            -3.112
+          ],
+          "rotation": [
+            -3.142,
+            0,
+            -3.142,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "86e8c3c9",
+          "name": "DuanMen",
+          "code": "",
+          "position": [
+            32.84,
+            1.897,
+            -3.101
+          ],
+          "rotation": [
+            3.142,
+            0,
+            3.142,
+            "XYZ"
+          ],
+          "scale": [
+            -1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "86e8c3c9",
+          "name": "DuanMen",
+          "code": "",
+          "position": [
+            32.84,
+            1.897,
+            3.046
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            -1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "28668be1",
+          "name": "紧急呼叫_上行",
+          "code": "上行",
+          "position": [
+            16.199,
+            3.4,
+            2.676
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "28668be1",
+          "name": "紧急呼叫_下行",
+          "code": "下行",
+          "position": [
+            -11.831,
+            3.4,
+            -2.878
+          ],
+          "rotation": [
+            0,
+            3.142,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "b78bef09",
+          "name": "Ditie_RenFangMen_01",
+          "code": "",
+          "position": [
+            -49.684,
+            0.42,
+            7.592
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "b78bef09",
+          "name": "Ditie_RenFangMen_01",
+          "code": "",
+          "position": [
+            -49.684,
+            0.422,
+            -7.764
+          ],
+          "rotation": [
+            -3.142,
+            0,
+            -3.142,
+            "XYZ"
+          ],
+          "scale": [
+            -1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "b78bef09",
+          "name": "Ditie_RenFangMen_01",
+          "code": "",
+          "position": [
+            49.703,
+            0.457,
+            -7.862
+          ],
+          "rotation": [
+            -3.142,
+            0,
+            -3.142,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "b78bef09",
+          "name": "Ditie_RenFangMen_01",
+          "code": "",
+          "position": [
+            49.703,
+            0.437,
+            7.776
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            -1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "b2e31f42",
+          "name": "XianLu_SuiDao_5",
+          "code": "",
+          "position": [
+            -56.001,
+            0,
+            7.459
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1.2,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "24b28925",
+          "name": "XianLu_SuiDao_20",
+          "code": "",
+          "position": [
+            49.998,
+            0,
+            -7.54
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            0.9,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "cb191cb0",
+          "name": "XianLu_GuiDao_20",
+          "code": "",
+          "position": [
+            49.998,
+            0,
+            -7.54
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            0.9,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "24b28925",
+          "name": "XianLu_SuiDao_20",
+          "code": "",
+          "position": [
+            49.998,
+            0,
+            7.46
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            0.95,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "cb191cb0",
+          "name": "XianLu_GuiDao_20",
+          "code": "",
+          "position": [
+            49.998,
+            0,
+            7.46
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            0.95,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "b2e31f42",
+          "name": "XianLu_SuiDao_5",
+          "code": "",
+          "position": [
+            -56.001,
+            0,
+            -7.534
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1.2,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "79cb1cc4",
+          "name": "XianLu_GuiDao_5",
+          "code": "",
+          "position": [
+            -56.001,
+            0,
+            7.462
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1.2,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "79cb1cc4",
+          "name": "XianLu_GuiDao_5",
+          "code": "",
+          "position": [
+            -56.001,
+            0,
+            -7.534
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1.2,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "22485a15",
+          "name": "chezhan_zhanpai",
+          "code": "",
+          "position": [
+            30.058,
+            4.178,
+            5.14
+          ],
+          "rotation": [
+            0,
+            3.142,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "杜华路"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "22485a15",
+          "name": "chezhan_zhanpai",
+          "code": "",
+          "position": [
+            21.143,
+            4.178,
+            5.14
+          ],
+          "rotation": [
+            -3.142,
+            0,
+            -3.142,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "杜华路"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "22485a15",
+          "name": "chezhan_zhanpai",
+          "code": "",
+          "position": [
+            12.001,
+            4.178,
+            5.14
+          ],
+          "rotation": [
+            3.141,
+            0,
+            3.141,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "杜华路"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "22485a15",
+          "name": "chezhan_zhanpai",
+          "code": "",
+          "position": [
+            2.742,
+            4.178,
+            5.14
+          ],
+          "rotation": [
+            3.141,
+            0,
+            3.141,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "杜华路"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "22485a15",
+          "name": "chezhan_zhanpai",
+          "code": "",
+          "position": [
+            -6.382,
+            4.178,
+            5.14
+          ],
+          "rotation": [
+            3.141,
+            0,
+            3.141,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "杜华路"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "22485a15",
+          "name": "chezhan_zhanpai",
+          "code": "",
+          "position": [
+            -15.269,
+            4.178,
+            5.14
+          ],
+          "rotation": [
+            3.141,
+            0,
+            3.141,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "杜华路"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "22485a15",
+          "name": "chezhan_zhanpai",
+          "code": "",
+          "position": [
+            -24.396,
+            4.178,
+            5.14
+          ],
+          "rotation": [
+            3.141,
+            0,
+            3.141,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "杜华路"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "22485a15",
+          "name": "chezhan_zhanpai",
+          "code": "",
+          "position": [
+            -33.493,
+            4.178,
+            5.14
+          ],
+          "rotation": [
+            3.141,
+            0,
+            3.141,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "杜华路"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "63a70102",
+          "name": "chezhan_zhanpaijiantoufan",
+          "code": "",
+          "position": [
+            -28.977,
+            4.179,
+            5.14
+          ],
+          "rotation": [
+            0,
+            3.142,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "开往开元路方向"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "63a70102",
+          "name": "chezhan_zhanpaijiantoufan",
+          "code": "",
+          "position": [
+            -19.815,
+            4.179,
+            5.14
+          ],
+          "rotation": [
+            -3.142,
+            0,
+            -3.142,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "开往开元路方向"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "63a70102",
+          "name": "chezhan_zhanpaijiantoufan",
+          "code": "",
+          "position": [
+            -10.963,
+            4.179,
+            5.14
+          ],
+          "rotation": [
+            -3.142,
+            0,
+            -3.142,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "开往开元路方向"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "63a70102",
+          "name": "chezhan_zhanpaijiantoufan",
+          "code": "",
+          "position": [
+            -1.833,
+            4.179,
+            5.14
+          ],
+          "rotation": [
+            -3.142,
+            0,
+            -3.142,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "开往开元路方向"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "63a70102",
+          "name": "chezhan_zhanpaijiantoufan",
+          "code": "",
+          "position": [
+            7.304,
+            4.179,
+            5.14
+          ],
+          "rotation": [
+            -3.142,
+            0,
+            -3.142,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "开往开元路方向"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "63a70102",
+          "name": "chezhan_zhanpaijiantoufan",
+          "code": "",
+          "position": [
+            16.579,
+            4.179,
+            5.14
+          ],
+          "rotation": [
+            -3.142,
+            0,
+            -3.142,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "开往开元路方向"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "63a70102",
+          "name": "chezhan_zhanpaijiantoufan",
+          "code": "",
+          "position": [
+            25.726,
+            4.179,
+            5.14
+          ],
+          "rotation": [
+            -3.142,
+            0,
+            -3.142,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "开往开元路方向"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "22485a15",
+          "name": "chezhan_zhanpai",
+          "code": "",
+          "position": [
+            32.27,
+            4.178,
+            -5.215
+          ],
+          "rotation": [
+            -3.142,
+            3.142,
+            -3.142,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "杜华路"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "63a70102",
+          "name": "chezhan_zhanpaijiantoufan",
+          "code": "",
+          "position": [
+            27.702,
+            4.179,
+            -5.215
+          ],
+          "rotation": [
+            3.141,
+            3.142,
+            3.141,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "开往下应南方向"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "22485a15",
+          "name": "chezhan_zhanpai",
+          "code": "",
+          "position": [
+            23.14,
+            4.178,
+            -5.215
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "杜华路"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "22485a15",
+          "name": "chezhan_zhanpai",
+          "code": "",
+          "position": [
+            14.001,
+            4.178,
+            -5.215
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "杜华路"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "22485a15",
+          "name": "chezhan_zhanpai",
+          "code": "",
+          "position": [
+            4.709,
+            4.178,
+            -5.215
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "杜华路"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "22485a15",
+          "name": "chezhan_zhanpai",
+          "code": "",
+          "position": [
+            -4.411,
+            4.178,
+            -5.215
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "杜华路"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "22485a15",
+          "name": "chezhan_zhanpai",
+          "code": "",
+          "position": [
+            -13.323,
+            4.178,
+            -5.215
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "杜华路"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "22485a15",
+          "name": "chezhan_zhanpai",
+          "code": "",
+          "position": [
+            -22.445,
+            4.178,
+            -5.215
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "杜华路"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "22485a15",
+          "name": "chezhan_zhanpai",
+          "code": "",
+          "position": [
+            -31.546,
+            4.178,
+            -5.215
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "杜华路"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "63a70102",
+          "name": "chezhan_zhanpaijiantoufan",
+          "code": "",
+          "position": [
+            18.403,
+            4.179,
+            -5.215
+          ],
+          "rotation": [
+            -0.001,
+            0,
+            -0.001,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "开往下应南方向"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "63a70102",
+          "name": "chezhan_zhanpaijiantoufan",
+          "code": "",
+          "position": [
+            9.272,
+            4.179,
+            -5.215
+          ],
+          "rotation": [
+            -0.001,
+            0,
+            -0.001,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "开往下应南方向"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "63a70102",
+          "name": "chezhan_zhanpaijiantoufan",
+          "code": "",
+          "position": [
+            0.158,
+            4.179,
+            -5.215
+          ],
+          "rotation": [
+            -0.001,
+            0,
+            -0.001,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "开往下应南方向"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "63a70102",
+          "name": "chezhan_zhanpaijiantoufan",
+          "code": "",
+          "position": [
+            -8.975,
+            4.179,
+            -5.215
+          ],
+          "rotation": [
+            -0.001,
+            0,
+            -0.001,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "开往下应南方向"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "63a70102",
+          "name": "chezhan_zhanpaijiantoufan",
+          "code": "",
+          "position": [
+            -17.868,
+            4.179,
+            -5.215
+          ],
+          "rotation": [
+            -0.001,
+            0,
+            -0.001,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "开往下应南方向"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "63a70102",
+          "name": "chezhan_zhanpaijiantoufan",
+          "code": "",
+          "position": [
+            -26.981,
+            4.179,
+            -5.215
+          ],
+          "rotation": [
+            -0.001,
+            0,
+            -0.001,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "开往下应南方向"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "efc372df",
+          "name": "PBM_S",
+          "code": "",
+          "position": [
+            0.032,
+            1.9,
+            5.33
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "关"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "97813b24",
+          "name": "PBM_X",
+          "code": "",
+          "position": [
+            -0.72,
+            1.9,
+            -5.416
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "关"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "08baec1a",
+          "name": "Station_pengzhuang",
+          "code": "",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "modelId": "4a82dae8",
+      "name": "Train_LieChe",
+      "code": "",
+      "position": [
+        0,
+        0.573,
+        7.525
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        "XYZ"
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "defaultStateSettings": [
+        {
+          "aspectName": "默认",
+          "stateValue": ""
+        }
+      ],
+      "visible": true,
+      "children": []
+    }
+  ],
+  "name": "模板车站"
+}

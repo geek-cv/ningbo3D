@@ -1,0 +1,44 @@
+{
+  "id": "e11cb716",
+  "name": "ChangShaDaDao_ZhanWai_SuiDao",
+  "categories": {
+    "默认标签组": "车站"
+  },
+  "boundingBox": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      215,
+      12.03,
+      24.53
+    ]
+  },
+  "description": "",
+  "stateAspects": [
+    {
+      "aspectName": "默认",
+      "affectingProperties": [
+        "COLOR"
+      ],
+      "stateValues": [],
+      "textStateSetting": {
+        "pivotPosition": [
+          0,
+          0,
+          0
+        ],
+        "fontSize": 0.2,
+        "fontColor": [
+          255,
+          255,
+          255
+        ],
+        "fontWeight": "REGULAR",
+        "defaultContent": "状态文字"
+      }
+    }
+  ]
+}

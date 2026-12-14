@@ -1,0 +1,50 @@
+[
+  {
+    "name": "桌瓶",
+    "folder": "",
+    "url": "samples/桌瓶.json",
+    "cover": "samples/桌瓶.jpg"
+  },
+  {
+    "name": "自建场景1",
+    "folder": "",
+    "url": "samples/自建场景1.json",
+    "cover": "samples/自建场景1.jpg"
+  },
+  {
+    "name": "4道岔（股道类型）",
+    "folder": "车站股道类型",
+    "url": "samples/4道岔.json",
+    "cover": "samples/4道岔.jpg"
+  },
+  {
+    "name": "宁机柜ATS（宁波8号线）",
+    "folder": "宁波地铁8号线",
+    "url": "samples/宁机柜ATS.json",
+    "cover": "samples/宁机柜ATS.jpg"
+  },
+  {
+    "name": "长沙机柜48U",
+    "folder": "",
+    "url": "samples/长沙机柜48U.json",
+    "cover": "samples/长沙机柜48U.jpg"
+  },
+  {
+    "name": "信号设备室-光达站",
+    "folder": "",
+    "url": "samples/信号设备室-光达站.json",
+    "cover": "samples/信号设备室-光达站.jpg"
+  },
+  {
+    "name": "模板车站",
+    "folder": "",
+    "url": "samples/模板车站.json",
+    "cover": "samples/模板车站.jpg"
+  },
+  {
+    "name": "全景-光达站",
+    "folder": "全景车站v1",
+    "url": "samples/光达.json",
+    "cover": "samples/光达.jpg"
+  }
+]

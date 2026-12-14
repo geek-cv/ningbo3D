@@ -1,0 +1,527 @@
+{
+  "id": "268cea06",
+  "name": "FL_GuiTi",
+  "categories": {
+    "默认标签组": "宁8_信号设备室",
+    "机柜类型": "FL"
+  },
+  "boundingBox": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.92,
+      2.25,
+      0.54
+    ]
+  },
+  "description": "",
+  "stateAspects": [
+    {
+      "aspectName": "开关",
+      "dataPropName": "",
+      "affectingProperties": [
+        "ROTATION",
+        "COLOR"
+      ],
+      "stateValues": [
+        {
+          "name": "关",
+          "dataPropValue": "",
+          "partSettings": [
+            {
+              "targetPartName": "网格004",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格004_1",
+              "color": [
+                37,
+                68,
+                160
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格004_2",
+              "color": [
+                37,
+                68,
+                160
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格004_3",
+              "color": [
+                37,
+                68,
+                160
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "hou_013",
+              "color": [
+                144,
+                144,
+                144
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "hou_013_1",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "hou_013_2",
+              "color": [
+                37,
+                68,
+                160
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "FL_HouMen_L",
+              "color": [
+                37,
+                68,
+                160
+              ],
+              "position": [
+                0.919999897480011,
+                0.02445397526025772,
+                -0.4293367266654968
+              ],
+              "rotation": [
+                90,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "qianmen_R",
+              "color": [
+                37,
+                68,
+                160
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "qianmen_R_1",
+              "color": [
+                144,
+                144,
+                144
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "qianmen_L",
+              "color": [
+                37,
+                68,
+                160
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "qianmen_L_1",
+              "color": [
+                144,
+                144,
+                144
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            }
+          ]
+        },
+        {
+          "name": "开",
+          "dataPropValue": "",
+          "partSettings": [
+            {
+              "targetPartName": "网格004",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格004_1",
+              "color": [
+                37,
+                68,
+                160
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格004_2",
+              "color": [
+                37,
+                68,
+                160
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格004_3",
+              "color": [
+                37,
+                68,
+                160
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "hou_013",
+              "color": [
+                144,
+                144,
+                144
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "hou_013_1",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "hou_013_2",
+              "color": [
+                37,
+                68,
+                160
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "FL_HouMen_L",
+              "color": [
+                37,
+                68,
+                160
+              ],
+              "position": [
+                0.919999897480011,
+                0.02445397526025772,
+                -0.4293367266654968
+              ],
+              "rotation": [
+                90,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "qianmen_R",
+              "color": [
+                37,
+                68,
+                160
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                -90
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "qianmen_R_1",
+              "color": [
+                144,
+                144,
+                144
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                -90
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "qianmen_L",
+              "color": [
+                37,
+                68,
+                160
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                90
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "qianmen_L_1",
+              "color": [
+                144,
+                144,
+                144
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                90
+              ],
+              "visible": true
+            }
+          ]
+        }
+      ],
+      "textStateSetting": {
+        "pivotPosition": [
+          0,
+          0,
+          0
+        ],
+        "fontSize": 0.2,
+        "fontColor": [
+          255,
+          255,
+          255
+        ],
+        "fontWeight": "REGULAR",
+        "defaultContent": "状态文字",
+        "textAlign": "center",
+        "verticalAlign": "center",
+        "areaSize": [
+          1,
+          0.5
+        ],
+        "padding": [
+          0.05,
+          0.05
+        ],
+        "backgroundUrl": ""
+      }
+    }
+  ]
+}

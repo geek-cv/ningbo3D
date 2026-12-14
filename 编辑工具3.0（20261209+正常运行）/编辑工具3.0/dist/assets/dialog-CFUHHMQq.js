@@ -1,0 +1,1 @@
+import{T as n}from"./index-BjokJ6nB.js";async function c(t,a,r={}){try{return await n.confirm(t,a,{type:"warning",...r}),!0}catch{return!1}}async function o(t,a,r={}){try{const{value:e}=await n.prompt(t,a,r);return e}catch{return null}}export{o as a,c as b};

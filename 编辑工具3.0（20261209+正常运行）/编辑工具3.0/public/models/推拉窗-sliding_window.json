@@ -1,0 +1,137 @@
+{
+  "id": "027b6e1d",
+  "name": "推拉窗-sliding_window",
+  "boundingBox": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.94,
+      0.84,
+      0.08
+    ]
+  },
+  "description": "",
+  "stateAspects": [
+    {
+      "aspectName": "默认",
+      "affectingProperties": [
+        "POSITION"
+      ],
+      "stateValues": [
+        {
+          "name": "关闭",
+          "partSettings": [
+            {
+              "targetPartName": "WindowLeafGlass",
+              "color": [
+                130,
+                130,
+                130
+              ],
+              "position": [
+                7,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "targetPartName": "WindowLeafFrame",
+              "color": [
+                149,
+                149,
+                149
+              ],
+              "position": [
+                7,
+                0,
+                -0.7
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "开启",
+          "partSettings": [
+            {
+              "targetPartName": "WindowLeafFrame",
+              "color": [
+                130,
+                130,
+                130
+              ],
+              "position": [
+                -35,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "targetPartName": "WindowLeafFrame",
+              "color": [
+                149,
+                149,
+                149
+              ],
+              "position": [
+                -32,
+                0,
+                -0.7
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "textStateSetting": {
+        "pivotPosition": [
+          0,
+          0.5,
+          0
+        ],
+        "fontSize": 0.1,
+        "fontColor": [
+          255,
+          255,
+          255
+        ],
+        "fontWeight": "REGULAR",
+        "defaultContent": "状态文字",
+        "textAlign": "center",
+        "verticalAlign": "center",
+        "areaSize": [
+          1,
+          0.5
+        ],
+        "padding": [
+          0.05,
+          0.05
+        ]
+      }
+    }
+  ],
+  "categories": {
+    "默认标签组": "测试"
+  }
+}

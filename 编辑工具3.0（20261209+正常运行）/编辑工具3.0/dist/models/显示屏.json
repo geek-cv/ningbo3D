@@ -1,0 +1,193 @@
+{
+  "id": "238cde49",
+  "name": "显示屏",
+  "boundingBox": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.5,
+      0.3,
+      0.04
+    ]
+  },
+  "description": "",
+  "stateAspects": [
+    {
+      "aspectName": "默认",
+      "affectingProperties": [
+        "TEXT"
+      ],
+      "stateValues": [
+        {
+          "name": "状态1",
+          "partSettings": [
+            {
+              "targetPartName": "Screen",
+              "color": [
+                26,
+                29,
+                39
+              ],
+              "position": [
+                0,
+                0.15000000596046448,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "状态2",
+          "partSettings": [
+            {
+              "targetPartName": "Screen",
+              "color": [
+                26,
+                29,
+                39
+              ],
+              "position": [
+                0,
+                0.15000000596046448,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "textStateSetting": {
+        "targetPartName": "Screen",
+        "pivotPosition": [
+          0,
+          0.15,
+          0.01
+        ],
+        "fontSize": 0.05,
+        "fontColor": [
+          59,
+          173,
+          166
+        ],
+        "fontWeight": "REGULAR",
+        "textAlign": "center",
+        "verticalAlign": "center",
+        "areaSize": [
+          1,
+          0.5
+        ],
+        "padding": [
+          0.05,
+          0.05
+        ]
+      }
+    },
+    {
+      "aspectName": "背景色",
+      "affectingProperties": [
+        "COLOR"
+      ],
+      "stateValues": [
+        {
+          "name": "黑色",
+          "partSettings": [
+            {
+              "targetPartName": "Screen",
+              "color": [
+                26,
+                29,
+                39
+              ],
+              "position": [
+                0,
+                0.15000000596046448,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "红色",
+          "partSettings": [
+            {
+              "targetPartName": "Screen",
+              "color": [
+                236,
+                29,
+                39
+              ],
+              "position": [
+                0,
+                0.15000000596046448,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "绿色",
+          "partSettings": [
+            {
+              "targetPartName": "Screen",
+              "color": [
+                34,
+                97,
+                39
+              ],
+              "position": [
+                0,
+                0.15000000596046448,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "textStateSetting": {
+        "targetPartName": "",
+        "pivotPosition": [
+          0,
+          0,
+          0
+        ],
+        "fontSize": 0.2,
+        "fontColor": [
+          255,
+          255,
+          255
+        ],
+        "fontWeight": "REGULAR"
+      }
+    }
+  ],
+  "categories": {
+    "默认标签组": "测试"
+  }
+}

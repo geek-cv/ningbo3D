@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Book xsi:noNamespaceSchemaLocation="book.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>车辆段区域</Name>
+  <RangeZoom>1</RangeZoom>
+  <ResolutionRatio>
+    <X>343.972</X>
+    <Y>257.594</Y>
+  </ResolutionRatio>
+  <PageRect index="">
+    <Name>瑞景道站联锁区1</Name>
+    <PageName>瑞景道站联锁区</PageName>
+    <FlipHorizontal>false</FlipHorizontal>
+    <Pos>
+      <X>0</X>
+      <Y>50.687</Y>
+    </Pos>
+    <Width>51.7796</Width>
+    <Height>68.4035</Height>
+    <PageCenter>
+      <X>0</X>
+      <Y>0</Y>
+    </PageCenter>
+    <ZoomRatio>1</ZoomRatio>
+  </PageRect>
+  <PageRect index="">
+    <Name>车辆段联锁区1</Name>
+    <PageName>车辆段联锁区</PageName>
+    <FlipHorizontal>false</FlipHorizontal>
+    <Pos>
+      <X>22.5825</X>
+      <Y>0</Y>
+    </Pos>
+    <Width>321.389</Width>
+    <Height>257.594</Height>
+    <PageCenter>
+      <X>0</X>
+      <Y>0</Y>
+    </PageCenter>
+    <ZoomRatio>1</ZoomRatio>
+  </PageRect>
+  <PageRect index="">
+    <Name>博览中心站联锁区1</Name>
+    <PageName>博览中心站联锁区</PageName>
+    <FlipHorizontal>false</FlipHorizontal>
+    <Pos>
+      <X>17.2257</X>
+      <Y>0</Y>
+    </Pos>
+    <Width>34.5539</Width>
+    <Height>257.594</Height>
+    <PageCenter>
+      <X>0</X>
+      <Y>0</Y>
+    </PageCenter>
+    <ZoomRatio>1</ZoomRatio>
+  </PageRect>
+</Book>

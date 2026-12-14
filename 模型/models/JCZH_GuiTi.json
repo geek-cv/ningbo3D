@@ -1,0 +1,413 @@
+{
+  "id": "84e3c117",
+  "name": "JCZH_GuiTi",
+  "categories": {
+    "默认标签组": "宁8_信号设备室",
+    "机柜类型": "监测组合柜"
+  },
+  "boundingBox": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.92,
+      2.25,
+      0.54
+    ]
+  },
+  "description": "",
+  "stateAspects": [
+    {
+      "aspectName": "开关",
+      "dataPropName": "",
+      "affectingProperties": [
+        "ROTATION",
+        "COLOR"
+      ],
+      "stateValues": [
+        {
+          "name": "关",
+          "dataPropValue": "",
+          "partSettings": [
+            {
+              "targetPartName": "网格",
+              "color": [
+                37,
+                68,
+                160
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格_1",
+              "color": [
+                37,
+                68,
+                160
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "hou_r网格001",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "hou_r网格001_1",
+              "color": [
+                254,
+                254,
+                254
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "JCZH_HouMen_L",
+              "color": [
+                37,
+                68,
+                160
+              ],
+              "position": [
+                0.919999897480011,
+                0.05691731721162796,
+                -0.4495750367641449
+              ],
+              "rotation": [
+                90,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "qian_l网格001",
+              "color": [
+                37,
+                68,
+                160
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "qian_l网格001_1",
+              "color": [
+                144,
+                144,
+                144
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "qian_l网格002",
+              "color": [
+                37,
+                68,
+                160
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "qian_l网格002_1",
+              "color": [
+                144,
+                144,
+                144
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            }
+          ]
+        },
+        {
+          "name": "开",
+          "dataPropValue": "",
+          "partSettings": [
+            {
+              "targetPartName": "网格",
+              "color": [
+                37,
+                68,
+                160
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "网格_1",
+              "color": [
+                37,
+                68,
+                160
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "hou_r网格001",
+              "color": [
+                37,
+                68,
+                160
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "hou_r网格001_1",
+              "color": [
+                37,
+                68,
+                160
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "JCZH_HouMen_L",
+              "color": [
+                37,
+                68,
+                160
+              ],
+              "position": [
+                0.919999897480011,
+                0.05691731721162796,
+                -0.4495750367641449
+              ],
+              "rotation": [
+                90,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "qian_l网格001",
+              "color": [
+                37,
+                68,
+                160
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                -90
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "qian_l网格001_1",
+              "color": [
+                144,
+                144,
+                144
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                -90
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "qian_l网格002",
+              "color": [
+                37,
+                68,
+                160
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                90
+              ],
+              "visible": true
+            },
+            {
+              "targetPartName": "qian_l网格002_1",
+              "color": [
+                144,
+                144,
+                144
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                90
+              ],
+              "visible": true
+            }
+          ]
+        }
+      ],
+      "textStateSetting": {
+        "pivotPosition": [
+          0,
+          0,
+          0
+        ],
+        "fontSize": 0.2,
+        "fontColor": [
+          255,
+          255,
+          255
+        ],
+        "fontWeight": "REGULAR",
+        "defaultContent": "状态文字",
+        "textAlign": "center",
+        "verticalAlign": "center",
+        "areaSize": [
+          1,
+          0.5
+        ],
+        "padding": [
+          0.05,
+          0.05
+        ],
+        "backgroundUrl": ""
+      }
+    }
+  ]
+}
