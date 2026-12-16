@@ -1,0 +1,134 @@
+[
+  {
+    "id": "c6d3c87f",
+    "name": "ATS_GuiTi"
+  },
+  {
+    "id": "03f1d3bd",
+    "name": "BanKa_DCLS_K"
+  },
+  {
+    "id": "03593a27",
+    "name": "BanKa_KB"
+  },
+  {
+    "id": "bd00d93b",
+    "name": "BanKa_KBB"
+  },
+  {
+    "id": "c1c37abb",
+    "name": "BanKa_MIC"
+  },
+  {
+    "id": "f6b92319",
+    "name": "BanKa_SMG"
+  },
+  {
+    "id": "2be93843",
+    "name": "diaoding"
+  },
+  {
+    "id": "947a3fac",
+    "name": "GaiBan_1U_ChangSha_I_CaiJi"
+  },
+  {
+    "id": "d1ab13a3",
+    "name": "GaiBan_1U_ChangSha_I_LianSuo"
+  },
+  {
+    "id": "d4543099",
+    "name": "GaiBan_1U_ChangSha_I_QuCai"
+  },
+  {
+    "id": "982a8e8a",
+    "name": "GaiBan_1U_ChangSha_I_QuDong"
+  },
+  {
+    "id": "ab5c7b85",
+    "name": "GaiBan_1U_ChangSha_Kong"
+  },
+  {
+    "id": "b4d9b23f",
+    "name": "GaiBan_2U_ChangSha_Kong"
+  },
+  {
+    "id": "c28d9d45",
+    "name": "GaiBan_3U_ChangSha_Kong"
+  },
+  {
+    "id": "47865baf",
+    "name": "GuiTi_48U_ChangSha"
+  },
+  {
+    "id": "24a46676",
+    "name": "House"
+  },
+  {
+    "id": "9a6988a6",
+    "name": "LEU"
+  },
+  {
+    "id": "066c2a0c",
+    "name": "计轴柜"
+  },
+  {
+    "id": "327808c0",
+    "name": "JCG"
+  },
+  {
+    "id": "36f5e8fe",
+    "name": "JCG_Ding"
+  },
+  {
+    "id": "583f3be5",
+    "name": "防雷分线柜(铁大)"
+  },
+  {
+    "id": "a28fab8d",
+    "name": "联锁开关柜（新增）"
+  },
+  {
+    "id": "a0d651c9",
+    "name": "dcs柜（国利网安）"
+  },
+  {
+    "id": "a6f8470b",
+    "name": "电源屏柜(鼎汉)"
+  },
+  {
+    "id": "e76cfa45",
+    "name": "BanKa_CI_DC"
+  },
+  {
+    "id": "413fd525",
+    "name": "BanKa_CI_IO"
+  },
+  {
+    "id": "cb41e44e",
+    "name": "BanKa_CI_LS"
+  },
+  {
+    "id": "1fdcc462",
+    "name": "BanKa_CI_XH"
+  },
+  {
+    "id": "8ee3c148",
+    "name": "CI_KB"
+  },
+  {
+    "id": "9da9bf2c",
+    "name": "LEU_KB"
+  },
+  {
+    "id": "35fe12b1",
+    "name": "DYP_KB"
+  },
+  {
+    "id": "55b6ba2b",
+    "name": "FM"
+  },
+  {
+    "id": "bf94bd02",
+    "name": "TE1"
+  }
+]

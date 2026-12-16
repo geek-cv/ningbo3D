@@ -1,0 +1,1731 @@
+[
+  {
+    "id": "c6d3c87f",
+    "name": "ATS_GuiTi",
+    "categories": {
+      "默认标签组": "宁8_信号设备室",
+      "机柜类型": "ATS"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.6,
+        2.3,
+        0.87
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "开关",
+        "affectingProperties": [
+          "ROTATION"
+        ],
+        "stateValues": [
+          {
+            "name": "关",
+            "partSettings": [
+              {
+                "targetPartName": "网格013",
+                "color": [
+                  254,
+                  254,
+                  254
+                ],
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0
+                ],
+                "visible": true
+              },
+              {
+                "targetPartName": "网格013_1",
+                "color": [
+                  144,
+                  144,
+                  144
+                ],
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0
+                ],
+                "visible": true
+              }
+            ]
+          },
+          {
+            "name": "开",
+            "partSettings": [
+              {
+                "targetPartName": "网格013",
+                "color": [
+                  254,
+                  254,
+                  254
+                ],
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  -150
+                ],
+                "visible": true
+              },
+              {
+                "targetPartName": "网格013_1",
+                "color": [
+                  144,
+                  144,
+                  144
+                ],
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  -150
+                ],
+                "visible": true
+              }
+            ]
+          }
+        ],
+        "textStateSetting": {
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR",
+          "defaultContent": "状态文字",
+          "textAlign": "center",
+          "verticalAlign": "center",
+          "areaSize": [
+            1,
+            0.5
+          ],
+          "padding": [
+            0.05,
+            0.05
+          ]
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "ATS_GuiTi.glb",
+    "cover": "ATS_GuiTi.jpg"
+  },
+  {
+    "id": "03f1d3bd",
+    "name": "BanKa_DCLS_K",
+    "categories": {
+      "默认标签组": "列车"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.03,
+        0.26,
+        0.36
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "BanKa_DCLS_K.glb",
+    "cover": "BanKa_DCLS_K.jpg"
+  },
+  {
+    "id": "03593a27",
+    "name": "BanKa_KB",
+    "categories": {
+      "默认标签组": "宁慈线_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.02,
+        0.32,
+        0.41
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "BanKa_KB.glb",
+    "cover": "BanKa_KB.jpg"
+  },
+  {
+    "id": "bd00d93b",
+    "name": "BanKa_KBB",
+    "categories": {
+      "默认标签组": "宁慈线_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.01,
+        0.32,
+        0.41
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "BanKa_KBB.glb",
+    "cover": "BanKa_KBB.jpg"
+  },
+  {
+    "id": "c1c37abb",
+    "name": "BanKa_MIC",
+    "categories": {
+      "默认标签组": "宁慈线_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.02,
+        0.32,
+        0.42
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "BanKa_MIC.glb",
+    "cover": "BanKa_MIC.jpg"
+  },
+  {
+    "id": "f6b92319",
+    "name": "BanKa_SMG",
+    "categories": {
+      "默认标签组": "宁慈线_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.04,
+        0.32,
+        0.42
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "BanKa_SMG.glb",
+    "cover": "BanKa_SMG.jpg"
+  },
+  {
+    "id": "2be93843",
+    "name": "diaoding",
+    "categories": {
+      "默认标签组": "房子"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        12.32,
+        0.87,
+        7.79
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR",
+          "defaultContent": "状态文字",
+          "textAlign": "center",
+          "verticalAlign": "center",
+          "areaSize": [
+            1,
+            0.5
+          ],
+          "padding": [
+            0.05,
+            0.05
+          ]
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "diaoding.glb",
+    "cover": "diaoding.jpg"
+  },
+  {
+    "id": "947a3fac",
+    "name": "GaiBan_1U_ChangSha_I_CaiJi",
+    "categories": {
+      "默认标签组": "宁慈线_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.58,
+        0.05,
+        0.03
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "GaiBan_1U_ChangSha_I_CaiJi.glb",
+    "cover": "GaiBan_1U_ChangSha_I_CaiJi.jpg"
+  },
+  {
+    "id": "d1ab13a3",
+    "name": "GaiBan_1U_ChangSha_I_LianSuo",
+    "categories": {
+      "默认标签组": "宁慈线_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.58,
+        0.05,
+        0.03
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "GaiBan_1U_ChangSha_I_LianSuo.glb",
+    "cover": "GaiBan_1U_ChangSha_I_LianSuo.jpg"
+  },
+  {
+    "id": "d4543099",
+    "name": "GaiBan_1U_ChangSha_I_QuCai",
+    "categories": {
+      "默认标签组": "宁慈线_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.58,
+        0.05,
+        0.03
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "GaiBan_1U_ChangSha_I_QuCai.glb",
+    "cover": "GaiBan_1U_ChangSha_I_QuCai.jpg"
+  },
+  {
+    "id": "982a8e8a",
+    "name": "GaiBan_1U_ChangSha_I_QuDong",
+    "categories": {
+      "默认标签组": "宁慈线_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.58,
+        0.05,
+        0.03
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "GaiBan_1U_ChangSha_I_QuDong.glb",
+    "cover": "GaiBan_1U_ChangSha_I_QuDong.jpg"
+  },
+  {
+    "id": "ab5c7b85",
+    "name": "GaiBan_1U_ChangSha_Kong",
+    "categories": {
+      "默认标签组": "宁慈线_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.58,
+        0.05,
+        0.03
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "GaiBan_1U_ChangSha_Kong.glb",
+    "cover": "GaiBan_1U_ChangSha_Kong.jpg"
+  },
+  {
+    "id": "b4d9b23f",
+    "name": "GaiBan_2U_ChangSha_Kong",
+    "categories": {
+      "默认标签组": "宁慈线_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.58,
+        0.1,
+        0.03
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "GaiBan_2U_ChangSha_Kong.glb",
+    "cover": "GaiBan_2U_ChangSha_Kong.jpg"
+  },
+  {
+    "id": "c28d9d45",
+    "name": "GaiBan_3U_ChangSha_Kong",
+    "categories": {
+      "默认标签组": "宁慈线_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.58,
+        0.16,
+        0.03
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "GaiBan_3U_ChangSha_Kong.glb",
+    "cover": "GaiBan_3U_ChangSha_Kong.jpg"
+  },
+  {
+    "id": "47865baf",
+    "name": "GuiTi_48U_ChangSha",
+    "categories": {
+      "默认标签组": "宁慈线_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.72,
+        2.82,
+        0.91
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "开关",
+        "affectingProperties": [
+          "ROTATION"
+        ],
+        "stateValues": [
+          {
+            "name": "关",
+            "partSettings": [
+              {
+                "targetPartName": "网格",
+                "color": [
+                  254,
+                  254,
+                  254
+                ],
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0
+                ],
+                "visible": true
+              },
+              {
+                "targetPartName": "网格_1",
+                "color": [
+                  144,
+                  144,
+                  144
+                ],
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0
+                ],
+                "visible": true
+              }
+            ]
+          },
+          {
+            "name": "开",
+            "partSettings": [
+              {
+                "targetPartName": "网格",
+                "color": [
+                  254,
+                  254,
+                  254
+                ],
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  -130
+                ],
+                "visible": true
+              },
+              {
+                "targetPartName": "网格_1",
+                "color": [
+                  144,
+                  144,
+                  144
+                ],
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  -130
+                ],
+                "visible": true
+              }
+            ]
+          }
+        ],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "GuiTi_48U_ChangSha.glb",
+    "cover": "GuiTi_48U_ChangSha.jpg"
+  },
+  {
+    "id": "24a46676",
+    "name": "House",
+    "categories": {
+      "默认标签组": "房子"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        12.32,
+        3.21,
+        7.79
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "House.glb",
+    "cover": "House.jpg"
+  },
+  {
+    "id": "9a6988a6",
+    "name": "LEU",
+    "categories": {
+      "默认标签组": "宁慈_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.8754,
+        2.5256,
+        0.7063
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "LEU.glb"
+  },
+  {
+    "id": "066c2a0c",
+    "name": "计轴柜",
+    "categories": {
+      "默认标签组": "宁慈_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.875,
+        2.526,
+        0.629
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "计轴柜.glb"
+  },
+  {
+    "id": "327808c0",
+    "name": "JCG",
+    "categories": {
+      "默认标签组": "宁慈_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.8754,
+        2.5256,
+        0.6288
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "JCG.glb"
+  },
+  {
+    "id": "36f5e8fe",
+    "name": "JCG_Ding",
+    "categories": {
+      "默认标签组": "宁慈_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.8754,
+        2.5256,
+        0.6288
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "JCG_Ding.glb"
+  },
+  {
+    "id": "583f3be5",
+    "name": "防雷分线柜(铁大)",
+    "categories": {
+      "默认标签组": "宁慈_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.9175,
+        2.5256,
+        0.9909
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "防雷分线柜(铁大).glb"
+  },
+  {
+    "id": "a28fab8d",
+    "name": "联锁开关柜（新增）",
+    "categories": {
+      "默认标签组": "宁慈_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.9175,
+        2.5256,
+        0.9909
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "联锁开关柜（新增）.glb"
+  },
+  {
+    "id": "a0d651c9",
+    "name": "dcs柜（国利网安）",
+    "categories": {
+      "默认标签组": "宁慈_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.8754,
+        2.5256,
+        0.6288
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "dcs柜（国利网安）.glb"
+  },
+  {
+    "id": "a6f8470b",
+    "name": "电源屏柜(鼎汉)",
+    "categories": {
+      "默认标签组": "宁慈_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.8754,
+        2.5256,
+        0.6288
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "电源屏柜(鼎汉).glb"
+  },
+  {
+    "id": "e76cfa45",
+    "name": "BanKa_CI_DC",
+    "categories": {
+      "默认标签组": "宁慈_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.0349,
+        0.2655,
+        0.3463
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "BanKa_CI_DC.glb"
+  },
+  {
+    "id": "413fd525",
+    "name": "BanKa_CI_IO",
+    "categories": {
+      "默认标签组": "宁慈_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.0251,
+        0.2655,
+        0.3463
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "BanKa_CI_IO.glb"
+  },
+  {
+    "id": "cb41e44e",
+    "name": "BanKa_CI_LS",
+    "categories": {
+      "默认标签组": "宁慈_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.0349,
+        0.2655,
+        0.3463
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "BanKa_CI_LS.glb"
+  },
+  {
+    "id": "1fdcc462",
+    "name": "BanKa_CI_XH",
+    "categories": {
+      "默认标签组": "宁慈_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.0349,
+        0.2655,
+        0.3463
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "BanKa_CI_XH.glb"
+  },
+  {
+    "id": "8ee3c148",
+    "name": "CI_KB",
+    "categories": {
+      "默认标签组": "宁慈_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.0204,
+        0.2655,
+        0.3327
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "CI_KB.glb"
+  },
+  {
+    "id": "9da9bf2c",
+    "name": "LEU_KB",
+    "categories": {
+      "默认标签组": "宁慈_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.1856,
+        0.1913,
+        0.0635
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "LEU_KB.glb"
+  },
+  {
+    "id": "35fe12b1",
+    "name": "DYP_KB",
+    "categories": {
+      "默认标签组": "宁慈_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.0479,
+        0.1795,
+        0.0669
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "DYP_KB.glb"
+  },
+  {
+    "id": "55b6ba2b",
+    "name": "FM",
+    "categories": {
+      "默认标签组": "宁慈_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.0708,
+        0.1795,
+        0.0998
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "FM.glb"
+  },
+  {
+    "id": "bf94bd02",
+    "name": "TE1",
+    "categories": {
+      "默认标签组": "宁慈_信号设备室"
+    },
+    "boundingBox": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.0642,
+        0.1795,
+        0.0669
+      ]
+    },
+    "description": "",
+    "stateAspects": [
+      {
+        "aspectName": "默认",
+        "affectingProperties": [
+          "COLOR"
+        ],
+        "stateValues": [],
+        "textStateSetting": {
+          "targetPartName": "",
+          "pivotPosition": [
+            0,
+            0,
+            0
+          ],
+          "fontSize": 0.2,
+          "fontColor": [
+            255,
+            255,
+            255
+          ],
+          "fontWeight": "REGULAR"
+        }
+      }
+    ],
+    "tags": [],
+    "modelUrl": "TE1.glb"
+  }
+]
