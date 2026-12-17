@@ -1,0 +1,1238 @@
+{
+  "version": 1,
+  "boundingBox": {
+    "center": [
+      0.327,
+      1.152,
+      -0.106
+    ],
+    "size": [
+      0.655,
+      2.304,
+      1.411
+    ]
+  },
+  "cameras": [],
+  "models": [
+    {
+      "modelId": "c6d3c87f",
+      "name": "机柜_联锁执行柜",
+      "code": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        "XYZ"
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "defaultStateSettings": [
+        {
+          "aspectName": "开关",
+          "stateValue": "开"
+        }
+      ],
+      "visible": true,
+      "children": [
+        {
+          "modelId": "69e511a0",
+          "name": "zc_KaiGuanDi",
+          "code": "",
+          "position": [
+            0.059,
+            0.319,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "48971157",
+          "name": "zc_KaiGuan",
+          "code": "",
+          "position": [
+            0.293,
+            0.357,
+            -0.111
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "48971157",
+          "name": "zc_KaiGuan",
+          "code": "",
+          "position": [
+            0.256,
+            0.357,
+            -0.111
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "48971157",
+          "name": "zc_KaiGuan",
+          "code": "",
+          "position": [
+            0.219,
+            0.357,
+            -0.111
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "48971157",
+          "name": "zc_KaiGuan",
+          "code": "",
+          "position": [
+            0.132,
+            0.357,
+            -0.111
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "48971157",
+          "name": "zc_KaiGuan",
+          "code": "",
+          "position": [
+            0.169,
+            0.357,
+            -0.111
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "48971157",
+          "name": "zc_KaiGuan",
+          "code": "",
+          "position": [
+            0.132,
+            0.182,
+            -0.111
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "9e3c9c0d",
+          "name": "zc_Bian",
+          "code": "",
+          "position": [
+            0.059,
+            1.207,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "9e3c9c0d",
+          "name": "zc_Bian",
+          "code": "",
+          "position": [
+            0.541,
+            1.473,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            -3.141,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "ba2017e5",
+          "name": "CI_Di",
+          "code": "",
+          "position": [
+            0.059,
+            0.046,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "3e655f19",
+          "name": "CI_Zhong",
+          "code": "",
+          "position": [
+            0.059,
+            0.275,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "6a6f2e13",
+          "name": "CI_kaiguandi",
+          "code": "",
+          "position": [
+            0.059,
+            0.14,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "15476369",
+          "name": "CI_kai",
+          "code": "",
+          "position": [
+            0.357,
+            0.182,
+            -0.109
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "3e655f19",
+          "name": "CI_Zhong",
+          "code": "",
+          "position": [
+            0.059,
+            0.452,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "a77760cf",
+          "name": "CI_xia",
+          "code": "",
+          "position": [
+            0.059,
+            0.497,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "3e655f19",
+          "name": "CI_Zhong",
+          "code": "",
+          "position": [
+            0.059,
+            0.63,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "2535f19c",
+          "name": "CI_XinHao",
+          "code": "",
+          "position": [
+            0.059,
+            0.94,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "dcce1ada",
+          "name": "CI_Ding",
+          "code": "",
+          "position": [
+            0.059,
+            0.985,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "dcce1ada",
+          "name": "CI_Ding",
+          "code": "",
+          "position": [
+            0.059,
+            1.029,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "dcce1ada",
+          "name": "CI_Ding",
+          "code": "",
+          "position": [
+            0.059,
+            1.073,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "dcce1ada",
+          "name": "CI_Ding",
+          "code": "",
+          "position": [
+            0.059,
+            1.118,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "dcce1ada",
+          "name": "CI_Ding",
+          "code": "",
+          "position": [
+            0.059,
+            1.162,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "2535f19c",
+          "name": "CI_XinHao",
+          "code": "",
+          "position": [
+            0.059,
+            1.473,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "dcce1ada",
+          "name": "CI_Ding",
+          "code": "",
+          "position": [
+            0.059,
+            1.517,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "dcce1ada",
+          "name": "CI_Ding",
+          "code": "",
+          "position": [
+            0.059,
+            1.561,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "dcce1ada",
+          "name": "CI_Ding",
+          "code": "",
+          "position": [
+            0.059,
+            1.605,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "dcce1ada",
+          "name": "CI_Ding",
+          "code": "",
+          "position": [
+            0.059,
+            1.65,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "dcce1ada",
+          "name": "CI_Ding",
+          "code": "",
+          "position": [
+            0.059,
+            1.694,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "2535f19c",
+          "name": "CI_XinHao",
+          "code": "",
+          "position": [
+            0.059,
+            2.005,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "dcce1ada",
+          "name": "CI_Ding",
+          "code": "",
+          "position": [
+            0.059,
+            2.05,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "31edf1dd",
+          "name": "CI_DingZi",
+          "code": "",
+          "position": [
+            0.059,
+            2.091,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "9e3c9c0d",
+          "name": "zc_Bian",
+          "code": "",
+          "position": [
+            0.541,
+            0.94,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            -3.141,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "9e3c9c0d",
+          "name": "zc_Bian",
+          "code": "",
+          "position": [
+            0.059,
+            1.738,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "9e3c9c0d",
+          "name": "zc_Bian",
+          "code": "",
+          "position": [
+            0.541,
+            2.004,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            -3.141,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "9e3c9c0d",
+          "name": "zc_Bian",
+          "code": "",
+          "position": [
+            0.059,
+            0.674,
+            -0.08
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "bf9f34f3",
+          "name": "CI_beizhong",
+          "code": "",
+          "position": [
+            0.085,
+            1.739,
+            -0.416
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "bf9f34f3",
+          "name": "CI_beizhong",
+          "code": "",
+          "position": [
+            0.085,
+            1.203,
+            -0.416
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "bf9f34f3",
+          "name": "CI_beizhong",
+          "code": "",
+          "position": [
+            0.085,
+            0.674,
+            -0.416
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "1c9f8328",
+          "name": "占位立方体",
+          "code": "Box-1",
+          "position": [
+            0.088,
+            1.738,
+            -0.079
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "1c9f8328",
+          "name": "占位立方体",
+          "code": "Box-2",
+          "position": [
+            0.088,
+            1.207,
+            -0.079
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "1c9f8328",
+          "name": "占位立方体",
+          "code": "Box-3",
+          "position": [
+            0.088,
+            0.674,
+            -0.081
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "name": "机柜_联锁执行柜"
+}

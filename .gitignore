@@ -1,0 +1,6 @@
+# macOS
+.DS_Store
+
+# 构建缓存
+.vite/
+__pycache__/

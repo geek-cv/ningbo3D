@@ -1,0 +1,1004 @@
+{
+  "version": 1,
+  "boundingBox": {
+    "center": [
+      0.4,
+      1.125,
+      -0.4
+    ],
+    "size": [
+      0.8,
+      2.25,
+      0.8
+    ]
+  },
+  "cameras": [],
+  "models": [
+    {
+      "modelId": "3414ac9d",
+      "name": "机柜_电源屏C",
+      "code": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        "XYZ"
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "defaultStateSettings": [
+        {
+          "aspectName": "默认",
+          "stateValue": "状态1"
+        }
+      ],
+      "visible": true,
+      "children": [
+        {
+          "modelId": "91eead72",
+          "name": "DYP_Xin_BeiBu",
+          "code": "",
+          "position": [
+            0.038,
+            0.082,
+            -0.744
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "状态1"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "3485efb7",
+          "name": "DYP_Xin_DingBan",
+          "code": "",
+          "position": [
+            0.036,
+            2.03,
+            -0.014
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "状态1"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "cb50452a",
+          "name": "DYP_Xin_Ban_C",
+          "code": "",
+          "position": [
+            0.036,
+            1.995,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "状态1"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "8e9a849f",
+          "name": "DYP_Xin_DiBan",
+          "code": "",
+          "position": [
+            0.036,
+            0.075,
+            -0.014
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "状态1"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "a071b33a",
+          "name": "DYP_Xin_Ban_D",
+          "code": "",
+          "position": [
+            0.036,
+            0.602,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "状态1"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "8e9a849f",
+          "name": "DYP_Xin_DiBan",
+          "code": "",
+          "position": [
+            0.036,
+            0.629,
+            -0.014
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "状态1"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "a071b33a",
+          "name": "DYP_Xin_Ban_D",
+          "code": "",
+          "position": [
+            0.036,
+            1.152,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "状态1"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "e8b15aa6",
+          "name": "DYP_Xin_Ban_02",
+          "code": "",
+          "position": [
+            0.582,
+            0.939,
+            -0.009
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "e8b15aa6",
+          "name": "DYP_Xin_Ban_02",
+          "code": "",
+          "position": [
+            0.582,
+            0.776,
+            -0.009
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "dffc900b",
+          "name": "DYP_Xin_Ban_06",
+          "code": "POWER_CPSC",
+          "position": [
+            0.189,
+            0.388,
+            -0.01
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "C屏输出断路器"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "36d9d72b",
+          "name": "DYP_Xin_Ban_01",
+          "code": "",
+          "position": [
+            0.191,
+            2.075,
+            -0.009
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            0.75,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "状态1"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "a071b33a",
+          "name": "DYP_Xin_Ban_D",
+          "code": "",
+          "position": [
+            0.036,
+            1.567,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "状态1"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "3485efb7",
+          "name": "DYP_Xin_DingBan",
+          "code": "",
+          "position": [
+            0.036,
+            1.597,
+            -0.014
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            2.85,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "状态1"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "3485efb7",
+          "name": "DYP_Xin_DingBan",
+          "code": "",
+          "position": [
+            0.036,
+            1.172,
+            -0.014
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            2.85,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "状态1"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "e8b15aa6",
+          "name": "DYP_Xin_Ban_02",
+          "code": "POWER_JSXLZDCSYXWJDY1",
+          "position": [
+            0.04,
+            0.939,
+            -0.009
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "DCS有线网柜电源1"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "e8b15aa6",
+          "name": "DYP_Xin_Ban_02",
+          "code": "POWER_JSXLZDCSYXWJDY2",
+          "position": [
+            0.04,
+            0.776,
+            -0.009
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "DCS有线网柜电源2"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "e8b15aa6",
+          "name": "DYP_Xin_Ban_02",
+          "code": "POWER_JSXLZJZJJZJDY1",
+          "position": [
+            0.221,
+            0.939,
+            -0.009
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "计轴机柜主机电源1"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "e8b15aa6",
+          "name": "DYP_Xin_Ban_02",
+          "code": "POWER_JSXLZJZJJZJDY2",
+          "position": [
+            0.221,
+            0.776,
+            -0.009
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "计轴机柜主机电源2"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "e8b15aa6",
+          "name": "DYP_Xin_Ban_02",
+          "code": "",
+          "position": [
+            0.401,
+            0.939,
+            -0.009
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "e8b15aa6",
+          "name": "DYP_Xin_Ban_02",
+          "code": "",
+          "position": [
+            0.401,
+            0.776,
+            -0.009
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "e8b15aa6",
+          "name": "DYP_Xin_Ban_02",
+          "code": "POWER_JSXLZAC220VYLDY3",
+          "position": [
+            0.49,
+            0.233,
+            -0.009
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "AC220V预备电源3"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "e8b15aa6",
+          "name": "DYP_Xin_Ban_02",
+          "code": "POWER_JSXLZAC220VYLDY2",
+          "position": [
+            0.312,
+            0.233,
+            -0.009
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "AC220V预备电源2"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "e8b15aa6",
+          "name": "DYP_Xin_Ban_02",
+          "code": "POWER_JSXLZAC220VYLDY1",
+          "position": [
+            0.134,
+            0.233,
+            -0.009
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "AC220V预备电源1"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "0b85c4cf",
+          "name": "DYP_Xin_Ban_08",
+          "code": "POWER_CPM11",
+          "position": [
+            0.042,
+            1.694,
+            -0.009
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "计轴机柜磁头电源2"
+            },
+            {
+              "aspectName": "方面2",
+              "stateValue": "DC120V备用回路2"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "0b85c4cf",
+          "name": "DYP_Xin_Ban_08",
+          "code": "POWER_CPM12",
+          "position": [
+            0.22,
+            1.694,
+            -0.009
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "计轴机柜磁头电源2"
+            },
+            {
+              "aspectName": "方面2",
+              "stateValue": "DC120V备用回路2"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "22109c4c",
+          "name": "DYP_Xin_Ban_09",
+          "code": "POWER_CPM13",
+          "position": [
+            0.401,
+            1.663,
+            -0.009
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "第一行",
+              "stateValue": "下行电源"
+            },
+            {
+              "aspectName": "第二行",
+              "stateValue": "指示灯驱动电源"
+            },
+            {
+              "aspectName": "第三行",
+              "stateValue": ""
+            },
+            {
+              "aspectName": "第四行",
+              "stateValue": "电源下行"
+            },
+            {
+              "aspectName": "第五行",
+              "stateValue": "DC24V备用回路2"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "22109c4c",
+          "name": "DYP_Xin_Ban_09",
+          "code": "POWER_CPM14",
+          "position": [
+            0.581,
+            1.663,
+            -0.009
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "第一行",
+              "stateValue": "下行电源"
+            },
+            {
+              "aspectName": "第二行",
+              "stateValue": "指示灯驱动电源"
+            },
+            {
+              "aspectName": "第三行",
+              "stateValue": ""
+            },
+            {
+              "aspectName": "第四行",
+              "stateValue": "电源下行"
+            },
+            {
+              "aspectName": "第五行",
+              "stateValue": "DC24V备用回路2"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "0b85c4cf",
+          "name": "DYP_Xin_Ban_08",
+          "code": "POWER_CPM21",
+          "position": [
+            0.042,
+            1.256,
+            -0.009
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "下行电源"
+            },
+            {
+              "aspectName": "方面2",
+              "stateValue": "指示灯驱动电源段塘"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "0b85c4cf",
+          "name": "DYP_Xin_Ban_08",
+          "code": "POWER_CPM22",
+          "position": [
+            0.221,
+            1.256,
+            -0.009
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "下行电源"
+            },
+            {
+              "aspectName": "方面2",
+              "stateValue": "指示灯驱动电源南苑"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "0b85c4cf",
+          "name": "DYP_Xin_Ban_08",
+          "code": "POWER_CPM23",
+          "position": [
+            0.399,
+            1.256,
+            -0.009
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "防淹门电源下行段塘"
+            },
+            {
+              "aspectName": "方面2",
+              "stateValue": "DC24V`60V备用回路2"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "0b85c4cf",
+          "name": "DYP_Xin_Ban_08",
+          "code": "",
+          "position": [
+            0.576,
+            1.256,
+            -0.009
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            },
+            {
+              "aspectName": "方面2",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "name": "机柜_电源屏机柜C"
+}

@@ -1,0 +1,2458 @@
+{
+  "version": 1,
+  "boundingBox": {
+    "center": [
+      20831.349,
+      3.269,
+      7.577
+    ],
+    "size": [
+      73.028,
+      3.898,
+      3.069
+    ]
+  },
+  "cameras": [],
+  "models": [
+    {
+      "modelId": "4a82dae8",
+      "name": "Train_LieChe",
+      "code": "",
+      "position": [
+        20831.353,
+        0,
+        7.577
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        "XYZ"
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "defaultStateSettings": [
+        {
+          "aspectName": "默认",
+          "stateValue": ""
+        }
+      ],
+      "visible": true,
+      "children": [
+        {
+          "modelId": "785d5f53",
+          "name": "机柜_ATC柜_I端",
+          "code": "",
+          "position": [
+            12.481,
+            2.818,
+            0.793
+          ],
+          "rotation": [
+            0,
+            3.142,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": [
+            {
+              "modelId": "baaa4bde",
+              "name": "BanKa_SDI_K",
+              "code": "I_SIO2_2",
+              "position": [
+                0.403,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "773a40d6",
+              "name": "BanKa_SMG_K",
+              "code": "I_atpdetailfault_b11",
+              "position": [
+                0.301,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "dc8ae8a1",
+              "name": "BanKa_dingbanka01",
+              "code": "",
+              "position": [
+                0.057,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "dc8ae8a1",
+              "name": "BanKa_dingbanka01",
+              "code": "",
+              "position": [
+                0.078,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "dc8ae8a1",
+              "name": "BanKa_dingbanka01",
+              "code": "",
+              "position": [
+                0.098,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "dc8ae8a1",
+              "name": "BanKa_dingbanka01",
+              "code": "",
+              "position": [
+                0.138,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "dc8ae8a1",
+              "name": "BanKa_dingbanka01",
+              "code": "",
+              "position": [
+                0.118,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "dc8ae8a1",
+              "name": "BanKa_dingbanka01",
+              "code": "",
+              "position": [
+                0.158,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "dc8ae8a1",
+              "name": "BanKa_dingbanka01",
+              "code": "",
+              "position": [
+                0.179,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "c0c66c63",
+              "name": "BanKa_dingbanka05",
+              "code": "",
+              "position": [
+                0.301,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "93a8cd21",
+              "name": "BanKa_dingbanka03",
+              "code": "",
+              "position": [
+                0.413,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "bb55b0a7",
+              "name": "BanKa_dingbanka02",
+              "code": "",
+              "position": [
+                0.199,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "b78d2a25",
+              "name": "BanKa_dingbanka04",
+              "code": "",
+              "position": [
+                0.27,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "93a8cd21",
+              "name": "BanKa_dingbanka03",
+              "code": "",
+              "position": [
+                0.24,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "bb55b0a7",
+              "name": "BanKa_dingbanka02",
+              "code": "",
+              "position": [
+                0.443,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "14f967c2",
+              "name": "BanKa_dingbanka06",
+              "code": "",
+              "position": [
+                0.331,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "b78d2a25",
+              "name": "BanKa_dingbanka04",
+              "code": "",
+              "position": [
+                0.382,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "baaa4bde",
+              "name": "BanKa_SDI_K",
+              "code": "I_SIO1_2",
+              "position": [
+                0.158,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "773a40d6",
+              "name": "BanKa_SMG_K",
+              "code": "I_atpdetailfault_b10",
+              "position": [
+                0.26,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "606bfd8a",
+              "name": "BanKa_KB",
+              "code": "",
+              "position": [
+                0.281,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "d9da218b",
+              "name": "BanKa_ATO_K",
+              "code": "I_AtoDetailFault_b1",
+              "position": [
+                0.361,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "d9da218b",
+              "name": "BanKa_ATO_K",
+              "code": "I_AtoDetailFault_b0",
+              "position": [
+                0.199,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "ead6d0d2",
+              "name": "BanKa_SFI_K",
+              "code": "I_atpdetailfault_b7",
+              "position": [
+                0.341,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "ead6d0d2",
+              "name": "BanKa_SFI_K",
+              "code": "I_atpdetailfault_b6",
+              "position": [
+                0.219,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "d691c9f1",
+              "name": "BanKa_MIC_K",
+              "code": "I_atpdetailfault_b9",
+              "position": [
+                0.321,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "d691c9f1",
+              "name": "BanKa_MIC_K",
+              "code": "I_atpdetailfault_b8",
+              "position": [
+                0.24,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "229fd246",
+              "name": "BanKa_GDIO_K",
+              "code": "I_atpdetailfault_b4",
+              "position": [
+                0.179,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "229fd246",
+              "name": "BanKa_GDIO_K",
+              "code": "I_atpdetailfault_b5",
+              "position": [
+                0.382,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "03f1d3bd",
+              "name": "BanKa_DCLS_K",
+              "code": "",
+              "position": [
+                0.453,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "03f1d3bd",
+              "name": "BanKa_DCLS_K",
+              "code": "",
+              "position": [
+                0.098,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "90c0b536",
+              "name": "BanKa_AOM_K",
+              "code": "I_DeviceFault_b10",
+              "position": [
+                0.057,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "9308e417",
+              "name": "BanKa_GWR_K",
+              "code": "I_atpdetailfault_b12",
+              "position": [
+                0.077,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "52ea970e",
+              "name": "BanKa_SDOC_K",
+              "code": "I_SIO2_1",
+              "position": [
+                0.423,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "52ea970e",
+              "name": "BanKa_SDOC_K",
+              "code": "I_SIO1_1",
+              "position": [
+                0.128,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            }
+          ]
+        },
+        {
+          "modelId": "785d5f53",
+          "name": "机柜_ATC柜_II端",
+          "code": "",
+          "position": [
+            -12.495,
+            2.818,
+            -0.787
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": [
+            {
+              "modelId": "baaa4bde",
+              "name": "BanKa_SDI_K",
+              "code": "II_SIO2_2",
+              "position": [
+                0.403,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "773a40d6",
+              "name": "BanKa_SMG_K",
+              "code": "II_atpdetailfault_b11",
+              "position": [
+                0.301,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "dc8ae8a1",
+              "name": "BanKa_dingbanka01",
+              "code": "",
+              "position": [
+                0.057,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "dc8ae8a1",
+              "name": "BanKa_dingbanka01",
+              "code": "",
+              "position": [
+                0.078,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "dc8ae8a1",
+              "name": "BanKa_dingbanka01",
+              "code": "",
+              "position": [
+                0.098,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "dc8ae8a1",
+              "name": "BanKa_dingbanka01",
+              "code": "",
+              "position": [
+                0.138,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "dc8ae8a1",
+              "name": "BanKa_dingbanka01",
+              "code": "",
+              "position": [
+                0.118,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "dc8ae8a1",
+              "name": "BanKa_dingbanka01",
+              "code": "",
+              "position": [
+                0.158,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "dc8ae8a1",
+              "name": "BanKa_dingbanka01",
+              "code": "",
+              "position": [
+                0.179,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "c0c66c63",
+              "name": "BanKa_dingbanka05",
+              "code": "",
+              "position": [
+                0.301,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "93a8cd21",
+              "name": "BanKa_dingbanka03",
+              "code": "",
+              "position": [
+                0.413,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "bb55b0a7",
+              "name": "BanKa_dingbanka02",
+              "code": "",
+              "position": [
+                0.199,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "b78d2a25",
+              "name": "BanKa_dingbanka04",
+              "code": "",
+              "position": [
+                0.27,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "93a8cd21",
+              "name": "BanKa_dingbanka03",
+              "code": "",
+              "position": [
+                0.24,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "bb55b0a7",
+              "name": "BanKa_dingbanka02",
+              "code": "",
+              "position": [
+                0.443,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "14f967c2",
+              "name": "BanKa_dingbanka06",
+              "code": "",
+              "position": [
+                0.331,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "b78d2a25",
+              "name": "BanKa_dingbanka04",
+              "code": "",
+              "position": [
+                0.382,
+                0.523,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "baaa4bde",
+              "name": "BanKa_SDI_K",
+              "code": "II_SIO1_2",
+              "position": [
+                0.158,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "773a40d6",
+              "name": "BanKa_SMG_K",
+              "code": "II_atpdetailfault_b10",
+              "position": [
+                0.26,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "606bfd8a",
+              "name": "BanKa_KB",
+              "code": "",
+              "position": [
+                0.281,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "d9da218b",
+              "name": "BanKa_ATO_K",
+              "code": "II_AtoDetailFault_b1",
+              "position": [
+                0.361,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "d9da218b",
+              "name": "BanKa_ATO_K",
+              "code": "II_AtoDetailFault_b0",
+              "position": [
+                0.199,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "ead6d0d2",
+              "name": "BanKa_SFI_K",
+              "code": "II_atpdetailfault_b7",
+              "position": [
+                0.341,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "ead6d0d2",
+              "name": "BanKa_SFI_K",
+              "code": "II_atpdetailfault_b6",
+              "position": [
+                0.219,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "d691c9f1",
+              "name": "BanKa_MIC_K",
+              "code": "II_atpdetailfault_b9",
+              "position": [
+                0.321,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "d691c9f1",
+              "name": "BanKa_MIC_K",
+              "code": "II_atpdetailfault_b8",
+              "position": [
+                0.24,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "229fd246",
+              "name": "BanKa_GDIO_K",
+              "code": "II_atpdetailfault_b4",
+              "position": [
+                0.179,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "229fd246",
+              "name": "BanKa_GDIO_K",
+              "code": "II_atpdetailfault_b5",
+              "position": [
+                0.382,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "03f1d3bd",
+              "name": "BanKa_DCLS_K",
+              "code": "",
+              "position": [
+                0.453,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "03f1d3bd",
+              "name": "BanKa_DCLS_K",
+              "code": "",
+              "position": [
+                0.098,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "90c0b536",
+              "name": "BanKa_AOM_K",
+              "code": "II_DeviceFault_b10",
+              "position": [
+                0.057,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "9308e417",
+              "name": "BanKa_GWR_K",
+              "code": "II_atpdetailfault_b12",
+              "position": [
+                0.077,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "52ea970e",
+              "name": "BanKa_SDOC_K",
+              "code": "II_SIO2_1",
+              "position": [
+                0.423,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            },
+            {
+              "modelId": "52ea970e",
+              "name": "BanKa_SDOC_K",
+              "code": "II_SIO1_1",
+              "position": [
+                0.128,
+                0.209,
+                -0.002
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                "XYZ"
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "defaultStateSettings": [
+                {
+                  "aspectName": "默认",
+                  "stateValue": ""
+                }
+              ],
+              "visible": true,
+              "children": []
+            }
+          ]
+        },
+        {
+          "modelId": "bb32a7d1",
+          "name": "pengzhuang",
+          "code": "",
+          "position": [
+            0,
+            1.353,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": false,
+          "children": []
+        },
+        {
+          "modelId": "957eb016",
+          "name": "速度传感器",
+          "code": "",
+          "position": [
+            29.566,
+            1.771,
+            1.326
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "169a3975",
+          "name": "客室设备_01",
+          "code": "",
+          "position": [
+            -10.796,
+            3.645,
+            1.107
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "169a3975",
+          "name": "客室设备_02",
+          "code": "",
+          "position": [
+            -10.796,
+            3.645,
+            0.902
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "8644cdc0",
+          "name": "Train_Door_Left",
+          "code": "",
+          "position": [
+            0,
+            1.353,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "关"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "06ee6538",
+          "name": "Train_Door_Right",
+          "code": "",
+          "position": [
+            0,
+            1.353,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": "关"
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "7d89665c",
+          "name": "测速雷达",
+          "code": "",
+          "position": [
+            23.581,
+            2.104,
+            1.304
+          ],
+          "rotation": [
+            -3.142,
+            3.142,
+            -3.142,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "49a117be",
+          "name": "Train_DMI_I端",
+          "code": "",
+          "position": [
+            35.206,
+            3.223,
+            0.444
+          ],
+          "rotation": [
+            -1.571,
+            -1.251,
+            -1.571,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "49a117be",
+          "name": "Train_DMI_II端",
+          "code": "",
+          "position": [
+            -35.214,
+            3.224,
+            -0.444
+          ],
+          "rotation": [
+            -1.571,
+            1.251,
+            1.571,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "c895049c",
+          "name": "Train_DiBu_Huang2",
+          "code": "",
+          "position": [
+            33.64,
+            1.468,
+            0.174
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "c895049c",
+          "name": "Train_DiBu_Huang1",
+          "code": "",
+          "position": [
+            -33.97,
+            1.472,
+            0.097
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "0f167a04",
+          "name": "Train_DiBu_Hui2",
+          "code": "",
+          "position": [
+            34.079,
+            1.833,
+            1.046
+          ],
+          "rotation": [
+            1.571,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        },
+        {
+          "modelId": "0f167a04",
+          "name": "Train_DiBu_Hui1",
+          "code": "",
+          "position": [
+            -34.276,
+            1.934,
+            -1.049
+          ],
+          "rotation": [
+            -1.571,
+            0,
+            0,
+            "XYZ"
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "defaultStateSettings": [
+            {
+              "aspectName": "默认",
+              "stateValue": ""
+            }
+          ],
+          "visible": true,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "name": "车载场景"
+}
