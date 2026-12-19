@@ -5,7 +5,7 @@
 ## 当前状态
 
 - 更新时间：2026-12-19
-- **现行设备室版本（`7fbb931`，本地 master 未推送）**：宁慈13站按正式ID引用43个宁慈模型及10个宁8共享模型；保留旧ID兼容。186柜、5229子件，有表的设备按548个槽位组装；1124个子件改为准确型号，保留设备编号、实例ID及已校准柜壳。运行时13/13通过。源库不是可直接覆盖运行版的补丁。
+- **现行设备室版本（`e576cf3`，已推送 gitee origin/master）**：宁慈13站按正式ID引用43个宁慈模型及10个宁8共享模型；保留旧ID兼容。186柜、5229子件，有表的设备按548个槽位组装；1124个子件改为准确型号，保留设备编号、实例ID及已校准柜壳。运行时13/13通过。源库不是可直接覆盖运行版的补丁。
 - **现场更新包（2026-12-19 产出）**：`更新包20261219.zip`（69.5MB，工作区根）——对齐客户服务器 map/models/scenes 目录规则：`models/` 53套三件套(GLB+JPG+JSON)+精简_index/_list，`scenes/信号设备室/` 13站JSON，`说明.md` 覆盖指引。内容由 `export_device_rooms_package.py --layout field` 生成，与 `ningci-room-models-20261218.zip` 数据逐字节一致（12-18包是 delivery 布局、12-19包是 field 布局，二选一交付）。相对 12-16 已交付包增量：23个新模型、2个纯改名（LEU→机柜_LEU、计轴柜→机柜_计轴柜）、BanKa_KBB→CI_KBB 内容替换、13站JSON全更新（正式ID）。现场注意：13站场景必须整套替换勿新旧混用；`_list.json` 若现场含其他线路模型需按 id 合并不可整文件覆盖。
 - **已完成**：柜门统一朝南（13 站 123 柜）；点击开关门交互（含 Group 门玻璃修复）；柜排水平对齐；柜内布置推广 13 站（约 7000 件，编号可选中查看）；B 类空壳柜通用内衬；性能验收通过（60FPS / 946 draw calls / 加载 7.9s）；修复悬浮板卡（`0a10429`）；**修复潮塘站柜体重叠**（计轴柜 GLB 关门纠正 bbox/scale，平移 DCS 有线网柜与监测组合柜，运行时实测 16 柜重叠=0，`79563c5`）；**交付包导出**（13 站场景+33 个被引用模型 → `宁慈线-信号设备室与模型-20261216.zip`，65.7MB，见工作日志）
 - **待办（按优先级）**：
@@ -33,7 +33,14 @@
 - 做法：核对历史交付物得出现场结构规则（models/ 每模型三件套 GLB+JPG+JSON+_list.json；scenes/<线路>/信号设备室/ 每站 JSON+JPG 封面）；为 `export_device_rooms_package.py` 新增 `--layout field`（默认 delivery 不变）：输出 `更新包<日期>/models/`（53 套三件套+精简 _index/_list）+ `scenes/信号设备室/`（13 站 JSON，无封面——samples 里本就没有，与 12-16/12-18 交付包一致）+ field 版说明.md（目录映射、_list.json 按 id 合并、场景整套替换勿新旧混用、缓存提示）；用 SHA-256 量化了相对 12-16 已交付包的增量（23 新模型、2 纯改名、1 内容替换、13 场景全变）。
 - 改动：`编辑工具3.0/scripts/export_device_rooms_package.py`（field 布局）、`scripts/README.md`（登记）；产出工作区根 `更新包20261219.zip`（69.5MB，175 条目）。
 - 验证：包内 53 个场景引用 modelId 全部命中 _index 且 GLB 齐全；models/ 与 scenes/ 内容和 `ningci-room-models-20261218.zip` 逐字节一致（同源同状态，仅目录布局不同）；delivery 布局回归运行正常。
-- 遗留：包待拷贝到客户现场（覆盖 models/ 与 scenes/<线路>/信号设备室/）；编辑器 src 仅 modelStore/SceneManager 两处小改，现场跑客户自己系统无需更新前端；若后续也要更新线上 1.14.101.252:8090，`npm run build && rsync -az --delete dist/ ubuntu@1.14.101.252:/var/www/scene-editor/` 即可（当前未部署 `7fbb931`）。
+- 遗留：包待拷贝到客户现场（覆盖 models/ 与 scenes/<线路>/信号设备室/）；编辑器 src 仅 modelStore/SceneManager 两处小改，现场跑客户自己系统无需更新前端；若后续也要更新线上 1.14.101.252:8090，`npm run build && rsync -az --delete dist/ ubuntu@1.14.101.252:/var/www/scene-editor/` 即可（当前未部署）。
+
+### 2026-12-19 双仓库提交推送
+- 任务：用户要求提交 push。
+- 做法：`编辑工具3.0` 推 gitee（`0558d6c..e576cf3`，含正式ID对齐与 field 布局导出脚本）；根仓库 `git add -A` 提交模型库重组（1522 项识别为重命名）、`用户交付/`、两个交付 zip、WORKLOG，首推 HTTPS 408 超时失败，改 SSH 直推后又被 GitHub 100MB 硬限制拒收（4 个文件：服务器目录结构 zip 466.73MB、更新包20240701.rar 138.82MB、九龙湖高架站台两个 GLB 133.94/137.65MB）——`git rm --cached` 移出+`.gitignore` 登记+amend 后推成功。
+- 改动：根仓库 `aff54dcc`（已推送 GitHub main）、`编辑工具3.0` `e576cf3`（已推送 gitee master）；`.gitignore` 增 4 条大文件规则。
+- 验证：`git ls-remote` 两侧远端与本地一致（GitHub main=aff54dcc，gitee master=e576cf3）。
+- 遗留：3 个 50-70MB 文件仅警告未拒收（更新包20261219.zip、ningci-room-models-20261218.zip 等），后续若继续增大需注意；被移出的 4 个大文件只存在于本地，换机需手动同步。
 
 ### 2026-12-18 对齐宁慈十三站正式模型引用与柜内装配
 - 任务：先验潮塘再推广13站，同时对齐模型引用和柜内层级，设备与数量以宁慈配置为准。
