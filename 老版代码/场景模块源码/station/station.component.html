@@ -1,0 +1,147 @@
+<!-- 加载动画 -->
+<app-loading-component [percent]="percent" *ngIf="!sceneLoaded">
+</app-loading-component>
+<div class="page three-scene" #page>
+  <div class="mask"></div>
+  <div id="stationContainer" class="container"></div>
+
+  <div class="view-button" (click)="setCameraPosition()">恢复视角</div>
+  <div class="closeBtn" (click)="goBack()"></div>
+
+  <!-- 下拉框切换 -->
+  <div class="select-button">
+    <nz-select [(ngModel)]="selectedValue" nzPlaceHolder="{{ currentStationName }}"
+      (ngModelChange)="switchScene($event)">
+      <nz-option *ngFor="let option of allLineStations" [nzValue]="option.value" [nzLabel]="option.label"></nz-option>
+    </nz-select>
+  </div>
+
+  <div class="page-left">
+    <div class="page-left-1">
+      <div class="title">
+        <div style="margin-left: 8px">报警级别分析</div>
+      </div>
+      <div class="content">
+        <div id="pie-chart-container" class="pie-chart"></div>
+
+        <div class="alarm-statistics">
+          <div class="alarm-grade">
+            <div class="box" style="background: rgb(186, 40, 60)"></div>
+            <div>一级报警:{{ warnLevelList[0] }}%</div>
+          </div>
+          <div class="alarm-grade">
+            <div class="box" style="background: rgb(219, 112, 62)"></div>
+            <div>二级报警:{{ warnLevelList[1] }}%</div>
+          </div>
+          <div class="alarm-grade">
+            <div class="box" style="background: rgb(247, 162, 18)"></div>
+            <div>三级报警:{{ warnLevelList[2] }}%</div>
+          </div>
+          <div class="alarm-grade">
+            <div class="box" style="background: rgb(170, 171, 114)"></div>
+            <div>四级报警:{{ warnLevelList[3] }}%</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="page-left-2">
+      <div class="title">
+        <div style="margin-left: 8px">报警数量变化趋势</div>
+      </div>
+
+      <div id="line-chart-container" class="line-chart"></div>
+    </div>
+    <div class="page-left-3" style="padding-top: 0">
+      <div class="title">
+        <div style="margin-left: 8px">报警列表</div>
+        <div class="more-button" (click)="moreAlarmItemClick()">
+          <div>更多</div>
+          <img width="14" height="14" src="/assets/three/images/更多图标.png" alt="" />
+        </div>
+      </div>
+      <div style="display: flex; margin-left: 80px; justify-content: space-around">
+        <div class="grade">
+          <div style="background: rgb(186, 40, 67); border-radius: 2px"></div>
+          <div>一级</div>
+        </div>
+        <div class="grade">
+          <div style="background: rgb(250, 110, 28); border-radius: 2px"></div>
+          <div>二级</div>
+        </div>
+        <div class="grade">
+          <div style="background: rgb(247, 142, 28); border-radius: 2px"></div>
+          <div>三级</div>
+        </div>
+        <div class="grade">
+          <div style="background: rgb(147, 164, 132); border-radius: 2px"></div>
+          <div>四级</div>
+        </div>
+      </div>
+      <div class="title2">
+        <div style="width: 60px; color: #fff; font-size: 14px">报警级别</div>
+        <div style="width: 3.8vw; color: #fff; font-size: 14px">报警设备</div>
+        <div style="width: 4vw; color: #fff; font-size: 14px">报警名称</div>
+        <div style="width: 4.4vw; color: #fff; font-size: 14px">
+          报警开始时间
+        </div>
+      </div>
+      <div class="box custom-scrollbar">
+        <div class="list" *ngFor="let item of alarms" (click)="onDealAlarm(item)">
+          <div style="
+              width: 60px;
+              display: flex;
+              font-size: 12px;
+              color: #fff;
+              align-items: center;
+              justify-content: center;
+            ">
+            <div [ngClass]="{
+                one: item.alarmLevelName == '一级',
+                two: item.alarmLevelName == '二级',
+                three: item.alarmLevelName == '三级',
+                four: item.alarmLevelName == '四级'
+              }"></div>
+            <div>{{ item.alarmLevelName }}</div>
+          </div>
+          <div style="width: 3.12vw" title="{{ item.monitorEqupCode }}" class="text-overflow">
+            <span class="status"></span>{{ item.monitorEqupCode }}
+          </div>
+          <div title="{{ item.alarmInfo }}" style="width: 4.17vw" class="text-overflow">
+            {{ item.alarmInfo }}
+          </div>
+          <div style="width: 3.9vw; display: flex; flex-direction: column">
+            <div style="height: 20px; line-height: 20px">{{ item.data }}</div>
+            <div style="height: 20px; line-height: 20px">{{ item.time }}</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 页面右侧 -->
+  <div class="pageRight">
+    <div class="btnc">
+      <div [ngClass]="{ normalBtn: selectedBtn == 1 }">上行</div>
+      <div class="itemBtn" [class.itemBtnS]="selectIndex == i + 1" *ngFor="let item of btnList; let i = index"
+        (click)="onChangeSelectItem(item, i, 1)">
+        {{ item.name }}
+      </div>
+      <div [ngClass]="{ normalBtn: selectedBtn == 1 }">下行</div>
+      <div class="itemBtn" [class.itemBtnS]="selectIndex == i + 3" *ngFor="let item of btnList; let i = index"
+        (click)="onChangeSelectItem(item, i, 3)">
+        {{ item.name }}
+      </div>
+    </div>
+  </div>
+
+  <!-- 设备弹窗 -->
+  <div *ngIf="isDeviceModelShow" style="position: absolute; top: 25%; left: 52%; z-index: 9">
+    <app-whole-line-model (wholeLineModelChange)="onWholeLineModelChange()" [deviceName]="deviceName"
+      [themeId]="themeId" [lineId]="line.id"></app-whole-line-model>
+  </div>
+
+  <!-- 报警详情弹窗 -->
+  <div *ngIf="isAlarmDetailShow" class="modal-card">
+    <app-device-details (deviceStatusChange)="onDeviceStatusChange()" [message]="cardAlarmItems"></app-device-details>
+  </div>
+</div>

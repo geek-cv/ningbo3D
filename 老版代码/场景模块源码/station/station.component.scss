@@ -1,0 +1,488 @@
+.page {
+  position: relative;
+
+  .mask {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    opacity: 0.9;
+    pointer-events: none;
+    background-image: url("/assets/three/images/蒙版.png");
+    background-size: 100% 100%;
+  }
+
+  .container {
+    width: 100vw;
+    height: calc(100vh - 154px);
+  }
+
+  .view-button {
+    width: 117px;
+    height: 29px;
+    position: absolute;
+    top: 1.38vh;
+    right: 10vh;
+    line-height: 29px;
+    font-size: 14px;
+    color: #ffff;
+    cursor: pointer;
+    background-image: url("/assets/three/images/returnView.png");
+    background-size: 100% 100%;
+    padding-left: 2vw;
+  }
+
+  .closeBtn {
+    width: 3vw;
+    height: 2.68vh;
+    position: absolute;
+    top: 1.5vh;
+    right: 2.7vh;
+    cursor: pointer;
+    background-image: url("/assets/three/images/界面关闭.png");
+    background-repeat: no-repeat;
+  }
+
+  .control-button {
+    width: 157px;
+    height: 33px;
+    position: absolute;
+    top: 0.5%;
+    right: 10px;
+    line-height: 33px;
+    font-size: 16px;
+    color: #ffff;
+    padding: 0 10px;
+    background-color: #0f2247;
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+    border-radius: 6px;
+  }
+
+  .page-left {
+    width: 406px;
+    height: 76.74vh;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 0 10px;
+    left: 20px;
+    z-index: 7;
+    background-image: url("/assets/three/images/room/界面透明背景.png");
+    background-size: 100% 100%;
+
+    .title {
+      width: 100%;
+      height: 3.8vh;
+      line-height: 3.8vh;
+      font-size: 18px;
+      font-weight: 800;
+      display: flex;
+      justify-content: space-between;
+      color: #ffffff;
+      padding-left: 30px;
+      background-image: url("/assets/three/images/room/报警列表标题.png");
+      background-size: 100% 100%;
+    }
+
+    .more-button {
+      width: 50px;
+      font-size: 14px;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .page-left-1 {
+      width: 100%;
+      height: 20vh;
+      padding: 10px 10px;
+      padding-bottom: 0;
+
+      .content {
+        width: 360px;
+        height: 153px;
+        display: flex;
+        color: #fff;
+        justify-content: space-around;
+        margin-top: 20px;
+        margin-left: 10px;
+        position: relative;
+        box-sizing: border-box;
+        background-image: url("/assets/three/images/报警分析图.png");
+        background-size: 100% 100%;
+      }
+
+      .pie-chart {
+        width: 153px;
+        height: 153px;
+        position: absolute;
+        z-index: 34;
+        top: 0px;
+        left: 0px;
+      }
+
+      .alarm-statistics {
+        width: 7.969vw;
+        display: flex;
+        margin-left: 7vw;
+        flex-direction: column;
+        justify-content: space-around;
+
+        .alarm-grade {
+          width: 150px;
+          height: 22px;
+          display: flex;
+          margin-left: 20px;
+          align-items: center;
+
+          .box {
+            width: 1.146vw;
+            height: 2px;
+            margin-right: 0.729vw;
+          }
+        }
+      }
+    }
+
+    .header {
+      height: 25px;
+      display: flex;
+      justify-content: space-between;
+      padding: 0 14px;
+      font-size: 18px;
+      box-sizing: border-box;
+      font-weight: bold;
+      color: #ffffff;
+
+      .alarm {
+        font-size: 14px;
+        font-weight: 500;
+        align-items: center;
+        color: #a8a8a8;
+        display: flex;
+
+        .alarm-number {
+          width: 40px;
+          height: 20px;
+          line-height: 20px;
+          border-radius: 10px;
+          margin-left: 10px;
+          background: red;
+          text-align: center;
+          font-size: 14px;
+          font-weight: 500;
+          color: #ffffff;
+        }
+      }
+    }
+
+    .select {
+      font-size: 12px;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      font-weight: normal;
+
+      ::ng-deep {
+        .ant-select-selector {
+          width: 100%;
+          height: 22px;
+          padding: 0 11px;
+          display: inline;
+          color: #fff;
+          background-color: #1e232d;
+        }
+
+        .ant-select-arrow {
+          color: #fff;
+          opacity: 0.2;
+        }
+      }
+    }
+
+    .page-left-2 {
+      width: 100%;
+      height: 23.26vh;
+      margin-top: 8px;
+      padding: 0 10px;
+
+      .line-chart {
+        width: 360px;
+        height: 19vh;
+        text-align: center;
+      }
+    }
+
+    .page-left-3 {
+      height: 28.77vh;
+      margin: 8px 12px;
+
+      .grade {
+        width: 58px;
+        height: 12px;
+        display: flex;
+        justify-content: space-between;
+        line-height: 12px;
+        color: #abb1ba;
+        text-align: center;
+        font-size: 12px;
+        margin: 13px 0;
+      }
+
+      .grade > * {
+        flex: 0 0 calc(50% - 5px);
+      }
+
+      .title2 {
+        font-size: 12px;
+        height: 45px;
+        line-height: 47px;
+        display: flex;
+        justify-content: space-around;
+        color: #a3c0d4;
+        text-align: center;
+      }
+
+      .box {
+        width: 100%;
+        height: 17vh;
+      }
+
+      .list {
+        font-size: 12px;
+        height: 45px;
+        line-height: 47px;
+        display: flex;
+        justify-content: space-around;
+        color: #fff;
+        text-align: center;
+        background-image: url("/assets/three/images/room/报警列表项背景图片鼠标经过.png");
+        background-size: 100% 100%;
+        cursor: pointer;
+        border-bottom: 2px solid rgba(39, 60, 90, 0.4);
+
+        .status {
+          width: 5px;
+          height: 5px;
+          border-radius: 2.5px;
+          background: red;
+        }
+      }
+
+      .list:hover {
+        background-image: url("/assets/three/images/room/报警列表项背景图片.png");
+        background-size: 100% 100%;
+      }
+
+      .disabled {
+        cursor: not-allowed;
+      }
+
+      .current-page {
+        width: 26px;
+        height: 26px;
+        border: 1px solid #218cd6;
+        border-radius: 3px;
+        text-align: center;
+        line-height: 26px;
+        color: #218cd6;
+      }
+    }
+
+    .one {
+      width: 14px;
+      height: 18px;
+      margin-right: 5px;
+      line-height: 26px;
+      text-align: center;
+      background-image: url("/assets/three/images/room/一级.png");
+      background-size: 100% 100%;
+    }
+
+    .two {
+      width: 14px;
+      height: 18px;
+      margin-right: 5px;
+      line-height: 26px;
+      text-align: center;
+      background-image: url("/assets/three/images/room/二级.png");
+      background-size: 100% 100%;
+    }
+
+    .three {
+      width: 14px;
+      height: 18px;
+      margin-right: 5px;
+      line-height: 26px;
+      text-align: center;
+      background-image: url("/assets/three/images/room/三级.png");
+      background-size: 100% 100%;
+    }
+
+    .four {
+      width: 14px;
+      height: 18px;
+      margin-right: 5px;
+      line-height: 26px;
+      text-align: center;
+      background-image: url("/assets/three/images/room/四级.png");
+      background-size: 100% 100%;
+    }
+  }
+}
+
+.select-button {
+  width: 13.75vw;
+  height: 4.63vh;
+  position: absolute;
+  top: 1%;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: left;
+
+  ::ng-deep {
+    .ant-select {
+      .ant-select-selector {
+        width: 13.75vw;
+        height: 4.63vh;
+        align-items: center;
+        font-size: 20px;
+        color: #ffffff;
+        padding: 0 1vw;
+        background-image: url("/assets/three/images/topSelect.png");
+        background-size: 100% 100%;
+        border: none;
+        background-color: transparent;
+      }
+
+      .ant-select-arrow {
+        font-size: 20px;
+        color: #fff;
+        position: absolute;
+        right: 1vw;
+        top: 2.31vh;
+      }
+
+      .ant-select-selection-item {
+        line-height: 3.24vh;
+        color: #fff;
+      }
+
+      .ant-select-item {
+        color: #fff;
+        padding-left: 2vw;
+      }
+    }
+  }
+}
+
+.modal-card {
+  position: absolute;
+  top: 50%;
+  left: 30%;
+}
+
+.one {
+  width: 0.73vw;
+  height: 1.66vh;
+  margin-right: 5px;
+  line-height: 1.66vh;
+  text-align: center;
+  background-image: url("/assets/three/images/room/一级.png");
+  background-size: 100% 100%;
+}
+
+.two {
+  width: 0.73vw;
+  height: 1.66vh;
+  margin-right: 5px;
+  line-height: 1.66vh;
+  text-align: center;
+  background-image: url("/assets/three/images/room/二级.png");
+  background-size: 100% 100%;
+}
+
+.three {
+  width: 0.73vw;
+  height: 1.66vh;
+  margin-right: 5px;
+  line-height: 1.66vh;
+  text-align: center;
+  background-image: url("/assets/three/images/room/三级.png");
+  background-size: 100% 100%;
+}
+
+.four {
+  width: 0.73vw;
+  height: 1.66vh;
+  margin-right: 5px;
+  line-height: 1.66vh;
+  text-align: center;
+  background-image: url("/assets/three/images/room/四级.png");
+  background-size: 100% 100%;
+}
+
+.pageRight {
+  position: absolute;
+  z-index: 7;
+  right: 1vw;
+  top: 20vh;
+  min-width: 10.4vw;
+  min-height: 18.5vh;
+
+  .btnc {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    text-align: center;
+    line-height: 32px;
+    font-size: 16px;
+    color: #fff;
+
+    .selectBtn {
+      width: 5.2vw;
+      height: 32px;
+      margin-top: 0.5vh;
+      background-image: url("/assets/three/images/station/btns.png");
+      background-repeat: no-repeat;
+      background-size: 100% 100%;
+      margin-left: auto;
+    }
+
+    .normalBtn {
+      width: 5.2vw;
+      height: 32px;
+      margin-top: 0.5vh;
+      background-image: url("/assets/three/images/station/btnn.png");
+      background-repeat: no-repeat;
+      background-size: 100% 100%;
+      margin-left: auto;
+    }
+  }
+
+  .itemBtn {
+    width: 7.6vw;
+    height: 32px;
+    font-size: 14px;
+    background-image: url("/assets/three/images/room/设备列表背景图.png");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    margin-top: 0.5vh;
+    margin-left: auto;
+    cursor: pointer;
+  }
+
+  .itemBtn:hover {
+    color: #52c8ff;
+    background-image: url("/assets/three/images/room/设备列表背景图选中.png");
+  }
+
+  .itemBtnS {
+    color: #52c8ff;
+    background-image: url("/assets/three/images/room/设备列表背景图选中.png");
+  }
+}

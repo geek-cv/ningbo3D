@@ -1,0 +1,31 @@
+export const config = {
+  switch: "开关",
+  ON: "开",
+  OFF: "关",
+  ESB: "ESB",
+  PBM:"PBM",
+  gate: "站台门",
+  beeper: "CheZhan_HuJiaoQi",
+  trainDoor: "Train_Door",
+  trainScene: "车载场景",
+  pointer: "pointer",
+  default: "default",
+  sx: "上行",
+  xx:"下行",
+
+  sceneModelName: {
+    placeholder: "占位符",
+    trainName: "Train_LieChe",
+    stationName: "车站",
+    trainDoorLeft: "Train_Door_Left",
+    trainDoorRight: "Train_Door_Right",
+    psdUpName: "PBM_S",
+    psdDownName: "PBM_X",
+    stationSignName: "chezhan_zhanpai",
+    stationArrowName: "chezhan_zhanpaijiantoufan",
+    upPlatform: "上行站台_ESB",
+    downPlatform:"下行站台_ESB",
+    Station:"Station"
+  },
+  devicePoint: {},
+};

@@ -1,0 +1,2473 @@
+
+http://192.168.1.206/gateway/imss-system/monitor/theme/lineThemeDataList
+{"themeCode":"NC_CTZ_SBF3D_M1","lineCode":"NC"}
+{
+    "msg": "操作成功",
+    "code": 200,
+    "data": [
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CI2_LEU1_CLQB-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站LEU1处理器板状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CI2_MIC_L_B4-fillAct",
+            "itemValue": "false",
+            "itemName": "CI2_MIC_L_B4",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-MainCabinet-strokeAct",
+            "itemValue": "1",
+            "itemName": "潮塘站CI主控机柜",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CI2_MIC_L_A1-fillAct",
+            "itemValue": "false",
+            "itemName": "CI2_MIC_L_A1",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CI2_MIC_L_A2-fillAct",
+            "itemValue": "false",
+            "itemName": "CI2_MIC_L_A2",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CI2_MIC_L_A3-fillAct",
+            "itemValue": "false",
+            "itemName": "CI2_MIC_L_A3",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CI2_MIC_L_A4-fillAct",
+            "itemValue": "false",
+            "itemName": "CI2_MIC_L_A4",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CI2_MIC_L_B1-fillAct",
+            "itemValue": "false",
+            "itemName": "CI2_MIC_L_B1",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CI2_MIC_L_B2-fillAct",
+            "itemValue": "false",
+            "itemName": "CI2_MIC_L_B2",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CI2_SMG_K_A1-fillAct",
+            "itemValue": "false",
+            "itemName": "CI2_SMG_K_A1",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CI2_SMG_K_B1-fillAct",
+            "itemValue": "false",
+            "itemName": "CI2_SMG_K_B1",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_XH_I_1_1_1-fillAct",
+            "itemValue": "{\"out01\":\"1\",\"out02\":\"1\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"1\",\"out06\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"1\",\"in02\":\"1\",\"in03\":\"0\",\"in04\":\"0\",\"in05\":\"1\",\"in06\":\"0\",\"in07\":\"0\",\"in08\":\"0\",\"in09\":\"0\",\"in10\":\"1\",\"in11\":\"0\",\"in12\":\"0\",\"in13\":\"0\",\"in14\":\"0\",\"in15\":\"0\",\"in16\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡1",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"null\",\"statusDesc\":\"null\",\"receiveSpeed\":\"null\",\"sendSpeed\":\"null\",\"inputDropRate\":\"null\",\"outputDropRate\":\"null\",\"inputErrorRate\":\"null\",\"outputErrorRate\":\"null\",\"inBandRate\":\"null\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P25-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"731139.409\",\"receiveSpeed\":\"1460133.378\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.073\",\"inBandRate\":\"0.146\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P25",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P4-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P4",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P3-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"22942.042\",\"receiveSpeed\":\"25830.011\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.023\",\"inBandRate\":\"0.026\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P3",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P6-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P6",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P5-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P5",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P8-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P8",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P7-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P7",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P9-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P9",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"null\",\"statusDesc\":\"null\",\"receiveSpeed\":\"null\",\"sendSpeed\":\"null\",\"inputDropRate\":\"null\",\"outputDropRate\":\"null\",\"inputErrorRate\":\"null\",\"outputErrorRate\":\"null\",\"inBandRate\":\"null\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"null\",\"statusDesc\":\"null\",\"receiveSpeed\":\"null\",\"sendSpeed\":\"null\",\"inputDropRate\":\"null\",\"outputDropRate\":\"null\",\"inputErrorRate\":\"null\",\"outputErrorRate\":\"null\",\"inBandRate\":\"null\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"null\",\"statusDesc\":\"null\",\"receiveSpeed\":\"null\",\"sendSpeed\":\"null\",\"inputDropRate\":\"null\",\"outputDropRate\":\"null\",\"inputErrorRate\":\"null\",\"outputErrorRate\":\"null\",\"inBandRate\":\"null\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P25_LC-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"null\",\"statusDesc\":\"null\",\"receiveSpeed\":\"null\",\"sendSpeed\":\"null\",\"inputDropRate\":\"null\",\"outputDropRate\":\"null\",\"inputErrorRate\":\"null\",\"outputErrorRate\":\"null\",\"inBandRate\":\"null\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P25_LC",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P2-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P2",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P28-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P28",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"null\",\"statusDesc\":\"null\",\"receiveSpeed\":\"null\",\"sendSpeed\":\"null\",\"inputDropRate\":\"null\",\"outputDropRate\":\"null\",\"inputErrorRate\":\"null\",\"outputErrorRate\":\"null\",\"inBandRate\":\"null\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P27-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P27",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P1-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P1",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CI2_MIC_L_B3-fillAct",
+            "itemValue": "false",
+            "itemName": "CI2_MIC_L_B3",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P26-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"170605.547\",\"receiveSpeed\":\"169278.851\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.017\",\"inBandRate\":\"0.017\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P26",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P25-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"145362.341\",\"receiveSpeed\":\"145910.086\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.015\",\"inBandRate\":\"0.015\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P25",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P24-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P24",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P25_LC-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"null\",\"statusDesc\":\"null\",\"receiveSpeed\":\"null\",\"sendSpeed\":\"null\",\"inputDropRate\":\"null\",\"outputDropRate\":\"null\",\"inputErrorRate\":\"null\",\"outputErrorRate\":\"null\",\"inBandRate\":\"null\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P25_LC",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P23-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P23",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P22-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P22",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P21-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P21",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P20-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P20",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P13-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P13",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P12-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P12",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P11-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P11",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P26_LC-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"null\",\"statusDesc\":\"null\",\"receiveSpeed\":\"null\",\"sendSpeed\":\"null\",\"inputDropRate\":\"null\",\"outputDropRate\":\"null\",\"inputErrorRate\":\"null\",\"outputErrorRate\":\"null\",\"inBandRate\":\"null\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P26_LC",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P10-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P10",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P17-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P17",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P16-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P16",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P15-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"4781146.809\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.478\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P15",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P14-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P14",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P19-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P19",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P18-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P18",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P19-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P19",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P18-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P18",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P17-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P17",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P16-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P16",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P15-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"678991.743\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.068\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P15",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P14-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P14",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P13-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P13",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P12-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P12",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P20-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P20",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P11-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P11",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P10-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P10",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CTZDSC_11LDWZT-fillAct",
+            "itemValue": "0",
+            "itemName": "交流1路状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P22-fillAct",
+            "itemValue": null,
+            "itemName": "NBL10_M6_CTZ_P22",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-RRU1202A-fillAct",
+            "itemValue": "null",
+            "itemName": "RRU1202A",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-RRU1202B-fillAct",
+            "itemValue": "null",
+            "itemName": "RRU1202B",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-RRU1203A-fillAct",
+            "itemValue": "null",
+            "itemName": "RRU1203A",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-NBL10_M6_CTZ-fillAct",
+            "itemValue": "null",
+            "itemName": "NBL10_M6_CTZ",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P20-fillAct",
+            "itemValue": null,
+            "itemName": "NBL10_M6_CTZ_P20",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P5-fillAct",
+            "itemValue": null,
+            "itemName": "NBL10_M6_CTZ_P5",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P6-fillAct",
+            "itemValue": null,
+            "itemName": "NBL10_M6_CTZ_P6",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P7-fillAct",
+            "itemValue": null,
+            "itemName": "NBL10_M6_CTZ_P7",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P8-fillAct",
+            "itemValue": null,
+            "itemName": "NBL10_M6_CTZ_P8",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P9-fillAct",
+            "itemValue": null,
+            "itemName": "NBL10_M6_CTZ_P9",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-RRU1204A-fillAct",
+            "itemValue": "null",
+            "itemName": "RRU1204A",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-RRU1204B-fillAct",
+            "itemValue": "null",
+            "itemName": "RRU1204B",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-RRU1205A-fillAct",
+            "itemValue": "null",
+            "itemName": "RRU1205A",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-RRU1205B-fillAct",
+            "itemValue": "null",
+            "itemName": "RRU1205B",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-RRU1206A-fillAct",
+            "itemValue": "null",
+            "itemName": "RRU1206A",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-RRU1206B-fillAct",
+            "itemValue": "null",
+            "itemName": "RRU1206B",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-RRU1207A-fillAct",
+            "itemValue": "null",
+            "itemName": "RRU1207A",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-RRU1207B-fillAct",
+            "itemValue": "null",
+            "itemName": "RRU1207B",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-RRU1208A-fillAct",
+            "itemValue": "null",
+            "itemName": "RRU1208A",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-RRU1208B-fillAct",
+            "itemValue": "null",
+            "itemName": "RRU1208B",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CTZJNRRU2002A-fillAct",
+            "itemValue": "null",
+            "itemName": "潮塘站柜内RRU2002A",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-B_02_CTZ01-fillAct",
+            "itemValue": "null",
+            "itemName": "B_02_潮塘站01",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-B_03_CTZ02-fillAct",
+            "itemValue": "null",
+            "itemName": "B_03_潮塘站02",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CXZBSRRU-fillAct",
+            "itemValue": "null",
+            "itemName": "慈溪主变所RRU",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-NBL10_BT_FX300_CTZ-fillAct",
+            "itemValue": null,
+            "itemName": "潮塘站固定台",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P1-fillAct",
+            "itemValue": null,
+            "itemName": "NBL10_M6_CTZ_P1",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P10-fillAct",
+            "itemValue": null,
+            "itemName": "NBL10_M6_CTZ_P10",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P11-fillAct",
+            "itemValue": null,
+            "itemName": "NBL10_M6_CTZ_P11",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P12-fillAct",
+            "itemValue": null,
+            "itemName": "NBL10_M6_CTZ_P12",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P13-fillAct",
+            "itemValue": null,
+            "itemName": "NBL10_M6_CTZ_P13",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P14-fillAct",
+            "itemValue": null,
+            "itemName": "NBL10_M6_CTZ_P14",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P15-fillAct",
+            "itemValue": null,
+            "itemName": "NBL10_M6_CTZ_P15",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P16-fillAct",
+            "itemValue": null,
+            "itemName": "NBL10_M6_CTZ_P16",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P17-fillAct",
+            "itemValue": null,
+            "itemName": "NBL10_M6_CTZ_P17",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P18-fillAct",
+            "itemValue": null,
+            "itemName": "NBL10_M6_CTZ_P18",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P19-fillAct",
+            "itemValue": null,
+            "itemName": "NBL10_M6_CTZ_P19",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P2-fillAct",
+            "itemValue": null,
+            "itemName": "NBL10_M6_CTZ_P2",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-A_03_CTZ01-fillAct",
+            "itemValue": "null",
+            "itemName": "A_03_潮塘站01",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-A_04_CTZ02-fillAct",
+            "itemValue": "null",
+            "itemName": "A_04_潮塘站02",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-JZB_1_7-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜计轴板7",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-FDB_1_7-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜放大板7",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-SCB_1_3-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜输出板3",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-FDB_1_5-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜放大板5",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-JZB_1_8-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜计轴板8",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-JZB_1_9-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜计轴板9",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-FDB_1_6-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜放大板6",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-JZJG_1-fillAct",
+            "itemValue": "3",
+            "itemName": "潮塘站1号机柜",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-JZJG_1-fillAct",
+            "itemValue": "3",
+            "itemName": "潮塘站1号机柜",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-SCB_1_10-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜输出板10",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-SCB_1_11-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜输出板11",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-SCB_1_12-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜输出板12",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-SCB_1_13-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜输出板13",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-SCB_1_14-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜输出板14",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-SCB_1_1-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜输出板1",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-FDB_1_1-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜放大板1",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-FDB_1_2-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜放大板2",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-FDB_1_3-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜放大板3",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-FDB_1_4-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜放大板4",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-FDB_1_8-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜放大板8",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-FDB_1_9-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜放大板9",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-JZB_1_1-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜计轴板1",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-JZB_1_10-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜计轴板10",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-JZB_1_11-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜计轴板11",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-JZB_1_12-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜计轴板12",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-JZB_1_13-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜计轴板13",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-JZB_1_14-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜计轴板14",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-JZB_1_15-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜计轴板15",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-JZB_1_2-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜计轴板2",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-JZB_1_3-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜计轴板3",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-JZB_1_4-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜计轴板4",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-JZB_1_5-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜计轴板5",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-JZB_1_6-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜计轴板6",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-SCB_1_15-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜输出板15",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-SCB_1_2-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜输出板2",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-SCB_1_4-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜输出板4",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-SCB_1_5-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜输出板5",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-SCB_1_6-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜输出板6",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-SCB_1_7-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜输出板7",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-SCB_1_8-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜输出板8",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-SCB_1_9-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜输出板9",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-JZJG_1_jg_status-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站1号机柜",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-JZJG_1_24V_status-fillAct",
+            "itemValue": "3",
+            "itemName": "潮塘站1号机柜",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-JZJG_1_24V_status0-fillAct",
+            "itemValue": "3",
+            "itemName": "潮塘站1号机柜",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-JZJG_1_12V_status-fillAct",
+            "itemValue": "3",
+            "itemName": "潮塘站1号机柜",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-JZJG_1_12V_status0-fillAct",
+            "itemValue": "3",
+            "itemName": "潮塘站1号机柜",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-TXB0_CPU-fillAct",
+            "itemValue": "null",
+            "itemName": "通信板0_CPU状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CI2_LEU2_CLQB-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站LEU2处理器板状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P19-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P19",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P16-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P16",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-RRU1203B-fillAct",
+            "itemValue": "null",
+            "itemName": "RRU1203B",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P15-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"1238965.665\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.124\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P15",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P18-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P18",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P17-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P17",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P12-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P12",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P11-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P11",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P21-fillAct",
+            "itemValue": null,
+            "itemName": "NBL10_M6_CTZ_P21",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P3-fillAct",
+            "itemValue": null,
+            "itemName": "NBL10_M6_CTZ_P3",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P14-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P14",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P13-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P13",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P10-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P10",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-RRU1201A-fillAct",
+            "itemValue": "null",
+            "itemName": "RRU1201A",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-RRU1201B-fillAct",
+            "itemValue": "null",
+            "itemName": "RRU1201B",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P26_LC-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"null\",\"statusDesc\":\"null\",\"receiveSpeed\":\"null\",\"sendSpeed\":\"null\",\"inputDropRate\":\"null\",\"outputDropRate\":\"null\",\"inputErrorRate\":\"null\",\"outputErrorRate\":\"null\",\"inBandRate\":\"null\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P26_LC",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P27-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P27",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P26-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"240630.267\",\"receiveSpeed\":\"372030.532\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.024\",\"inBandRate\":\"0.037\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P26",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P28-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P28",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P3-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"30984.345\",\"receiveSpeed\":\"33129.235\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.003\",\"inBandRate\":\"0.003\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P3",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P4-fillAct",
+            "itemValue": null,
+            "itemName": "NBL10_M6_CTZ_P4",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P23-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P23",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P2-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"1149.165\",\"receiveSpeed\":\"6919.626\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.001\",\"inBandRate\":\"0.007\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P2",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P22-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P22",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P5-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"8870.892\",\"receiveSpeed\":\"48027.184\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.001\",\"inBandRate\":\"0.005\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P5",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P25-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"355060.76\",\"receiveSpeed\":\"223176.436\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.035\",\"inBandRate\":\"0.022\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P25",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P4-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"29527.033\",\"receiveSpeed\":\"36332.852\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.003\",\"inBandRate\":\"0.004\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P4",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P24-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P24",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P7-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"4871.949\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.005\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P7",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P6-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"12199.056\",\"receiveSpeed\":\"51328.311\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.001\",\"inBandRate\":\"0.005\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P6",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P9-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P9",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P21-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P21",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P8-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"3376.604\",\"receiveSpeed\":\"7782.718\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.003\",\"inBandRate\":\"0.008\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P8",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P20-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P20",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P1-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"1147.25\",\"receiveSpeed\":\"6920.557\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.001\",\"inBandRate\":\"0.007\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P1",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P26_LC-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"null\",\"statusDesc\":\"null\",\"receiveSpeed\":\"null\",\"sendSpeed\":\"null\",\"inputDropRate\":\"null\",\"outputDropRate\":\"null\",\"inputErrorRate\":\"null\",\"outputErrorRate\":\"null\",\"inBandRate\":\"null\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P26_LC",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P25_LC-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"null\",\"statusDesc\":\"null\",\"receiveSpeed\":\"null\",\"sendSpeed\":\"null\",\"inputDropRate\":\"null\",\"outputDropRate\":\"null\",\"inputErrorRate\":\"null\",\"outputErrorRate\":\"null\",\"inBandRate\":\"null\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P25_LC",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P25_LC-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"null\",\"statusDesc\":\"null\",\"receiveSpeed\":\"null\",\"sendSpeed\":\"null\",\"inputDropRate\":\"null\",\"outputDropRate\":\"null\",\"inputErrorRate\":\"null\",\"outputErrorRate\":\"null\",\"inBandRate\":\"null\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P25_LC",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P9-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P9",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P8-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"3850.699\",\"receiveSpeed\":\"19592.766\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.003\",\"inBandRate\":\"0.02\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P8",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P7-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"40915.289\",\"receiveSpeed\":\"34083.399\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.004\",\"inBandRate\":\"0.003\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P7",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P21-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P21",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P2-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"641261.77\",\"receiveSpeed\":\"2357963.141\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.064\",\"inBandRate\":\"0.243\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P2",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P20-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P20",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P1-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"6113.48\",\"receiveSpeed\":\"80438.056\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.001\",\"inBandRate\":\"0.008\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P1",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P23-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P23",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P22-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P22",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P25-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"1298738.605\",\"receiveSpeed\":\"1273511.587\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.132\",\"inBandRate\":\"0.128\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P25",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P6-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"13537.086\",\"receiveSpeed\":\"22137.358\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.001\",\"inBandRate\":\"0.002\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P6",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P24-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P24",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P5-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"731.391\",\"receiveSpeed\":\"18883.558\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.002\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P5",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P27-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P27",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P4-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P4",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P26-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"1374377.788\",\"receiveSpeed\":\"1331037.963\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.138\",\"inBandRate\":\"0.133\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P26",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P3-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P3",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P28-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P28",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P6-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P6",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P7-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P7",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P4-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P4",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P5-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P5",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P8-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P8",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P9-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P9",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P10-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P10",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P12-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P12",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P26_LC-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"null\",\"statusDesc\":\"null\",\"receiveSpeed\":\"null\",\"sendSpeed\":\"null\",\"inputDropRate\":\"null\",\"outputDropRate\":\"null\",\"inputErrorRate\":\"null\",\"outputErrorRate\":\"null\",\"inBandRate\":\"null\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P26_LC",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P11-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P11",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P2-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P2",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P14-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P14",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P13-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P13",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P3-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"22965.529\",\"receiveSpeed\":\"25752.846\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.023\",\"inBandRate\":\"0.026\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P3",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P16-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P16",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW04_P1-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW04_P1",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P15-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"5521535.898\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.554\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P15",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P18-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P18",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P17-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P17",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P26_LC-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"null\",\"statusDesc\":\"null\",\"receiveSpeed\":\"null\",\"sendSpeed\":\"null\",\"inputDropRate\":\"null\",\"outputDropRate\":\"null\",\"inputErrorRate\":\"null\",\"outputErrorRate\":\"null\",\"inBandRate\":\"null\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P26_LC",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW02_P19-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW02_P19",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P9-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P9",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P1-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"1132.304\",\"receiveSpeed\":\"13391.622\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.001\",\"inBandRate\":\"0.013\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P1",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P2-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"1132.358\",\"receiveSpeed\":\"13393.59\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.001\",\"inBandRate\":\"0.013\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P2",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P3-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"40146.78\",\"receiveSpeed\":\"45482.66\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.004\",\"inBandRate\":\"0.005\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P3",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P4-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"25538.265\",\"receiveSpeed\":\"38067.447\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.003\",\"inBandRate\":\"0.004\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P4",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P5-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"9017.616\",\"receiveSpeed\":\"54698.564\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.001\",\"inBandRate\":\"0.005\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P5",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P6-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"12101.038\",\"receiveSpeed\":\"58423.856\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.001\",\"inBandRate\":\"0.006\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P6",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P7-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"11291.862\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.011\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P7",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P8-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"3342.203\",\"receiveSpeed\":\"14176.835\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.003\",\"inBandRate\":\"0.014\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P8",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P22-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P22",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P21-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P21",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P20-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P20",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P28-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P28",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P27-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P27",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P26-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"2714462.595\",\"receiveSpeed\":\"4064294.156\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.269\",\"inBandRate\":\"0.405\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P26",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P25-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"3321531.763\",\"receiveSpeed\":\"258093.159\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.331\",\"inBandRate\":\"0.026\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P25",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P24-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P24",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P23-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P23",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P11-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P11",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P10-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P10",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P19-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P19",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P18-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P18",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P17-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P17",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P16-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P16",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P15-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"1.353443311E7\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"1.349\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P15",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P14-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"31989.355\",\"receiveSpeed\":\"2637.032\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.003\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P14",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P13-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P13",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW07_P12-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW07_P12",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P24-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P24",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P23-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P23",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P22-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P22",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P21-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P21",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW03_P25_LC-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"null\",\"statusDesc\":\"null\",\"receiveSpeed\":\"null\",\"sendSpeed\":\"null\",\"inputDropRate\":\"null\",\"outputDropRate\":\"null\",\"inputErrorRate\":\"null\",\"outputErrorRate\":\"null\",\"inBandRate\":\"null\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW03_P25_LC",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P28-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P28",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P27-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Down\",\"statusDesc\":\"0.0\",\"receiveSpeed\":\"0.0\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.0\",\"inBandRate\":\"0.0\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P27",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-S12_SW01_P26-fillAct",
+            "itemValue": "{\"_error_\":\"false\",\"portRate\":\"Up\",\"statusDesc\":\"1561460.404\",\"receiveSpeed\":\"768458.404\",\"sendSpeed\":\"0.0\",\"inputDropRate\":\"0.0\",\"outputDropRate\":\"0.0\",\"inputErrorRate\":\"0.0\",\"outputErrorRate\":\"0.157\",\"inBandRate\":\"0.077\",\"outBandRate\":\"null\"}",
+            "itemName": "S12_SW01_P26",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-XH_CI2_XH_I_1_1_1-fillAct",
+            "itemValue": "{\"out01\":\"1\",\"out02\":\"1\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"1\",\"out06\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡2",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CI2_LEU3_CLQB-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站LEU3处理器板状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-ExtendCabinet-strokeAct",
+            "itemValue": "1",
+            "itemName": "潮塘站CI扩展机柜",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CTZDSC_12LDWZT-fillAct",
+            "itemValue": "0",
+            "itemName": "交流2路状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-TXB1_CPU-fillAct",
+            "itemValue": "null",
+            "itemName": "通信板1_CPU状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-XH_CI2_XH_II_1_1_1-fillAct",
+            "itemValue": "{\"out01\":\"1\",\"out02\":\"1\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"1\",\"out06\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡3",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CI2_LEU1_JCB-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站LEU1监测板状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CTZ1_GZ-fillAct",
+            "itemValue": "0",
+            "itemName": "机柜1故障灯状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CTZP1_TE1_1-fillAct",
+            "itemValue": "0",
+            "itemName": "潮塘站屏1_TE1_1板卡状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CI2_LEU2_JCB-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站LEU2监测板状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_XH_II_1_1_1-fillAct",
+            "itemValue": "{\"out01\":\"1\",\"out02\":\"1\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"1\",\"out06\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"1\",\"in02\":\"1\",\"in03\":\"0\",\"in04\":\"0\",\"in05\":\"1\",\"in06\":\"0\",\"in07\":\"0\",\"in08\":\"0\",\"in09\":\"0\",\"in10\":\"0\",\"in11\":\"0\",\"in12\":\"0\",\"in13\":\"0\",\"in14\":\"0\",\"in15\":\"0\",\"in16\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡4",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CI2_LEU3_JCB-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站LEU3监测板状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_XH_I_1_1_2-fillAct",
+            "itemValue": "{\"out01\":\"1\",\"out02\":\"0\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"1\",\"out06\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"1\",\"in02\":\"0\",\"in03\":\"0\",\"in04\":\"0\",\"in05\":\"1\",\"in06\":\"0\",\"in07\":\"0\",\"in08\":\"0\",\"in09\":\"0\",\"in10\":\"0\",\"in11\":\"0\",\"in12\":\"0\",\"in13\":\"0\",\"in14\":\"0\",\"in15\":\"0\",\"in16\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡5",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CTZP1_TE1_2-fillAct",
+            "itemValue": "0",
+            "itemName": "潮塘站屏1_TE1_2板卡状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-XH_CI2_XH_I_1_1_2-fillAct",
+            "itemValue": "{\"out01\":\"1\",\"out02\":\"0\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"1\",\"out06\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡6",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CI2_LEU1_SCB-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站LEU1输出板状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CTZP1_TE3_1-fillAct",
+            "itemValue": "0",
+            "itemName": "潮塘站屏1_TE3_1板卡状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CI2_LEU2_SCB-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站LEU2输出板状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-XH_CI2_XH_II_1_1_2-fillAct",
+            "itemValue": "{\"out01\":\"1\",\"out02\":\"0\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"1\",\"out06\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡7",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CTZP1_TE3_2-fillAct",
+            "itemValue": "0",
+            "itemName": "潮塘站屏1_TE3_2板卡状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_XH_II_1_1_2-fillAct",
+            "itemValue": "{\"out01\":\"1\",\"out02\":\"0\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"1\",\"out06\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"1\",\"in02\":\"0\",\"in03\":\"0\",\"in04\":\"0\",\"in05\":\"1\",\"in06\":\"0\",\"in07\":\"0\",\"in08\":\"0\",\"in09\":\"0\",\"in10\":\"0\",\"in11\":\"0\",\"in12\":\"0\",\"in13\":\"0\",\"in14\":\"0\",\"in15\":\"0\",\"in16\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡8",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CTZP1_FM_2-fillAct",
+            "itemValue": "0",
+            "itemName": "潮塘站FM_2板卡状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CI2_LEU3_SCB-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站LEU3输出板状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CTZP1_FM_1-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站FM_1板卡状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_XH_I_1_1_3-fillAct",
+            "itemValue": "{\"out01\":\"1\",\"out02\":\"0\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"1\",\"out06\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"1\",\"in02\":\"0\",\"in03\":\"0\",\"in04\":\"0\",\"in05\":\"1\",\"in06\":\"0\",\"in07\":\"0\",\"in08\":\"0\",\"in09\":\"0\",\"in10\":\"0\",\"in11\":\"0\",\"in12\":\"0\",\"in13\":\"0\",\"in14\":\"0\",\"in15\":\"0\",\"in16\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡9",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CTZP2_FM_3-fillAct",
+            "itemValue": "0",
+            "itemName": "潮塘站FM_3板卡状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-XH_CI2_XH_I_1_1_3-fillAct",
+            "itemValue": "{\"out01\":\"1\",\"out02\":\"0\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"1\",\"out06\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡10",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-XH_CI2_XH_II_1_1_3-fillAct",
+            "itemValue": "{\"out01\":\"1\",\"out02\":\"0\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"1\",\"out06\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡11",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CTZP3_TH1_1-fillAct",
+            "itemValue": "0",
+            "itemName": "潮塘站屏3_TH1_1板卡状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_XH_II_1_1_3-fillAct",
+            "itemValue": "{\"out01\":\"1\",\"out02\":\"0\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"1\",\"out06\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"1\",\"in02\":\"0\",\"in03\":\"0\",\"in04\":\"0\",\"in05\":\"1\",\"in06\":\"0\",\"in07\":\"0\",\"in08\":\"0\",\"in09\":\"0\",\"in10\":\"0\",\"in11\":\"0\",\"in12\":\"0\",\"in13\":\"0\",\"in14\":\"0\",\"in15\":\"0\",\"in16\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡12",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CTZP3_TH1_2-fillAct",
+            "itemValue": "0",
+            "itemName": "潮塘站屏3_TH1_2板卡状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_XH_I_1_2_1-fillAct",
+            "itemValue": "{\"out01\":\"1\",\"out02\":\"1\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"1\",\"out06\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"1\",\"in02\":\"1\",\"in03\":\"0\",\"in04\":\"0\",\"in05\":\"1\",\"in06\":\"0\",\"in07\":\"0\",\"in08\":\"0\",\"in09\":\"0\",\"in10\":\"1\",\"in11\":\"0\",\"in12\":\"0\",\"in13\":\"0\",\"in14\":\"0\",\"in15\":\"0\",\"in16\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡13",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CTZP3_TH1_3-fillAct",
+            "itemValue": "0",
+            "itemName": "潮塘站屏3_TH1_3板卡状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-XH_CI2_XH_I_1_2_1-fillAct",
+            "itemValue": "{\"out01\":\"1\",\"out02\":\"1\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"1\",\"out06\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡14",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CTZP3_TH1_4-fillAct",
+            "itemValue": "0",
+            "itemName": "潮塘站屏3_TH1_4板卡状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-XH_CI2_XH_II_1_2_1-fillAct",
+            "itemValue": "{\"out01\":\"1\",\"out02\":\"1\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"1\",\"out06\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡15",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CTZP3_FM_4-fillAct",
+            "itemValue": "0",
+            "itemName": "潮塘站FM_4板卡状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CTZP4_TH1_5-fillAct",
+            "itemValue": "0",
+            "itemName": "潮塘站屏4_TH1_5板卡状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_XH_II_1_2_1-fillAct",
+            "itemValue": "{\"out01\":\"1\",\"out02\":\"1\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"1\",\"out06\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"1\",\"in02\":\"1\",\"in03\":\"0\",\"in04\":\"0\",\"in05\":\"1\",\"in06\":\"0\",\"in07\":\"0\",\"in08\":\"0\",\"in09\":\"0\",\"in10\":\"0\",\"in11\":\"0\",\"in12\":\"0\",\"in13\":\"0\",\"in14\":\"0\",\"in15\":\"0\",\"in16\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡16",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_XH_I_1_2_2-fillAct",
+            "itemValue": "{\"out01\":\"1\",\"out02\":\"0\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"1\",\"out06\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"1\",\"in02\":\"0\",\"in03\":\"0\",\"in04\":\"0\",\"in05\":\"1\",\"in06\":\"0\",\"in07\":\"0\",\"in08\":\"0\",\"in09\":\"0\",\"in10\":\"0\",\"in11\":\"0\",\"in12\":\"0\",\"in13\":\"0\",\"in14\":\"0\",\"in15\":\"0\",\"in16\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡17",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CTZP4_TH1_6-fillAct",
+            "itemValue": "0",
+            "itemName": "潮塘站屏4_TH1_6板卡状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-CTZP4_FM_5-fillAct",
+            "itemValue": "1",
+            "itemName": "潮塘站FM_5板卡状态",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-XH_CI2_XH_I_1_2_2-fillAct",
+            "itemValue": "{\"out01\":\"1\",\"out02\":\"0\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"1\",\"out06\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡18",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-XH_CI2_XH_II_1_2_2-fillAct",
+            "itemValue": "{\"out01\":\"1\",\"out02\":\"0\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"1\",\"out06\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡19",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_XH_II_1_2_2-fillAct",
+            "itemValue": "{\"out01\":\"1\",\"out02\":\"0\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"1\",\"out06\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"1\",\"in02\":\"0\",\"in03\":\"0\",\"in04\":\"0\",\"in05\":\"1\",\"in06\":\"0\",\"in07\":\"0\",\"in08\":\"0\",\"in09\":\"0\",\"in10\":\"0\",\"in11\":\"0\",\"in12\":\"0\",\"in13\":\"0\",\"in14\":\"0\",\"in15\":\"0\",\"in16\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡20",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_XH_I_1_2_3-fillAct",
+            "itemValue": "{\"out01\":\"1\",\"out02\":\"0\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"1\",\"out06\":\"1\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"1\",\"in02\":\"0\",\"in03\":\"0\",\"in04\":\"0\",\"in05\":\"1\",\"in06\":\"1\",\"in07\":\"0\",\"in08\":\"0\",\"in09\":\"0\",\"in10\":\"0\",\"in11\":\"0\",\"in12\":\"0\",\"in13\":\"0\",\"in14\":\"1\",\"in15\":\"0\",\"in16\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡21",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-XH_CI2_XH_I_1_2_3-fillAct",
+            "itemValue": "{\"out01\":\"1\",\"out02\":\"0\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"1\",\"out06\":\"1\",\"out07\":\"0\",\"out08\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡22",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-XH_CI2_XH_II_1_2_3-fillAct",
+            "itemValue": "{\"out01\":\"1\",\"out02\":\"0\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"1\",\"out06\":\"1\",\"out07\":\"0\",\"out08\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡23",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_XH_II_1_2_3-fillAct",
+            "itemValue": "{\"out01\":\"1\",\"out02\":\"0\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"1\",\"out06\":\"1\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"1\",\"in02\":\"0\",\"in03\":\"0\",\"in04\":\"0\",\"in05\":\"1\",\"in06\":\"1\",\"in07\":\"0\",\"in08\":\"0\",\"in09\":\"0\",\"in10\":\"0\",\"in11\":\"0\",\"in12\":\"0\",\"in13\":\"0\",\"in14\":\"0\",\"in15\":\"0\",\"in16\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡24",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_LS_I_2_1_1-fillAct",
+            "itemValue": "{\"out01\":\"0\",\"out02\":\"0\",\"out03\":\"1\",\"out04\":\"1\",\"out05\":\"0\",\"out06\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"1\",\"in02\":\"0\",\"in03\":\"1\",\"in04\":\"1\",\"in05\":\"1\",\"in06\":\"0\",\"in07\":\"0\",\"in08\":\"0\",\"in09\":\"0\",\"in10\":\"1\",\"in11\":\"0\",\"in12\":\"0\",\"in13\":\"1\",\"in14\":\"0\",\"in15\":\"0\",\"in16\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡25",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-LS_CI2_LS_I_2_1_1-fillAct",
+            "itemValue": "{\"out01\":\"0\",\"out02\":\"0\",\"out03\":\"1\",\"out04\":\"1\",\"out05\":\"0\",\"out06\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"1\",\"in03\":\"0\",\"in05\":\"0\",\"in07\":\"0\",\"in02\":\"1\",\"in04\":\"0\",\"in06\":\"0\",\"in08\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡26",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-LS_CI2_LS_II_2_1_1-fillAct",
+            "itemValue": "{\"out01\":\"0\",\"out02\":\"0\",\"out03\":\"1\",\"out04\":\"1\",\"out05\":\"0\",\"out06\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"1\",\"in03\":\"0\",\"in05\":\"0\",\"in07\":\"0\",\"in02\":\"1\",\"in04\":\"0\",\"in06\":\"0\",\"in08\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡27",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_LS_II_2_1_1-fillAct",
+            "itemValue": "{\"out01\":\"0\",\"out02\":\"0\",\"out03\":\"1\",\"out04\":\"1\",\"out05\":\"0\",\"out06\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"1\",\"in02\":\"0\",\"in03\":\"1\",\"in04\":\"1\",\"in05\":\"1\",\"in06\":\"0\",\"in07\":\"0\",\"in08\":\"0\",\"in09\":\"0\",\"in10\":\"1\",\"in11\":\"0\",\"in12\":\"0\",\"in13\":\"1\",\"in14\":\"0\",\"in15\":\"0\",\"in16\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡28",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_LS_I_2_1_2-fillAct",
+            "itemValue": "{\"out01\":\"0\",\"out02\":\"0\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"0\",\"out06\":\"0\",\"out07\":\"1\",\"out08\":\"1\",\"in01\":\"1\",\"in02\":\"1\",\"in03\":\"1\",\"in04\":\"0\",\"in05\":\"1\",\"in06\":\"0\",\"in07\":\"0\",\"in08\":\"0\",\"in09\":\"0\",\"in10\":\"0\",\"in11\":\"0\",\"in12\":\"1\",\"in13\":\"1\",\"in14\":\"0\",\"in15\":\"0\",\"in16\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡29",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-LS_CI2_LS_I_2_1_2-fillAct",
+            "itemValue": "{\"out01\":\"0\",\"out02\":\"0\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"0\",\"out06\":\"0\",\"out07\":\"1\",\"out08\":\"1\",\"in01\":\"1\",\"in03\":\"0\",\"in05\":\"0\",\"in07\":\"0\",\"in02\":\"1\",\"in04\":\"0\",\"in06\":\"0\",\"in08\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡30",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-LS_CI2_LS_II_2_1_2-fillAct",
+            "itemValue": "{\"out01\":\"0\",\"out02\":\"0\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"0\",\"out06\":\"0\",\"out07\":\"1\",\"out08\":\"1\",\"in01\":\"1\",\"in03\":\"0\",\"in05\":\"0\",\"in07\":\"0\",\"in02\":\"1\",\"in04\":\"0\",\"in06\":\"0\",\"in08\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡31",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_LS_II_2_1_2-fillAct",
+            "itemValue": "{\"out01\":\"0\",\"out02\":\"0\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"0\",\"out06\":\"0\",\"out07\":\"1\",\"out08\":\"1\",\"in01\":\"1\",\"in02\":\"1\",\"in03\":\"1\",\"in04\":\"0\",\"in05\":\"1\",\"in06\":\"0\",\"in07\":\"0\",\"in08\":\"0\",\"in09\":\"0\",\"in10\":\"0\",\"in11\":\"0\",\"in12\":\"1\",\"in13\":\"1\",\"in14\":\"0\",\"in15\":\"0\",\"in16\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡32",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_LS_I_2_2_1-fillAct",
+            "itemValue": "{\"out01\":\"0\",\"out02\":\"0\",\"out03\":\"1\",\"out04\":\"1\",\"out05\":\"0\",\"out06\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"1\",\"in02\":\"0\",\"in03\":\"1\",\"in04\":\"1\",\"in05\":\"1\",\"in06\":\"0\",\"in07\":\"0\",\"in08\":\"0\",\"in09\":\"0\",\"in10\":\"1\",\"in11\":\"0\",\"in12\":\"0\",\"in13\":\"1\",\"in14\":\"0\",\"in15\":\"0\",\"in16\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡33",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-LS_CI2_LS_I_2_2_1-fillAct",
+            "itemValue": "{\"out01\":\"0\",\"out02\":\"0\",\"out03\":\"1\",\"out04\":\"1\",\"out05\":\"0\",\"out06\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"1\",\"in03\":\"0\",\"in05\":\"0\",\"in07\":\"0\",\"in02\":\"1\",\"in04\":\"0\",\"in06\":\"0\",\"in08\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡34",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-LS_CI2_LS_II_2_2_1-fillAct",
+            "itemValue": "{\"out01\":\"0\",\"out02\":\"0\",\"out03\":\"1\",\"out04\":\"1\",\"out05\":\"0\",\"out06\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"1\",\"in03\":\"0\",\"in05\":\"0\",\"in07\":\"0\",\"in02\":\"1\",\"in04\":\"0\",\"in06\":\"0\",\"in08\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡35",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_LS_II_2_2_1-fillAct",
+            "itemValue": "{\"out01\":\"0\",\"out02\":\"0\",\"out03\":\"1\",\"out04\":\"1\",\"out05\":\"0\",\"out06\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"1\",\"in02\":\"0\",\"in03\":\"1\",\"in04\":\"1\",\"in05\":\"1\",\"in06\":\"0\",\"in07\":\"0\",\"in08\":\"0\",\"in09\":\"0\",\"in10\":\"1\",\"in11\":\"0\",\"in12\":\"0\",\"in13\":\"1\",\"in14\":\"0\",\"in15\":\"0\",\"in16\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡36",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_LS_I_2_2_2-fillAct",
+            "itemValue": "{\"out01\":\"0\",\"out02\":\"0\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"0\",\"out06\":\"0\",\"out07\":\"1\",\"out08\":\"1\",\"in01\":\"1\",\"in02\":\"1\",\"in03\":\"1\",\"in04\":\"0\",\"in05\":\"1\",\"in06\":\"0\",\"in07\":\"0\",\"in08\":\"0\",\"in09\":\"0\",\"in10\":\"0\",\"in11\":\"0\",\"in12\":\"1\",\"in13\":\"1\",\"in14\":\"0\",\"in15\":\"0\",\"in16\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡37",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-LS_CI2_LS_I_2_2_2-fillAct",
+            "itemValue": "{\"out01\":\"0\",\"out02\":\"0\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"0\",\"out06\":\"0\",\"out07\":\"1\",\"out08\":\"1\",\"in01\":\"1\",\"in03\":\"0\",\"in05\":\"0\",\"in07\":\"0\",\"in02\":\"1\",\"in04\":\"0\",\"in06\":\"0\",\"in08\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡38",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-LS_CI2_LS_II_2_2_2-fillAct",
+            "itemValue": "{\"out01\":\"0\",\"out02\":\"0\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"0\",\"out06\":\"0\",\"out07\":\"1\",\"out08\":\"1\",\"in01\":\"1\",\"in03\":\"0\",\"in05\":\"0\",\"in07\":\"0\",\"in02\":\"1\",\"in04\":\"0\",\"in06\":\"0\",\"in08\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡39",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_LS_II_2_2_2-fillAct",
+            "itemValue": "{\"out01\":\"0\",\"out02\":\"0\",\"out03\":\"0\",\"out04\":\"0\",\"out05\":\"0\",\"out06\":\"0\",\"out07\":\"1\",\"out08\":\"1\",\"in01\":\"1\",\"in02\":\"1\",\"in03\":\"1\",\"in04\":\"0\",\"in05\":\"1\",\"in06\":\"0\",\"in07\":\"0\",\"in08\":\"0\",\"in09\":\"0\",\"in10\":\"0\",\"in11\":\"0\",\"in12\":\"1\",\"in13\":\"1\",\"in14\":\"0\",\"in15\":\"0\",\"in16\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡40",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_DC_I_3_1_1-fillAct",
+            "itemValue": "{\"out03\":\"1\",\"out04\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"0\",\"in02\":\"0\",\"in03\":\"1\",\"in05\":\"0\",\"in06\":\"0\",\"in07\":\"1\",\"in09\":\"0\",\"in10\":\"0\",\"in13\":\"0\",\"in14\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡41",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-DC_CI2_DC_I_3_1_1-fillAct",
+            "itemValue": "{\"1DB\":\"0\",\"1FB\":\"0\",\"2DB\":\"0\",\"2FB\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡42",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-DC_CI2_DC_II_3_1_1-fillAct",
+            "itemValue": "{\"1DB\":\"0\",\"1FB\":\"0\",\"2DB\":\"0\",\"2FB\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡43",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_DC_II_3_1_1-fillAct",
+            "itemValue": "{\"out03\":\"1\",\"out04\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"0\",\"in02\":\"0\",\"in03\":\"1\",\"in05\":\"0\",\"in06\":\"0\",\"in07\":\"1\",\"in09\":\"0\",\"in10\":\"0\",\"in13\":\"0\",\"in14\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡44",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_DC_I_3_1_2-fillAct",
+            "itemValue": "{\"out03\":\"1\",\"out04\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"0\",\"in02\":\"0\",\"in03\":\"1\",\"in05\":\"0\",\"in06\":\"0\",\"in07\":\"1\",\"in09\":\"0\",\"in10\":\"0\",\"in13\":\"0\",\"in14\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡45",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-DC_CI2_DC_I_3_1_2-fillAct",
+            "itemValue": "{\"1DB\":\"0\",\"1FB\":\"0\",\"2DB\":\"0\",\"2FB\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡46",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-DC_CI2_DC_II_3_1_2-fillAct",
+            "itemValue": "{\"1DB\":\"0\",\"1FB\":\"0\",\"2DB\":\"0\",\"2FB\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡47",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_DC_II_3_1_2-fillAct",
+            "itemValue": "{\"out03\":\"1\",\"out04\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"0\",\"in02\":\"0\",\"in03\":\"1\",\"in05\":\"0\",\"in06\":\"0\",\"in07\":\"1\",\"in09\":\"0\",\"in10\":\"0\",\"in13\":\"0\",\"in14\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡48",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_DC_I_3_1_3-fillAct",
+            "itemValue": "{\"out03\":\"1\",\"out04\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"0\",\"in02\":\"0\",\"in03\":\"1\",\"in05\":\"0\",\"in06\":\"0\",\"in07\":\"1\",\"in09\":\"0\",\"in10\":\"0\",\"in13\":\"0\",\"in14\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡49",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-DC_CI2_DC_I_3_1_3-fillAct",
+            "itemValue": "{\"1DB\":\"0\",\"1FB\":\"0\",\"2DB\":\"0\",\"2FB\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡50",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-DC_CI2_DC_II_3_1_3-fillAct",
+            "itemValue": "{\"1DB\":\"0\",\"1FB\":\"0\",\"2DB\":\"0\",\"2FB\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡51",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_DC_II_3_1_3-fillAct",
+            "itemValue": "{\"out03\":\"1\",\"out04\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"0\",\"in02\":\"0\",\"in03\":\"1\",\"in05\":\"0\",\"in06\":\"0\",\"in07\":\"1\",\"in09\":\"0\",\"in10\":\"0\",\"in13\":\"0\",\"in14\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡52",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_DC_I_3_2_1-fillAct",
+            "itemValue": "{\"out03\":\"0\",\"out04\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"1\",\"in02\":\"0\",\"in03\":\"0\",\"in05\":\"1\",\"in06\":\"0\",\"in07\":\"0\",\"in09\":\"1\",\"in10\":\"0\",\"in13\":\"1\",\"in14\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡53",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-DC_CI2_DC_I_3_2_1-fillAct",
+            "itemValue": "{\"1DB\":\"1\",\"1FB\":\"0\",\"2DB\":\"1\",\"2FB\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡54",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-DC_CI2_DC_II_3_2_1-fillAct",
+            "itemValue": "{\"1DB\":\"1\",\"1FB\":\"0\",\"2DB\":\"1\",\"2FB\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡55",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_DC_II_3_2_1-fillAct",
+            "itemValue": "{\"out03\":\"0\",\"out04\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"1\",\"in02\":\"0\",\"in03\":\"0\",\"in05\":\"1\",\"in06\":\"0\",\"in07\":\"0\",\"in09\":\"1\",\"in10\":\"0\",\"in13\":\"1\",\"in14\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡56",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_DC_I_3_2_2-fillAct",
+            "itemValue": "{\"out03\":\"0\",\"out04\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"1\",\"in02\":\"0\",\"in03\":\"0\",\"in05\":\"1\",\"in06\":\"0\",\"in07\":\"0\",\"in09\":\"1\",\"in10\":\"0\",\"in13\":\"1\",\"in14\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡57",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-DC_CI2_DC_I_3_2_2-fillAct",
+            "itemValue": "{\"1DB\":\"1\",\"1FB\":\"0\",\"2DB\":\"1\",\"2FB\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡58",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-DC_CI2_DC_II_3_2_2-fillAct",
+            "itemValue": "{\"1DB\":\"1\",\"1FB\":\"0\",\"2DB\":\"1\",\"2FB\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡59",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_DC_II_3_2_2-fillAct",
+            "itemValue": "{\"out03\":\"0\",\"out04\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"1\",\"in02\":\"0\",\"in03\":\"0\",\"in05\":\"1\",\"in06\":\"0\",\"in07\":\"0\",\"in09\":\"1\",\"in10\":\"0\",\"in13\":\"1\",\"in14\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡60",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_DC_I_3_2_3-fillAct",
+            "itemValue": "{\"out03\":\"0\",\"out04\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"1\",\"in02\":\"0\",\"in03\":\"0\",\"in05\":\"1\",\"in06\":\"0\",\"in07\":\"0\",\"in09\":\"1\",\"in10\":\"0\",\"in13\":\"1\",\"in14\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡61",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-DC_CI2_DC_I_3_2_3-fillAct",
+            "itemValue": "{\"1DB\":\"1\",\"1FB\":\"0\",\"2DB\":\"1\",\"2FB\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡62",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-DC_CI2_DC_II_3_2_3-fillAct",
+            "itemValue": "{\"1DB\":\"1\",\"1FB\":\"0\",\"2DB\":\"1\",\"2FB\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡63",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        },
+        {
+            "itemId": "NC_CTZ_SBF3D_M1-IO_CI2_DC_II_3_2_3-fillAct",
+            "itemValue": "{\"out03\":\"0\",\"out04\":\"0\",\"out07\":\"0\",\"out08\":\"0\",\"in01\":\"1\",\"in02\":\"0\",\"in03\":\"0\",\"in05\":\"1\",\"in06\":\"0\",\"in07\":\"0\",\"in09\":\"1\",\"in10\":\"0\",\"in13\":\"1\",\"in14\":\"0\",\"_error_\":\"false\"}",
+            "itemName": "CI板卡64",
+            "stamp": "2026-12-21 15:21:18",
+            "isError": false
+        }
+    ]
+}

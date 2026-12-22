@@ -1,0 +1,170 @@
+<div class="rightC">
+  <!-- 右侧部分 设备信号室一级内容-->
+  <div class="page-1 custom-scrollbar" *ngIf="pageLevel == 1">
+    <div class="list" [ngClass]="{ selectButton: selectButton == i }" *ngFor="let item of equipments; let i = index"
+      (click)="staticItemClick(item.name, i)">
+      <div style="display: flex; margin: 0 15px; align-items: center">
+        <div [ngClass]="{
+            normal: item.status == '正常',
+            abnormal: item.status == '异常',
+            fault: item.status == '故障'
+          }"></div>
+        <div style="font-size: 14px" class="text-overflow" title="{{ item.name }}">{{ item.name }}</div>
+      </div>
+    </div>
+    <div class="parting-line"></div>
+  </div>
+
+  <!-- 设备信号室二级内容-->
+  <div class="page-2" *ngIf="pageLevel == 2">
+    <div class="bottom">
+      <div class="title">
+        <div style="display: flex; align-items: center">
+          <img src="/assets/three/images/room/设备详情标题样式.png" width="12" height="17" alt="" />
+          <div style="margin-left: 5px">设备状态</div>
+        </div>
+        <div style="
+            display: flex;
+            font-size: 14px;
+            color: #b8e4f7;
+            font-weight: normal;
+            margin-right: 5px;
+          ">
+          <div style="margin-right: 10px">
+            板卡数：{{ statusDetail.totalNum }}
+          </div>
+          <div style="display: flex">
+            异常：
+            <div style="color: red">{{ statusDetail.abnormalNum }}</div>
+          </div>
+        </div>
+      </div>
+      <div class="topList">
+        <div>名称</div>
+        <!-- <div>板卡类型</div> -->
+        <div>状态</div>
+      </div>
+      <div class="bottomContent custom-scrollbar">
+        <div class="listItemC" *ngFor="let item of statusDetailList" (click)="deviceStatusList(item.name)">
+          <div style="width: 70%;" class="listItem text-overflow" title="{{ item.itemName }}">{{ item.itemName }}</div>
+          <!-- <div style="width: 40%;" class="listItem">{{ item.type }}</div> -->
+          <div style="width: 30%;" class="listItem" [ngClass]="{
+              color1: item.status == '正常',
+              color2: item.status == '故障'
+            }">
+            {{ item.status }}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- 信号设备室三级内容 -->
+  <div class="page-3" *ngIf="pageLevel == 3">
+    <div class="top2">
+      <div class="title">
+        <div style="display: flex; align-items: center">
+          <img src="/assets/three/images/room/设备详情标题样式.png" width="12" height="17" alt="" />
+          <div style="margin-left: 5px">设备详情</div>
+        </div>
+      </div>
+      <div class="topContent custom-scrollbar">
+        <div style="display: flex">
+          <div class="equipment-key">所属线路：</div>
+          <div class="equipment-value text-overflow">
+            {{ deviceStatusDetails.lineName }}
+          </div>
+        </div>
+        <div style="display: flex">
+          <div class="equipment-key">信号系统：</div>
+          <div class="equipment-value text-overflow">
+            {{ deviceStatusDetails.signalSystemName }}
+          </div>
+        </div>
+        <div style="display: flex">
+          <div class="equipment-key">设备名称：</div>
+          <div class="equipment-value text-overflow">
+            {{ deviceStatusDetails.equipmentTypeName }}
+          </div>
+        </div>
+        <div style="display: flex">
+          <div class="equipment-key">设备型号：</div>
+          <div class="equipment-value text-overflow">
+            {{ deviceStatusDetails.modelId }}
+          </div>
+        </div>
+        <div style="display: flex">
+          <div class="equipment-key">运维组织：</div>
+          <div class="equipment-value text-overflow">
+            {{ deviceStatusDetails.orgName }}
+          </div>
+        </div>
+        <div style="display: flex">
+          <div class="equipment-key">设备类型：</div>
+          <div class="equipment-value text-overflow">
+            {{ deviceStatusDetails.equipmentTypeId }}
+          </div>
+        </div>
+        <div style="display: flex">
+          <div class="equipment-key">生产单位：</div>
+          <div class="equipment-value text-overflow">
+            {{ deviceStatusDetails.manufacturerId }}
+          </div>
+        </div>
+        <div style="display: flex">
+          <div class="equipment-key">生产日期：</div>
+          <div class="equipment-value text-overflow">
+            {{ deviceStatusDetails.productDate }}
+          </div>
+        </div>
+        <div style="display: flex">
+          <div class="equipment-key">生产编码：</div>
+          <div class="equipment-value text-overflow">
+            {{ deviceStatusDetails.productCode }}
+          </div>
+        </div>
+        <div style="display: flex">
+          <div class="equipment-key">所属仓库：</div>
+          <div class="equipment-value text-overflow">
+            {{ deviceStatusDetails.warehouseId }}
+          </div>
+        </div>
+        <div style="display: flex">
+          <div class="equipment-key">使用年限：</div>
+          <div class="equipment-value text-overflow">
+            {{ deviceStatusDetails.useYearLimit }}
+          </div>
+        </div>
+        <div style="display: flex">
+          <div class="equipment-key">使用次限：</div>
+          <div class="equipment-value text-overflow">
+            {{ deviceStatusDetails.useTimesLimit }}
+          </div>
+        </div>
+        <div style="display: flex">
+          <div class="equipment-key">提前提醒天数：</div>
+          <div class="equipment-value text-overflow">
+            {{ deviceStatusDetails.expireDays }}
+          </div>
+        </div>
+        <div style="display: flex">
+          <div class="equipment-key">提前提醒次数：</div>
+          <div class="equipment-value text-overflow">
+            {{ deviceStatusDetails.expireTimes }}
+          </div>
+        </div>
+        <div style="display: flex">
+          <div class="equipment-key">累计使用小时：</div>
+          <div class="equipment-value text-overflow">
+            {{ deviceStatusDetails.useHours }}
+          </div>
+        </div>
+        <div style="display: flex">
+          <div class="equipment-key">累计使用次数：</div>
+          <div class="equipment-value text-overflow">
+            {{ deviceStatusDetails.useTimes }}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

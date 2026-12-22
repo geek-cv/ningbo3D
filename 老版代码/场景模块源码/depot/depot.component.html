@@ -1,0 +1,204 @@
+<!-- 加载动画 -->
+<app-loading-component [percent]="percent" *ngIf="!sceneLoaded">
+</app-loading-component>
+<div class="page three-scene" #page>
+  <div id="depotContainer" class="container"></div>
+  <div class="mask"></div>
+
+  <div class="closeBtn" (click)="goBack()"></div>
+
+  <!-- 站点选择 -->
+  <div class="select-button">{{currentStationName}}</div>
+
+  <!-- 车辆位置下拉框 -->
+  <div class="train-position-select-button" title="点击选择车辆位置" *ngIf="!isFirstPerson">
+    <nz-select nzAllowClear nzPlaceHolder="车辆位置" [(ngModel)]="currentViewTrain" (ngModelChange)="switchTrain($event)">
+      <nz-option *ngFor="let option of trainList" [nzValue]="option.value" [nzLabel]="option.label"></nz-option>
+    </nz-select>
+  </div>
+
+  <!-- 视角切换 -->
+  <div class="switch-perspective" (click)="viewingSwitch()">
+    <div style="margin-left: 40px">切换视角</div>
+  </div>
+
+  <!-- 报警详情弹窗 -->
+  <div *ngIf="isAlarmDetailShow" class="modal-card">
+    <app-device-details (deviceStatusChange)="onDeviceStatusChange()" [message]="cardAlarmItems"></app-device-details>
+  </div>
+
+  <!-- 设备弹窗 -->
+  <div *ngIf="isDeviceModelShow" style="position: absolute; top: 25%; left: 52%; z-index: 9">
+    <app-whole-line-model (wholeLineModelChange)="onWholeLineModelChange()" [deviceName]="deviceName"
+      [themeId]="themeId" [lineId]="lineId"></app-whole-line-model>
+  </div>
+
+  <div class="view-button" (click)="backToInitPosition()" *ngIf="!isFirstPerson">
+    <div style="margin-left: 15px">恢复视角</div>
+  </div>
+
+  <div class="page-left">
+    <div class="page-left-1">
+      <div class="title">
+        <div style="font-size: 18px">报警级别分析</div>
+      </div>
+      <div class="content">
+        <div id="pie-chart-container" class="pie-chart"></div>
+        <div class="alarm-statistics">
+          <div class="alarm-grade">
+            <div class="box" style="background: rgb(186, 40, 60)"></div>
+            <div>一级报警:{{warnLevelList[0]}}%</div>
+          </div>
+          <div class="alarm-grade">
+            <div class="box" style="background: rgb(219, 112, 62)"></div>
+            <div>二级报警:{{warnLevelList[1]}}%</div>
+          </div>
+          <div class="alarm-grade">
+            <div class="box" style="background: rgb(247, 162, 18)"></div>
+            <div>三级报警:{{warnLevelList[2]}}%</div>
+          </div>
+          <div class="alarm-grade">
+            <div class="box" style="background: rgb(170, 171, 114)"></div>
+            <div>四级报警:{{warnLevelList[3]}}%</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="page-left-2">
+      <div class="title">
+        <div style="font-size: 18px">报警信号系统分析</div>
+      </div>
+      <div id="bar-chart-container" class="bar-chart"></div>
+    </div>
+    <div class="page-left-3">
+      <div class="title">
+        <div>报警列表</div>
+        <div class="more-button" (click)="moreAlarmItemClick()">
+          <div>更多</div>
+          <img width="14" height="14" src="/assets/three/images/更多图标.png" alt="" />
+        </div>
+      </div>
+      <div style="display: flex; margin-left: 80px; justify-content: space-around">
+        <div class="grade">
+          <div style="background: rgb(186, 40, 67); border-radius: 2px"></div>
+          <div>一级</div>
+        </div>
+        <div class="grade">
+          <div style="background: rgb(250, 110, 28); border-radius: 2px"></div>
+          <div>二级</div>
+        </div>
+        <div class="grade">
+          <div style="background: rgb(247, 142, 28); border-radius: 2px"></div>
+          <div>三级</div>
+        </div>
+        <div class="grade">
+          <div style="background: rgb(166, 172, 111); border-radius: 2px"></div>
+          <div>四级</div>
+        </div>
+      </div>
+      <div class="title2">
+        <div style="width: 65px; color: #fff; font-size: 14px">报警级别</div>
+        <div style="width: 80px; color: #fff; font-size: 14px">报警设备</div>
+        <div style="width: 80px; color: #fff; font-size: 14px">报警名称</div>
+        <div style="width: 85px; color: #fff; font-size: 14px">
+          报警开始时间
+        </div>
+      </div>
+      <div class="box custom-scrollbar">
+        <div class="list" *ngFor="let item of alarms" (click)="onDealAlarm(item)">
+          <div style="
+              width: 65px;
+              display: flex;
+              font-size: 12px;
+              color: #fff;
+              align-items: center;
+              justify-content: center;
+            ">
+            <div [ngClass]="{
+                one: item.alarmLevelName == '一级',
+                two: item.alarmLevelName == '二级',
+                three: item.alarmLevelName == '三级',
+                four: item.alarmLevelName == '四级'
+              }"></div>
+            <div>{{ item.alarmLevelName }}</div>
+          </div>
+          <div class="text-overflow" style="width: 60px" title="{{item.monitorEqupCode}}">
+            {{ item.monitorEqupCode }}
+          </div>
+          <div class="text-overflow" style="width: 4.17vw" title="{{ item.alarmInfo }}">{{ item.alarmInfo }}
+          </div>
+          <div style="width: 75px; display: flex; flex-direction: column">
+            <div style="height: 20px; line-height: 20px">{{ item.data }}</div>
+            <div style="height: 20px; line-height: 20px">{{ item.time }}</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="page-right" *ngIf="!isFirstPerson">
+    <div class="filter">
+      <div class="page-right-select">
+        <nz-select [(ngModel)]="deviceType" nzPlaceHolder="请选择搜索类型~" (ngModelChange)="changeSelect($event)">
+          <nz-option *ngFor="let option of deviceList" [nzValue]="option.value" [nzLabel]="option.label"></nz-option>
+        </nz-select>
+      </div>
+      <div class="page-right-input">
+        <div class="input-close" *ngIf="showSearchPlane" (click)="closeSearchPlane()">
+          x
+        </div>
+        <input nz-input placeholder="请输入搜索内容~" nzSize="default" [(ngModel)]="searchValue"
+          (ngModelChange)="handleSearch($event)" />
+      </div>
+
+      <div class="page-search-content custom-scrollbar" *ngIf="showSearchPlane">
+        <div class="resultItem" *ngFor="let item of searchResultList; let index = index"
+          (click)="changeRightSelect(item, index)">
+          <div style="margin: 0 10px">
+            <img width="18" height="18" [src]="'assets/three/images/icon/' + item.type + 'icon.png'" alt="" />
+          </div>
+          <div style="width: 6vw;text-align: left;" class="text-overflow" title="{{ item.name }}">{{ item.name }}</div>
+        </div>
+      </div>
+
+      <div class="page-right-tabs">
+        <div class="contents custom-scrollbar">
+          <div class="content" [class.itemBtnS]="rightSelectedIndex == index"
+            *ngFor="let item of equipment; let index = index" (click)="changeRightSelect(item, index)">
+            <div style="margin: 0 10px">
+              <img width="18" height="18" [src]="'assets/three/images/icon/' + item.type + 'icon.png'" alt="" />
+            </div>
+            <div style="width: 6vw" class="text-overflow" title="{{ item.name }}">{{ item.name }}</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- 列车详情弹窗 -->
+  <div class="train-device-module" *ngIf="isTrainDeviceModuleShow">
+    <div class="title">
+      <div class="train-name">{{ dmiStation.trainName }}</div>
+    </div>
+    <div class="device-content">
+      <div class="table-row">
+        <div class="key">服务号:</div>
+        <div class="value">{{ dmiStation.serviceNum }}</div>
+      </div>
+      <div class="table-row">
+        <div class="key">车次号:</div>
+        <div class="value">{{ dmiStation.TrainNum }}</div>
+      </div>
+      <div class="table-row">
+        <div class="key">速度:</div>
+        <div class="value">{{ dmiStation.speed }}</div>
+      </div>
+      <div class="table-row">
+        <div class="key">下一站:</div>
+        <div class="value">{{ dmiStation.NextStation }}</div>
+      </div>
+      <div class="table-row">
+        <div class="key">目的地:</div>
+        <div class="value">{{ dmiStation.Destination }}</div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,353 @@
+﻿响应序号,接口项,业务名,业务码,动作,结果,规则,本站机柜或候选柜,子件或候选子件,逻辑设备,逻辑端口,依据与限制
+1,NC_CTZ_SBF3D_M1-CI2_LEU1_CLQB-fillAct,潮塘站LEU1处理器板状态,CI2_LEU1_CLQB,fillAct,已绑定,本站子件code精确匹配,机柜_LEU柜,BanKa_CRTE·CI2_LEU1_CLQB,,,已有精确code；补老版告警框名称
+2,NC_CTZ_SBF3D_M1-CI2_MIC_L_B4-fillAct,CI2_MIC_L_B4,CI2_MIC_L_B4,fillAct,已绑定,本站子件code精确匹配,机柜_联锁主控柜,BanKa_MIC,,,ci.xlsx 柜1/槽1/卡12：BanKa_MIC，原标识CI2_BanKa_MIC_L_B4
+3,NC_CTZ_SBF3D_M1-MainCabinet-strokeAct,潮塘站CI主控机柜,MainCabinet,strokeAct,柜级候选,业务名或子件编号族,机柜_联锁主控柜,,,,非子件绑定
+4,NC_CTZ_SBF3D_M1-CI2_MIC_L_A1-fillAct,CI2_MIC_L_A1,CI2_MIC_L_A1,fillAct,已绑定,本站子件code精确匹配,机柜_联锁主控柜,BanKa_MIC,,,ci.xlsx 柜1/槽1/卡2：BanKa_MIC，原标识CI2_BanKa_MIC_L_A1
+5,NC_CTZ_SBF3D_M1-CI2_MIC_L_A2-fillAct,CI2_MIC_L_A2,CI2_MIC_L_A2,fillAct,已绑定,本站子件code精确匹配,机柜_联锁主控柜,BanKa_MIC,,,ci.xlsx 柜1/槽1/卡3：BanKa_MIC，原标识CI2_BanKa_MIC_L_A2
+6,NC_CTZ_SBF3D_M1-CI2_MIC_L_A3-fillAct,CI2_MIC_L_A3,CI2_MIC_L_A3,fillAct,已绑定,本站子件code精确匹配,机柜_联锁主控柜,BanKa_MIC,,,ci.xlsx 柜1/槽1/卡5：BanKa_MIC，原标识CI2_BanKa_MIC_L_A3
+7,NC_CTZ_SBF3D_M1-CI2_MIC_L_A4-fillAct,CI2_MIC_L_A4,CI2_MIC_L_A4,fillAct,已绑定,本站子件code精确匹配,机柜_联锁主控柜,BanKa_MIC,,,ci.xlsx 柜1/槽1/卡7：BanKa_MIC，原标识CI2_BanKa_MIC_L_A4
+8,NC_CTZ_SBF3D_M1-CI2_MIC_L_B1-fillAct,CI2_MIC_L_B1,CI2_MIC_L_B1,fillAct,已绑定,本站子件code精确匹配,机柜_联锁主控柜,BanKa_MIC,,,ci.xlsx 柜1/槽1/卡17：BanKa_MIC，原标识CI2_BanKa_MIC_L_B1
+9,NC_CTZ_SBF3D_M1-CI2_MIC_L_B2-fillAct,CI2_MIC_L_B2,CI2_MIC_L_B2,fillAct,已绑定,本站子件code精确匹配,机柜_联锁主控柜,BanKa_MIC,,,ci.xlsx 柜1/槽1/卡16：BanKa_MIC，原标识CI2_BanKa_MIC_L_B2
+10,NC_CTZ_SBF3D_M1-CI2_SMG_K_A1-fillAct,CI2_SMG_K_A1,CI2_SMG_K_A1,fillAct,已绑定,本站子件code精确匹配,机柜_联锁主控柜,BanKa_SMG,,,ci.xlsx 柜1/槽1/卡9：BanKa_SMG，原标识CI2_BanKa_SMG_K_A1
+11,NC_CTZ_SBF3D_M1-CI2_SMG_K_B1-fillAct,CI2_SMG_K_B1,CI2_SMG_K_B1,fillAct,已绑定,本站子件code精确匹配,机柜_联锁主控柜,BanKa_SMG,,,ci.xlsx 柜1/槽1/卡10：BanKa_SMG，原标识CI2_BanKa_SMG_K_B1
+12,NC_CTZ_SBF3D_M1-IO_CI2_XH_I_1_1_1-fillAct,CI板卡1,IO_CI2_XH_I_1_1_1,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜,BanKa_CI_IO,,,ci.xlsx 柜2/槽1/卡2：BanKa_CI_IO，原标识CI2_BanKa_CI_XH_I_1_1_1
+13,NC_CTZ_SBF3D_M1-S12_SW02-fillAct,S12_SW02,S12_SW02,fillAct,逻辑匹配,网络设备,,,S12_SW02,,按编号拆分；无本站安装位置
+14,NC_CTZ_SBF3D_M1-S12_SW01_P25-fillAct,S12_SW01_P25,S12_SW01_P25,fillAct,逻辑匹配,网络端口,,,S12_SW01,P25,按编号拆分；无本站安装位置
+15,NC_CTZ_SBF3D_M1-S12_SW03_P4-fillAct,S12_SW03_P4,S12_SW03_P4,fillAct,逻辑匹配,网络端口,,,S12_SW03,P4,按编号拆分；无本站安装位置
+16,NC_CTZ_SBF3D_M1-S12_SW03_P3-fillAct,S12_SW03_P3,S12_SW03_P3,fillAct,逻辑匹配,网络端口,,,S12_SW03,P3,按编号拆分；无本站安装位置
+17,NC_CTZ_SBF3D_M1-S12_SW03_P6-fillAct,S12_SW03_P6,S12_SW03_P6,fillAct,逻辑匹配,网络端口,,,S12_SW03,P6,按编号拆分；无本站安装位置
+18,NC_CTZ_SBF3D_M1-S12_SW03_P5-fillAct,S12_SW03_P5,S12_SW03_P5,fillAct,逻辑匹配,网络端口,,,S12_SW03,P5,按编号拆分；无本站安装位置
+19,NC_CTZ_SBF3D_M1-S12_SW03_P8-fillAct,S12_SW03_P8,S12_SW03_P8,fillAct,逻辑匹配,网络端口,,,S12_SW03,P8,按编号拆分；无本站安装位置
+20,NC_CTZ_SBF3D_M1-S12_SW03_P7-fillAct,S12_SW03_P7,S12_SW03_P7,fillAct,逻辑匹配,网络端口,,,S12_SW03,P7,按编号拆分；无本站安装位置
+21,NC_CTZ_SBF3D_M1-S12_SW03_P9-fillAct,S12_SW03_P9,S12_SW03_P9,fillAct,逻辑匹配,网络端口,,,S12_SW03,P9,按编号拆分；无本站安装位置
+22,NC_CTZ_SBF3D_M1-S12_SW07-fillAct,S12_SW07,S12_SW07,fillAct,逻辑匹配,网络设备,,,S12_SW07,,按编号拆分；无本站安装位置
+23,NC_CTZ_SBF3D_M1-S12_SW03-fillAct,S12_SW03,S12_SW03,fillAct,逻辑匹配,网络设备,,,S12_SW03,,按编号拆分；无本站安装位置
+24,NC_CTZ_SBF3D_M1-S12_SW04-fillAct,S12_SW04,S12_SW04,fillAct,逻辑匹配,网络设备,,,S12_SW04,,按编号拆分；无本站安装位置
+25,NC_CTZ_SBF3D_M1-S12_SW07_P25_LC-fillAct,S12_SW07_P25_LC,S12_SW07_P25_LC,fillAct,逻辑匹配,网络端口,,,S12_SW07,P25_LC,按编号拆分；无本站安装位置
+26,NC_CTZ_SBF3D_M1-S12_SW03_P2-fillAct,S12_SW03_P2,S12_SW03_P2,fillAct,逻辑匹配,网络端口,,,S12_SW03,P2,按编号拆分；无本站安装位置
+27,NC_CTZ_SBF3D_M1-S12_SW03_P28-fillAct,S12_SW03_P28,S12_SW03_P28,fillAct,逻辑匹配,网络端口,,,S12_SW03,P28,按编号拆分；无本站安装位置
+28,NC_CTZ_SBF3D_M1-S12_SW01-fillAct,S12_SW01,S12_SW01,fillAct,逻辑匹配,网络设备,,,S12_SW01,,按编号拆分；无本站安装位置
+29,NC_CTZ_SBF3D_M1-S12_SW03_P27-fillAct,S12_SW03_P27,S12_SW03_P27,fillAct,逻辑匹配,网络端口,,,S12_SW03,P27,按编号拆分；无本站安装位置
+30,NC_CTZ_SBF3D_M1-S12_SW03_P1-fillAct,S12_SW03_P1,S12_SW03_P1,fillAct,逻辑匹配,网络端口,,,S12_SW03,P1,按编号拆分；无本站安装位置
+31,NC_CTZ_SBF3D_M1-CI2_MIC_L_B3-fillAct,CI2_MIC_L_B3,CI2_MIC_L_B3,fillAct,已绑定,本站子件code精确匹配,机柜_联锁主控柜,BanKa_MIC,,,ci.xlsx 柜1/槽1/卡14：BanKa_MIC，原标识CI2_BanKa_MIC_L_B3
+32,NC_CTZ_SBF3D_M1-S12_SW03_P26-fillAct,S12_SW03_P26,S12_SW03_P26,fillAct,逻辑匹配,网络端口,,,S12_SW03,P26,按编号拆分；无本站安装位置
+33,NC_CTZ_SBF3D_M1-S12_SW03_P25-fillAct,S12_SW03_P25,S12_SW03_P25,fillAct,逻辑匹配,网络端口,,,S12_SW03,P25,按编号拆分；无本站安装位置
+34,NC_CTZ_SBF3D_M1-S12_SW03_P24-fillAct,S12_SW03_P24,S12_SW03_P24,fillAct,逻辑匹配,网络端口,,,S12_SW03,P24,按编号拆分；无本站安装位置
+35,NC_CTZ_SBF3D_M1-S12_SW04_P25_LC-fillAct,S12_SW04_P25_LC,S12_SW04_P25_LC,fillAct,逻辑匹配,网络端口,,,S12_SW04,P25_LC,按编号拆分；无本站安装位置
+36,NC_CTZ_SBF3D_M1-S12_SW03_P23-fillAct,S12_SW03_P23,S12_SW03_P23,fillAct,逻辑匹配,网络端口,,,S12_SW03,P23,按编号拆分；无本站安装位置
+37,NC_CTZ_SBF3D_M1-S12_SW03_P22-fillAct,S12_SW03_P22,S12_SW03_P22,fillAct,逻辑匹配,网络端口,,,S12_SW03,P22,按编号拆分；无本站安装位置
+38,NC_CTZ_SBF3D_M1-S12_SW03_P21-fillAct,S12_SW03_P21,S12_SW03_P21,fillAct,逻辑匹配,网络端口,,,S12_SW03,P21,按编号拆分；无本站安装位置
+39,NC_CTZ_SBF3D_M1-S12_SW03_P20-fillAct,S12_SW03_P20,S12_SW03_P20,fillAct,逻辑匹配,网络端口,,,S12_SW03,P20,按编号拆分；无本站安装位置
+40,NC_CTZ_SBF3D_M1-S12_SW01_P13-fillAct,S12_SW01_P13,S12_SW01_P13,fillAct,逻辑匹配,网络端口,,,S12_SW01,P13,按编号拆分；无本站安装位置
+41,NC_CTZ_SBF3D_M1-S12_SW01_P12-fillAct,S12_SW01_P12,S12_SW01_P12,fillAct,逻辑匹配,网络端口,,,S12_SW01,P12,按编号拆分；无本站安装位置
+42,NC_CTZ_SBF3D_M1-S12_SW01_P11-fillAct,S12_SW01_P11,S12_SW01_P11,fillAct,逻辑匹配,网络端口,,,S12_SW01,P11,按编号拆分；无本站安装位置
+43,NC_CTZ_SBF3D_M1-S12_SW01_P26_LC-fillAct,S12_SW01_P26_LC,S12_SW01_P26_LC,fillAct,逻辑匹配,网络端口,,,S12_SW01,P26_LC,按编号拆分；无本站安装位置
+44,NC_CTZ_SBF3D_M1-S12_SW01_P10-fillAct,S12_SW01_P10,S12_SW01_P10,fillAct,逻辑匹配,网络端口,,,S12_SW01,P10,按编号拆分；无本站安装位置
+45,NC_CTZ_SBF3D_M1-S12_SW01_P17-fillAct,S12_SW01_P17,S12_SW01_P17,fillAct,逻辑匹配,网络端口,,,S12_SW01,P17,按编号拆分；无本站安装位置
+46,NC_CTZ_SBF3D_M1-S12_SW01_P16-fillAct,S12_SW01_P16,S12_SW01_P16,fillAct,逻辑匹配,网络端口,,,S12_SW01,P16,按编号拆分；无本站安装位置
+47,NC_CTZ_SBF3D_M1-S12_SW01_P15-fillAct,S12_SW01_P15,S12_SW01_P15,fillAct,逻辑匹配,网络端口,,,S12_SW01,P15,按编号拆分；无本站安装位置
+48,NC_CTZ_SBF3D_M1-S12_SW01_P14-fillAct,S12_SW01_P14,S12_SW01_P14,fillAct,逻辑匹配,网络端口,,,S12_SW01,P14,按编号拆分；无本站安装位置
+49,NC_CTZ_SBF3D_M1-S12_SW01_P19-fillAct,S12_SW01_P19,S12_SW01_P19,fillAct,逻辑匹配,网络端口,,,S12_SW01,P19,按编号拆分；无本站安装位置
+50,NC_CTZ_SBF3D_M1-S12_SW01_P18-fillAct,S12_SW01_P18,S12_SW01_P18,fillAct,逻辑匹配,网络端口,,,S12_SW01,P18,按编号拆分；无本站安装位置
+51,NC_CTZ_SBF3D_M1-S12_SW03_P19-fillAct,S12_SW03_P19,S12_SW03_P19,fillAct,逻辑匹配,网络端口,,,S12_SW03,P19,按编号拆分；无本站安装位置
+52,NC_CTZ_SBF3D_M1-S12_SW03_P18-fillAct,S12_SW03_P18,S12_SW03_P18,fillAct,逻辑匹配,网络端口,,,S12_SW03,P18,按编号拆分；无本站安装位置
+53,NC_CTZ_SBF3D_M1-S12_SW03_P17-fillAct,S12_SW03_P17,S12_SW03_P17,fillAct,逻辑匹配,网络端口,,,S12_SW03,P17,按编号拆分；无本站安装位置
+54,NC_CTZ_SBF3D_M1-S12_SW03_P16-fillAct,S12_SW03_P16,S12_SW03_P16,fillAct,逻辑匹配,网络端口,,,S12_SW03,P16,按编号拆分；无本站安装位置
+55,NC_CTZ_SBF3D_M1-S12_SW03_P15-fillAct,S12_SW03_P15,S12_SW03_P15,fillAct,逻辑匹配,网络端口,,,S12_SW03,P15,按编号拆分；无本站安装位置
+56,NC_CTZ_SBF3D_M1-S12_SW03_P14-fillAct,S12_SW03_P14,S12_SW03_P14,fillAct,逻辑匹配,网络端口,,,S12_SW03,P14,按编号拆分；无本站安装位置
+57,NC_CTZ_SBF3D_M1-S12_SW03_P13-fillAct,S12_SW03_P13,S12_SW03_P13,fillAct,逻辑匹配,网络端口,,,S12_SW03,P13,按编号拆分；无本站安装位置
+58,NC_CTZ_SBF3D_M1-S12_SW03_P12-fillAct,S12_SW03_P12,S12_SW03_P12,fillAct,逻辑匹配,网络端口,,,S12_SW03,P12,按编号拆分；无本站安装位置
+59,NC_CTZ_SBF3D_M1-S12_SW01_P20-fillAct,S12_SW01_P20,S12_SW01_P20,fillAct,逻辑匹配,网络端口,,,S12_SW01,P20,按编号拆分；无本站安装位置
+60,NC_CTZ_SBF3D_M1-S12_SW03_P11-fillAct,S12_SW03_P11,S12_SW03_P11,fillAct,逻辑匹配,网络端口,,,S12_SW03,P11,按编号拆分；无本站安装位置
+61,NC_CTZ_SBF3D_M1-S12_SW03_P10-fillAct,S12_SW03_P10,S12_SW03_P10,fillAct,逻辑匹配,网络端口,,,S12_SW03,P10,按编号拆分；无本站安装位置
+62,NC_CTZ_SBF3D_M1-CTZDSC_11LDWZT-fillAct,交流1路状态,CTZDSC_11LDWZT,fillAct,待核,交流回路,,,,,未定位唯一显示对象
+63,NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P22-fillAct,NBL10_M6_CTZ_P22,NBL10_M6_CTZ_P22,fillAct,逻辑匹配,网络端口,,,NBL10_M6_CTZ,P22,按编号拆分；无本站安装位置
+64,NC_CTZ_SBF3D_M1-RRU1202A-fillAct,RRU1202A,RRU1202A,fillAct,待核,RRU设备,,,,,未定位唯一显示对象
+65,NC_CTZ_SBF3D_M1-RRU1202B-fillAct,RRU1202B,RRU1202B,fillAct,待核,RRU设备,,,,,未定位唯一显示对象
+66,NC_CTZ_SBF3D_M1-RRU1203A-fillAct,RRU1203A,RRU1203A,fillAct,待核,RRU设备,,,,,未定位唯一显示对象
+67,NC_CTZ_SBF3D_M1-NBL10_M6_CTZ-fillAct,NBL10_M6_CTZ,NBL10_M6_CTZ,fillAct,逻辑匹配,网络设备,,,NBL10_M6_CTZ,,按编号拆分；无本站安装位置
+68,NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P20-fillAct,NBL10_M6_CTZ_P20,NBL10_M6_CTZ_P20,fillAct,逻辑匹配,网络端口,,,NBL10_M6_CTZ,P20,按编号拆分；无本站安装位置
+69,NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P5-fillAct,NBL10_M6_CTZ_P5,NBL10_M6_CTZ_P5,fillAct,逻辑匹配,网络端口,,,NBL10_M6_CTZ,P5,按编号拆分；无本站安装位置
+70,NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P6-fillAct,NBL10_M6_CTZ_P6,NBL10_M6_CTZ_P6,fillAct,逻辑匹配,网络端口,,,NBL10_M6_CTZ,P6,按编号拆分；无本站安装位置
+71,NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P7-fillAct,NBL10_M6_CTZ_P7,NBL10_M6_CTZ_P7,fillAct,逻辑匹配,网络端口,,,NBL10_M6_CTZ,P7,按编号拆分；无本站安装位置
+72,NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P8-fillAct,NBL10_M6_CTZ_P8,NBL10_M6_CTZ_P8,fillAct,逻辑匹配,网络端口,,,NBL10_M6_CTZ,P8,按编号拆分；无本站安装位置
+73,NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P9-fillAct,NBL10_M6_CTZ_P9,NBL10_M6_CTZ_P9,fillAct,逻辑匹配,网络端口,,,NBL10_M6_CTZ,P9,按编号拆分；无本站安装位置
+74,NC_CTZ_SBF3D_M1-RRU1204A-fillAct,RRU1204A,RRU1204A,fillAct,待核,RRU设备,,,,,未定位唯一显示对象
+75,NC_CTZ_SBF3D_M1-RRU1204B-fillAct,RRU1204B,RRU1204B,fillAct,待核,RRU设备,,,,,未定位唯一显示对象
+76,NC_CTZ_SBF3D_M1-RRU1205A-fillAct,RRU1205A,RRU1205A,fillAct,待核,RRU设备,,,,,未定位唯一显示对象
+77,NC_CTZ_SBF3D_M1-RRU1205B-fillAct,RRU1205B,RRU1205B,fillAct,待核,RRU设备,,,,,未定位唯一显示对象
+78,NC_CTZ_SBF3D_M1-RRU1206A-fillAct,RRU1206A,RRU1206A,fillAct,待核,RRU设备,,,,,未定位唯一显示对象
+79,NC_CTZ_SBF3D_M1-RRU1206B-fillAct,RRU1206B,RRU1206B,fillAct,待核,RRU设备,,,,,未定位唯一显示对象
+80,NC_CTZ_SBF3D_M1-RRU1207A-fillAct,RRU1207A,RRU1207A,fillAct,待核,RRU设备,,,,,未定位唯一显示对象
+81,NC_CTZ_SBF3D_M1-RRU1207B-fillAct,RRU1207B,RRU1207B,fillAct,待核,RRU设备,,,,,未定位唯一显示对象
+82,NC_CTZ_SBF3D_M1-RRU1208A-fillAct,RRU1208A,RRU1208A,fillAct,待核,RRU设备,,,,,未定位唯一显示对象
+83,NC_CTZ_SBF3D_M1-RRU1208B-fillAct,RRU1208B,RRU1208B,fillAct,待核,RRU设备,,,,,未定位唯一显示对象
+84,NC_CTZ_SBF3D_M1-CTZJNRRU2002A-fillAct,潮塘站柜内RRU2002A,CTZJNRRU2002A,fillAct,待核,RRU设备,,,,,未定位唯一显示对象
+85,NC_CTZ_SBF3D_M1-B_02_CTZ01-fillAct,B_02_潮塘站01,B_02_CTZ01,fillAct,待核,A/B项,,,,,未定位唯一显示对象
+86,NC_CTZ_SBF3D_M1-B_03_CTZ02-fillAct,B_03_潮塘站02,B_03_CTZ02,fillAct,待核,A/B项,,,,,未定位唯一显示对象
+87,NC_CTZ_SBF3D_M1-CXZBSRRU-fillAct,慈溪主变所RRU,CXZBSRRU,fillAct,待核,RRU设备,,,,,未定位唯一显示对象
+88,NC_CTZ_SBF3D_M1-NBL10_BT_FX300_CTZ-fillAct,潮塘站固定台,NBL10_BT_FX300_CTZ,fillAct,逻辑匹配,网络设备,,,NBL10_BT_FX300_CTZ,,按编号拆分；无本站安装位置
+89,NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P1-fillAct,NBL10_M6_CTZ_P1,NBL10_M6_CTZ_P1,fillAct,逻辑匹配,网络端口,,,NBL10_M6_CTZ,P1,按编号拆分；无本站安装位置
+90,NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P10-fillAct,NBL10_M6_CTZ_P10,NBL10_M6_CTZ_P10,fillAct,逻辑匹配,网络端口,,,NBL10_M6_CTZ,P10,按编号拆分；无本站安装位置
+91,NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P11-fillAct,NBL10_M6_CTZ_P11,NBL10_M6_CTZ_P11,fillAct,逻辑匹配,网络端口,,,NBL10_M6_CTZ,P11,按编号拆分；无本站安装位置
+92,NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P12-fillAct,NBL10_M6_CTZ_P12,NBL10_M6_CTZ_P12,fillAct,逻辑匹配,网络端口,,,NBL10_M6_CTZ,P12,按编号拆分；无本站安装位置
+93,NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P13-fillAct,NBL10_M6_CTZ_P13,NBL10_M6_CTZ_P13,fillAct,逻辑匹配,网络端口,,,NBL10_M6_CTZ,P13,按编号拆分；无本站安装位置
+94,NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P14-fillAct,NBL10_M6_CTZ_P14,NBL10_M6_CTZ_P14,fillAct,逻辑匹配,网络端口,,,NBL10_M6_CTZ,P14,按编号拆分；无本站安装位置
+95,NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P15-fillAct,NBL10_M6_CTZ_P15,NBL10_M6_CTZ_P15,fillAct,逻辑匹配,网络端口,,,NBL10_M6_CTZ,P15,按编号拆分；无本站安装位置
+96,NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P16-fillAct,NBL10_M6_CTZ_P16,NBL10_M6_CTZ_P16,fillAct,逻辑匹配,网络端口,,,NBL10_M6_CTZ,P16,按编号拆分；无本站安装位置
+97,NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P17-fillAct,NBL10_M6_CTZ_P17,NBL10_M6_CTZ_P17,fillAct,逻辑匹配,网络端口,,,NBL10_M6_CTZ,P17,按编号拆分；无本站安装位置
+98,NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P18-fillAct,NBL10_M6_CTZ_P18,NBL10_M6_CTZ_P18,fillAct,逻辑匹配,网络端口,,,NBL10_M6_CTZ,P18,按编号拆分；无本站安装位置
+99,NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P19-fillAct,NBL10_M6_CTZ_P19,NBL10_M6_CTZ_P19,fillAct,逻辑匹配,网络端口,,,NBL10_M6_CTZ,P19,按编号拆分；无本站安装位置
+100,NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P2-fillAct,NBL10_M6_CTZ_P2,NBL10_M6_CTZ_P2,fillAct,逻辑匹配,网络端口,,,NBL10_M6_CTZ,P2,按编号拆分；无本站安装位置
+101,NC_CTZ_SBF3D_M1-A_03_CTZ01-fillAct,A_03_潮塘站01,A_03_CTZ01,fillAct,待核,A/B项,,,,,未定位唯一显示对象
+102,NC_CTZ_SBF3D_M1-A_04_CTZ02-fillAct,A_04_潮塘站02,A_04_CTZ02,fillAct,待核,A/B项,,,,,未定位唯一显示对象
+103,NC_CTZ_SBF3D_M1-JZB_1_7-fillAct,潮塘站1号机柜计轴板7,JZB_1_7,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_ZB8·JZB_1_7,,,已有精确code；补老版告警框名称
+104,NC_CTZ_SBF3D_M1-FDB_1_7-fillAct,潮塘站1号机柜放大板7,FDB_1_7,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_4AB10·FDB_1_7,,,已有精确code；补老版告警框名称
+105,NC_CTZ_SBF3D_M1-SCB_1_3-fillAct,潮塘站1号机柜输出板3,SCB_1_3,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_WST8021·SCB_1_3,,,已有精确code；补老版告警框名称
+106,NC_CTZ_SBF3D_M1-FDB_1_5-fillAct,潮塘站1号机柜放大板5,FDB_1_5,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_4AB10·FDB_1_5,,,已有精确code；补老版告警框名称
+107,NC_CTZ_SBF3D_M1-JZB_1_8-fillAct,潮塘站1号机柜计轴板8,JZB_1_8,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_ZB8·JZB_1_8,,,已有精确code；补老版告警框名称
+108,NC_CTZ_SBF3D_M1-JZB_1_9-fillAct,潮塘站1号机柜计轴板9,JZB_1_9,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_ZB8·JZB_1_9,,,已有精确code；补老版告警框名称
+109,NC_CTZ_SBF3D_M1-FDB_1_6-fillAct,潮塘站1号机柜放大板6,FDB_1_6,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_4AB10·FDB_1_6,,,已有精确code；补老版告警框名称
+110,NC_CTZ_SBF3D_M1-JZJG_1-fillAct,潮塘站1号机柜,JZJG_1,fillAct,待核,重复业务码,,,,,同码出现2次；保留各响应行
+111,NC_CTZ_SBF3D_M1-JZJG_1-fillAct,潮塘站1号机柜,JZJG_1,fillAct,待核,重复业务码,,,,,同码出现2次；保留各响应行
+112,NC_CTZ_SBF3D_M1-SCB_1_10-fillAct,潮塘站1号机柜输出板10,SCB_1_10,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_WST8021·SCB_1_10,,,已有精确code；补老版告警框名称
+113,NC_CTZ_SBF3D_M1-SCB_1_11-fillAct,潮塘站1号机柜输出板11,SCB_1_11,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_WST8021·SCB_1_11,,,已有精确code；补老版告警框名称
+114,NC_CTZ_SBF3D_M1-SCB_1_12-fillAct,潮塘站1号机柜输出板12,SCB_1_12,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_WST8021·SCB_1_12,,,已有精确code；补老版告警框名称
+115,NC_CTZ_SBF3D_M1-SCB_1_13-fillAct,潮塘站1号机柜输出板13,SCB_1_13,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_WST8021·SCB_1_13,,,已有精确code；补老版告警框名称
+116,NC_CTZ_SBF3D_M1-SCB_1_14-fillAct,潮塘站1号机柜输出板14,SCB_1_14,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_WST8021·SCB_1_14,,,已有精确code；补老版告警框名称
+117,NC_CTZ_SBF3D_M1-SCB_1_1-fillAct,潮塘站1号机柜输出板1,SCB_1_1,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_WST8021·SCB_1_1,,,已有精确code；补老版告警框名称
+118,NC_CTZ_SBF3D_M1-FDB_1_1-fillAct,潮塘站1号机柜放大板1,FDB_1_1,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_4AB10·FDB_1_1,,,已有精确code；补老版告警框名称
+119,NC_CTZ_SBF3D_M1-FDB_1_2-fillAct,潮塘站1号机柜放大板2,FDB_1_2,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_4AB10·FDB_1_2,,,已有精确code；补老版告警框名称
+120,NC_CTZ_SBF3D_M1-FDB_1_3-fillAct,潮塘站1号机柜放大板3,FDB_1_3,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_4AB10·FDB_1_3,,,已有精确code；补老版告警框名称
+121,NC_CTZ_SBF3D_M1-FDB_1_4-fillAct,潮塘站1号机柜放大板4,FDB_1_4,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_4AB10·FDB_1_4,,,已有精确code；补老版告警框名称
+122,NC_CTZ_SBF3D_M1-FDB_1_8-fillAct,潮塘站1号机柜放大板8,FDB_1_8,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_4AB10·FDB_1_8,,,已有精确code；补老版告警框名称
+123,NC_CTZ_SBF3D_M1-FDB_1_9-fillAct,潮塘站1号机柜放大板9,FDB_1_9,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_4AB10·FDB_1_9,,,已有精确code；补老版告警框名称
+124,NC_CTZ_SBF3D_M1-JZB_1_1-fillAct,潮塘站1号机柜计轴板1,JZB_1_1,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_ZB8·JZB_1_1,,,已有精确code；补老版告警框名称
+125,NC_CTZ_SBF3D_M1-JZB_1_10-fillAct,潮塘站1号机柜计轴板10,JZB_1_10,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_ZB8·JZB_1_10,,,已有精确code；补老版告警框名称
+126,NC_CTZ_SBF3D_M1-JZB_1_11-fillAct,潮塘站1号机柜计轴板11,JZB_1_11,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_ZB8·JZB_1_11,,,已有精确code；补老版告警框名称
+127,NC_CTZ_SBF3D_M1-JZB_1_12-fillAct,潮塘站1号机柜计轴板12,JZB_1_12,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_ZB8·JZB_1_12,,,已有精确code；补老版告警框名称
+128,NC_CTZ_SBF3D_M1-JZB_1_13-fillAct,潮塘站1号机柜计轴板13,JZB_1_13,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_ZB8·JZB_1_13,,,已有精确code；补老版告警框名称
+129,NC_CTZ_SBF3D_M1-JZB_1_14-fillAct,潮塘站1号机柜计轴板14,JZB_1_14,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_ZB8·JZB_1_14,,,已有精确code；补老版告警框名称
+130,NC_CTZ_SBF3D_M1-JZB_1_15-fillAct,潮塘站1号机柜计轴板15,JZB_1_15,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_ZB8·JZB_1_15,,,已有精确code；补老版告警框名称
+131,NC_CTZ_SBF3D_M1-JZB_1_2-fillAct,潮塘站1号机柜计轴板2,JZB_1_2,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_ZB8·JZB_1_2,,,已有精确code；补老版告警框名称
+132,NC_CTZ_SBF3D_M1-JZB_1_3-fillAct,潮塘站1号机柜计轴板3,JZB_1_3,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_ZB8·JZB_1_3,,,已有精确code；补老版告警框名称
+133,NC_CTZ_SBF3D_M1-JZB_1_4-fillAct,潮塘站1号机柜计轴板4,JZB_1_4,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_ZB8·JZB_1_4,,,已有精确code；补老版告警框名称
+134,NC_CTZ_SBF3D_M1-JZB_1_5-fillAct,潮塘站1号机柜计轴板5,JZB_1_5,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_ZB8·JZB_1_5,,,已有精确code；补老版告警框名称
+135,NC_CTZ_SBF3D_M1-JZB_1_6-fillAct,潮塘站1号机柜计轴板6,JZB_1_6,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_ZB8·JZB_1_6,,,已有精确code；补老版告警框名称
+136,NC_CTZ_SBF3D_M1-SCB_1_15-fillAct,潮塘站1号机柜输出板15,SCB_1_15,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_WST8021·SCB_1_15,,,已有精确code；补老版告警框名称
+137,NC_CTZ_SBF3D_M1-SCB_1_2-fillAct,潮塘站1号机柜输出板2,SCB_1_2,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_WST8021·SCB_1_2,,,已有精确code；补老版告警框名称
+138,NC_CTZ_SBF3D_M1-SCB_1_4-fillAct,潮塘站1号机柜输出板4,SCB_1_4,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_WST8021·SCB_1_4,,,已有精确code；补老版告警框名称
+139,NC_CTZ_SBF3D_M1-SCB_1_5-fillAct,潮塘站1号机柜输出板5,SCB_1_5,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_WST8021·SCB_1_5,,,已有精确code；补老版告警框名称
+140,NC_CTZ_SBF3D_M1-SCB_1_6-fillAct,潮塘站1号机柜输出板6,SCB_1_6,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_WST8021·SCB_1_6,,,已有精确code；补老版告警框名称
+141,NC_CTZ_SBF3D_M1-SCB_1_7-fillAct,潮塘站1号机柜输出板7,SCB_1_7,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_WST8021·SCB_1_7,,,已有精确code；补老版告警框名称
+142,NC_CTZ_SBF3D_M1-SCB_1_8-fillAct,潮塘站1号机柜输出板8,SCB_1_8,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_WST8021·SCB_1_8,,,已有精确code；补老版告警框名称
+143,NC_CTZ_SBF3D_M1-SCB_1_9-fillAct,潮塘站1号机柜输出板9,SCB_1_9,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_WST8021·SCB_1_9,,,已有精确code；补老版告警框名称
+144,NC_CTZ_SBF3D_M1-JZJG_1_jg_status-fillAct,潮塘站1号机柜,JZJG_1_jg_status,fillAct,柜级候选,业务名或子件编号族,机柜_集中监测柜,,,,非子件绑定
+145,NC_CTZ_SBF3D_M1-JZJG_1_24V_status-fillAct,潮塘站1号机柜,JZJG_1_24V_status,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_PSU·JZJG_1_24V_status,,,已有精确code；补老版告警框名称
+146,NC_CTZ_SBF3D_M1-JZJG_1_24V_status0-fillAct,潮塘站1号机柜,JZJG_1_24V_status0,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_PSU·JZJG_1_24V_status0,,,已有精确code；补老版告警框名称
+147,NC_CTZ_SBF3D_M1-JZJG_1_12V_status-fillAct,潮塘站1号机柜,JZJG_1_12V_status,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_PSU·JZJG_1_12V_status,,,已有精确code；补老版告警框名称
+148,NC_CTZ_SBF3D_M1-JZJG_1_12V_status0-fillAct,潮塘站1号机柜,JZJG_1_12V_status0,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_PSU·JZJG_1_12V_status0,,,已有精确code；补老版告警框名称
+149,NC_CTZ_SBF3D_M1-TXB0_CPU-fillAct,通信板0_CPU状态,TXB0_CPU,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_COM·TXB0_CPU,,,已有精确code；补老版告警框名称
+150,NC_CTZ_SBF3D_M1-CI2_LEU2_CLQB-fillAct,潮塘站LEU2处理器板状态,CI2_LEU2_CLQB,fillAct,已绑定,本站子件code精确匹配,机柜_LEU柜,BanKa_SERB·CI2_LEU2_CLQB,,,已有精确code；补老版告警框名称
+151,NC_CTZ_SBF3D_M1-S12_SW04_P19-fillAct,S12_SW04_P19,S12_SW04_P19,fillAct,逻辑匹配,网络端口,,,S12_SW04,P19,按编号拆分；无本站安装位置
+152,NC_CTZ_SBF3D_M1-S12_SW04_P16-fillAct,S12_SW04_P16,S12_SW04_P16,fillAct,逻辑匹配,网络端口,,,S12_SW04,P16,按编号拆分；无本站安装位置
+153,NC_CTZ_SBF3D_M1-RRU1203B-fillAct,RRU1203B,RRU1203B,fillAct,待核,RRU设备,,,,,未定位唯一显示对象
+154,NC_CTZ_SBF3D_M1-S12_SW04_P15-fillAct,S12_SW04_P15,S12_SW04_P15,fillAct,逻辑匹配,网络端口,,,S12_SW04,P15,按编号拆分；无本站安装位置
+155,NC_CTZ_SBF3D_M1-S12_SW04_P18-fillAct,S12_SW04_P18,S12_SW04_P18,fillAct,逻辑匹配,网络端口,,,S12_SW04,P18,按编号拆分；无本站安装位置
+156,NC_CTZ_SBF3D_M1-S12_SW04_P17-fillAct,S12_SW04_P17,S12_SW04_P17,fillAct,逻辑匹配,网络端口,,,S12_SW04,P17,按编号拆分；无本站安装位置
+157,NC_CTZ_SBF3D_M1-S12_SW04_P12-fillAct,S12_SW04_P12,S12_SW04_P12,fillAct,逻辑匹配,网络端口,,,S12_SW04,P12,按编号拆分；无本站安装位置
+158,NC_CTZ_SBF3D_M1-S12_SW04_P11-fillAct,S12_SW04_P11,S12_SW04_P11,fillAct,逻辑匹配,网络端口,,,S12_SW04,P11,按编号拆分；无本站安装位置
+159,NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P21-fillAct,NBL10_M6_CTZ_P21,NBL10_M6_CTZ_P21,fillAct,逻辑匹配,网络端口,,,NBL10_M6_CTZ,P21,按编号拆分；无本站安装位置
+160,NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P3-fillAct,NBL10_M6_CTZ_P3,NBL10_M6_CTZ_P3,fillAct,逻辑匹配,网络端口,,,NBL10_M6_CTZ,P3,按编号拆分；无本站安装位置
+161,NC_CTZ_SBF3D_M1-S12_SW04_P14-fillAct,S12_SW04_P14,S12_SW04_P14,fillAct,逻辑匹配,网络端口,,,S12_SW04,P14,按编号拆分；无本站安装位置
+162,NC_CTZ_SBF3D_M1-S12_SW04_P13-fillAct,S12_SW04_P13,S12_SW04_P13,fillAct,逻辑匹配,网络端口,,,S12_SW04,P13,按编号拆分；无本站安装位置
+163,NC_CTZ_SBF3D_M1-S12_SW04_P10-fillAct,S12_SW04_P10,S12_SW04_P10,fillAct,逻辑匹配,网络端口,,,S12_SW04,P10,按编号拆分；无本站安装位置
+164,NC_CTZ_SBF3D_M1-RRU1201A-fillAct,RRU1201A,RRU1201A,fillAct,待核,RRU设备,,,,,未定位唯一显示对象
+165,NC_CTZ_SBF3D_M1-RRU1201B-fillAct,RRU1201B,RRU1201B,fillAct,待核,RRU设备,,,,,未定位唯一显示对象
+166,NC_CTZ_SBF3D_M1-S12_SW02_P26_LC-fillAct,S12_SW02_P26_LC,S12_SW02_P26_LC,fillAct,逻辑匹配,网络端口,,,S12_SW02,P26_LC,按编号拆分；无本站安装位置
+167,NC_CTZ_SBF3D_M1-S12_SW04_P27-fillAct,S12_SW04_P27,S12_SW04_P27,fillAct,逻辑匹配,网络端口,,,S12_SW04,P27,按编号拆分；无本站安装位置
+168,NC_CTZ_SBF3D_M1-S12_SW04_P26-fillAct,S12_SW04_P26,S12_SW04_P26,fillAct,逻辑匹配,网络端口,,,S12_SW04,P26,按编号拆分；无本站安装位置
+169,NC_CTZ_SBF3D_M1-S12_SW04_P28-fillAct,S12_SW04_P28,S12_SW04_P28,fillAct,逻辑匹配,网络端口,,,S12_SW04,P28,按编号拆分；无本站安装位置
+170,NC_CTZ_SBF3D_M1-S12_SW02_P3-fillAct,S12_SW02_P3,S12_SW02_P3,fillAct,逻辑匹配,网络端口,,,S12_SW02,P3,按编号拆分；无本站安装位置
+171,NC_CTZ_SBF3D_M1-NBL10_M6_CTZ_P4-fillAct,NBL10_M6_CTZ_P4,NBL10_M6_CTZ_P4,fillAct,逻辑匹配,网络端口,,,NBL10_M6_CTZ,P4,按编号拆分；无本站安装位置
+172,NC_CTZ_SBF3D_M1-S12_SW04_P23-fillAct,S12_SW04_P23,S12_SW04_P23,fillAct,逻辑匹配,网络端口,,,S12_SW04,P23,按编号拆分；无本站安装位置
+173,NC_CTZ_SBF3D_M1-S12_SW02_P2-fillAct,S12_SW02_P2,S12_SW02_P2,fillAct,逻辑匹配,网络端口,,,S12_SW02,P2,按编号拆分；无本站安装位置
+174,NC_CTZ_SBF3D_M1-S12_SW04_P22-fillAct,S12_SW04_P22,S12_SW04_P22,fillAct,逻辑匹配,网络端口,,,S12_SW04,P22,按编号拆分；无本站安装位置
+175,NC_CTZ_SBF3D_M1-S12_SW02_P5-fillAct,S12_SW02_P5,S12_SW02_P5,fillAct,逻辑匹配,网络端口,,,S12_SW02,P5,按编号拆分；无本站安装位置
+176,NC_CTZ_SBF3D_M1-S12_SW04_P25-fillAct,S12_SW04_P25,S12_SW04_P25,fillAct,逻辑匹配,网络端口,,,S12_SW04,P25,按编号拆分；无本站安装位置
+177,NC_CTZ_SBF3D_M1-S12_SW02_P4-fillAct,S12_SW02_P4,S12_SW02_P4,fillAct,逻辑匹配,网络端口,,,S12_SW02,P4,按编号拆分；无本站安装位置
+178,NC_CTZ_SBF3D_M1-S12_SW04_P24-fillAct,S12_SW04_P24,S12_SW04_P24,fillAct,逻辑匹配,网络端口,,,S12_SW04,P24,按编号拆分；无本站安装位置
+179,NC_CTZ_SBF3D_M1-S12_SW02_P7-fillAct,S12_SW02_P7,S12_SW02_P7,fillAct,逻辑匹配,网络端口,,,S12_SW02,P7,按编号拆分；无本站安装位置
+180,NC_CTZ_SBF3D_M1-S12_SW02_P6-fillAct,S12_SW02_P6,S12_SW02_P6,fillAct,逻辑匹配,网络端口,,,S12_SW02,P6,按编号拆分；无本站安装位置
+181,NC_CTZ_SBF3D_M1-S12_SW02_P9-fillAct,S12_SW02_P9,S12_SW02_P9,fillAct,逻辑匹配,网络端口,,,S12_SW02,P9,按编号拆分；无本站安装位置
+182,NC_CTZ_SBF3D_M1-S12_SW04_P21-fillAct,S12_SW04_P21,S12_SW04_P21,fillAct,逻辑匹配,网络端口,,,S12_SW04,P21,按编号拆分；无本站安装位置
+183,NC_CTZ_SBF3D_M1-S12_SW02_P8-fillAct,S12_SW02_P8,S12_SW02_P8,fillAct,逻辑匹配,网络端口,,,S12_SW02,P8,按编号拆分；无本站安装位置
+184,NC_CTZ_SBF3D_M1-S12_SW04_P20-fillAct,S12_SW04_P20,S12_SW04_P20,fillAct,逻辑匹配,网络端口,,,S12_SW04,P20,按编号拆分；无本站安装位置
+185,NC_CTZ_SBF3D_M1-S12_SW02_P1-fillAct,S12_SW02_P1,S12_SW02_P1,fillAct,逻辑匹配,网络端口,,,S12_SW02,P1,按编号拆分；无本站安装位置
+186,NC_CTZ_SBF3D_M1-S12_SW04_P26_LC-fillAct,S12_SW04_P26_LC,S12_SW04_P26_LC,fillAct,逻辑匹配,网络端口,,,S12_SW04,P26_LC,按编号拆分；无本站安装位置
+187,NC_CTZ_SBF3D_M1-S12_SW01_P25_LC-fillAct,S12_SW01_P25_LC,S12_SW01_P25_LC,fillAct,逻辑匹配,网络端口,,,S12_SW01,P25_LC,按编号拆分；无本站安装位置
+188,NC_CTZ_SBF3D_M1-S12_SW02_P25_LC-fillAct,S12_SW02_P25_LC,S12_SW02_P25_LC,fillAct,逻辑匹配,网络端口,,,S12_SW02,P25_LC,按编号拆分；无本站安装位置
+189,NC_CTZ_SBF3D_M1-S12_SW07_P9-fillAct,S12_SW07_P9,S12_SW07_P9,fillAct,逻辑匹配,网络端口,,,S12_SW07,P9,按编号拆分；无本站安装位置
+190,NC_CTZ_SBF3D_M1-S12_SW07_P8-fillAct,S12_SW07_P8,S12_SW07_P8,fillAct,逻辑匹配,网络端口,,,S12_SW07,P8,按编号拆分；无本站安装位置
+191,NC_CTZ_SBF3D_M1-S12_SW07_P7-fillAct,S12_SW07_P7,S12_SW07_P7,fillAct,逻辑匹配,网络端口,,,S12_SW07,P7,按编号拆分；无本站安装位置
+192,NC_CTZ_SBF3D_M1-S12_SW02_P21-fillAct,S12_SW02_P21,S12_SW02_P21,fillAct,逻辑匹配,网络端口,,,S12_SW02,P21,按编号拆分；无本站安装位置
+193,NC_CTZ_SBF3D_M1-S12_SW07_P2-fillAct,S12_SW07_P2,S12_SW07_P2,fillAct,逻辑匹配,网络端口,,,S12_SW07,P2,按编号拆分；无本站安装位置
+194,NC_CTZ_SBF3D_M1-S12_SW02_P20-fillAct,S12_SW02_P20,S12_SW02_P20,fillAct,逻辑匹配,网络端口,,,S12_SW02,P20,按编号拆分；无本站安装位置
+195,NC_CTZ_SBF3D_M1-S12_SW07_P1-fillAct,S12_SW07_P1,S12_SW07_P1,fillAct,逻辑匹配,网络端口,,,S12_SW07,P1,按编号拆分；无本站安装位置
+196,NC_CTZ_SBF3D_M1-S12_SW02_P23-fillAct,S12_SW02_P23,S12_SW02_P23,fillAct,逻辑匹配,网络端口,,,S12_SW02,P23,按编号拆分；无本站安装位置
+197,NC_CTZ_SBF3D_M1-S12_SW02_P22-fillAct,S12_SW02_P22,S12_SW02_P22,fillAct,逻辑匹配,网络端口,,,S12_SW02,P22,按编号拆分；无本站安装位置
+198,NC_CTZ_SBF3D_M1-S12_SW02_P25-fillAct,S12_SW02_P25,S12_SW02_P25,fillAct,逻辑匹配,网络端口,,,S12_SW02,P25,按编号拆分；无本站安装位置
+199,NC_CTZ_SBF3D_M1-S12_SW07_P6-fillAct,S12_SW07_P6,S12_SW07_P6,fillAct,逻辑匹配,网络端口,,,S12_SW07,P6,按编号拆分；无本站安装位置
+200,NC_CTZ_SBF3D_M1-S12_SW02_P24-fillAct,S12_SW02_P24,S12_SW02_P24,fillAct,逻辑匹配,网络端口,,,S12_SW02,P24,按编号拆分；无本站安装位置
+201,NC_CTZ_SBF3D_M1-S12_SW07_P5-fillAct,S12_SW07_P5,S12_SW07_P5,fillAct,逻辑匹配,网络端口,,,S12_SW07,P5,按编号拆分；无本站安装位置
+202,NC_CTZ_SBF3D_M1-S12_SW02_P27-fillAct,S12_SW02_P27,S12_SW02_P27,fillAct,逻辑匹配,网络端口,,,S12_SW02,P27,按编号拆分；无本站安装位置
+203,NC_CTZ_SBF3D_M1-S12_SW07_P4-fillAct,S12_SW07_P4,S12_SW07_P4,fillAct,逻辑匹配,网络端口,,,S12_SW07,P4,按编号拆分；无本站安装位置
+204,NC_CTZ_SBF3D_M1-S12_SW02_P26-fillAct,S12_SW02_P26,S12_SW02_P26,fillAct,逻辑匹配,网络端口,,,S12_SW02,P26,按编号拆分；无本站安装位置
+205,NC_CTZ_SBF3D_M1-S12_SW07_P3-fillAct,S12_SW07_P3,S12_SW07_P3,fillAct,逻辑匹配,网络端口,,,S12_SW07,P3,按编号拆分；无本站安装位置
+206,NC_CTZ_SBF3D_M1-S12_SW02_P28-fillAct,S12_SW02_P28,S12_SW02_P28,fillAct,逻辑匹配,网络端口,,,S12_SW02,P28,按编号拆分；无本站安装位置
+207,NC_CTZ_SBF3D_M1-S12_SW04_P6-fillAct,S12_SW04_P6,S12_SW04_P6,fillAct,逻辑匹配,网络端口,,,S12_SW04,P6,按编号拆分；无本站安装位置
+208,NC_CTZ_SBF3D_M1-S12_SW04_P7-fillAct,S12_SW04_P7,S12_SW04_P7,fillAct,逻辑匹配,网络端口,,,S12_SW04,P7,按编号拆分；无本站安装位置
+209,NC_CTZ_SBF3D_M1-S12_SW04_P4-fillAct,S12_SW04_P4,S12_SW04_P4,fillAct,逻辑匹配,网络端口,,,S12_SW04,P4,按编号拆分；无本站安装位置
+210,NC_CTZ_SBF3D_M1-S12_SW04_P5-fillAct,S12_SW04_P5,S12_SW04_P5,fillAct,逻辑匹配,网络端口,,,S12_SW04,P5,按编号拆分；无本站安装位置
+211,NC_CTZ_SBF3D_M1-S12_SW04_P8-fillAct,S12_SW04_P8,S12_SW04_P8,fillAct,逻辑匹配,网络端口,,,S12_SW04,P8,按编号拆分；无本站安装位置
+212,NC_CTZ_SBF3D_M1-S12_SW04_P9-fillAct,S12_SW04_P9,S12_SW04_P9,fillAct,逻辑匹配,网络端口,,,S12_SW04,P9,按编号拆分；无本站安装位置
+213,NC_CTZ_SBF3D_M1-S12_SW02_P10-fillAct,S12_SW02_P10,S12_SW02_P10,fillAct,逻辑匹配,网络端口,,,S12_SW02,P10,按编号拆分；无本站安装位置
+214,NC_CTZ_SBF3D_M1-S12_SW02_P12-fillAct,S12_SW02_P12,S12_SW02_P12,fillAct,逻辑匹配,网络端口,,,S12_SW02,P12,按编号拆分；无本站安装位置
+215,NC_CTZ_SBF3D_M1-S12_SW07_P26_LC-fillAct,S12_SW07_P26_LC,S12_SW07_P26_LC,fillAct,逻辑匹配,网络端口,,,S12_SW07,P26_LC,按编号拆分；无本站安装位置
+216,NC_CTZ_SBF3D_M1-S12_SW02_P11-fillAct,S12_SW02_P11,S12_SW02_P11,fillAct,逻辑匹配,网络端口,,,S12_SW02,P11,按编号拆分；无本站安装位置
+217,NC_CTZ_SBF3D_M1-S12_SW04_P2-fillAct,S12_SW04_P2,S12_SW04_P2,fillAct,逻辑匹配,网络端口,,,S12_SW04,P2,按编号拆分；无本站安装位置
+218,NC_CTZ_SBF3D_M1-S12_SW02_P14-fillAct,S12_SW02_P14,S12_SW02_P14,fillAct,逻辑匹配,网络端口,,,S12_SW02,P14,按编号拆分；无本站安装位置
+219,NC_CTZ_SBF3D_M1-S12_SW02_P13-fillAct,S12_SW02_P13,S12_SW02_P13,fillAct,逻辑匹配,网络端口,,,S12_SW02,P13,按编号拆分；无本站安装位置
+220,NC_CTZ_SBF3D_M1-S12_SW04_P3-fillAct,S12_SW04_P3,S12_SW04_P3,fillAct,逻辑匹配,网络端口,,,S12_SW04,P3,按编号拆分；无本站安装位置
+221,NC_CTZ_SBF3D_M1-S12_SW02_P16-fillAct,S12_SW02_P16,S12_SW02_P16,fillAct,逻辑匹配,网络端口,,,S12_SW02,P16,按编号拆分；无本站安装位置
+222,NC_CTZ_SBF3D_M1-S12_SW04_P1-fillAct,S12_SW04_P1,S12_SW04_P1,fillAct,逻辑匹配,网络端口,,,S12_SW04,P1,按编号拆分；无本站安装位置
+223,NC_CTZ_SBF3D_M1-S12_SW02_P15-fillAct,S12_SW02_P15,S12_SW02_P15,fillAct,逻辑匹配,网络端口,,,S12_SW02,P15,按编号拆分；无本站安装位置
+224,NC_CTZ_SBF3D_M1-S12_SW02_P18-fillAct,S12_SW02_P18,S12_SW02_P18,fillAct,逻辑匹配,网络端口,,,S12_SW02,P18,按编号拆分；无本站安装位置
+225,NC_CTZ_SBF3D_M1-S12_SW02_P17-fillAct,S12_SW02_P17,S12_SW02_P17,fillAct,逻辑匹配,网络端口,,,S12_SW02,P17,按编号拆分；无本站安装位置
+226,NC_CTZ_SBF3D_M1-S12_SW03_P26_LC-fillAct,S12_SW03_P26_LC,S12_SW03_P26_LC,fillAct,逻辑匹配,网络端口,,,S12_SW03,P26_LC,按编号拆分；无本站安装位置
+227,NC_CTZ_SBF3D_M1-S12_SW02_P19-fillAct,S12_SW02_P19,S12_SW02_P19,fillAct,逻辑匹配,网络端口,,,S12_SW02,P19,按编号拆分；无本站安装位置
+228,NC_CTZ_SBF3D_M1-S12_SW01_P9-fillAct,S12_SW01_P9,S12_SW01_P9,fillAct,逻辑匹配,网络端口,,,S12_SW01,P9,按编号拆分；无本站安装位置
+229,NC_CTZ_SBF3D_M1-S12_SW01_P1-fillAct,S12_SW01_P1,S12_SW01_P1,fillAct,逻辑匹配,网络端口,,,S12_SW01,P1,按编号拆分；无本站安装位置
+230,NC_CTZ_SBF3D_M1-S12_SW01_P2-fillAct,S12_SW01_P2,S12_SW01_P2,fillAct,逻辑匹配,网络端口,,,S12_SW01,P2,按编号拆分；无本站安装位置
+231,NC_CTZ_SBF3D_M1-S12_SW01_P3-fillAct,S12_SW01_P3,S12_SW01_P3,fillAct,逻辑匹配,网络端口,,,S12_SW01,P3,按编号拆分；无本站安装位置
+232,NC_CTZ_SBF3D_M1-S12_SW01_P4-fillAct,S12_SW01_P4,S12_SW01_P4,fillAct,逻辑匹配,网络端口,,,S12_SW01,P4,按编号拆分；无本站安装位置
+233,NC_CTZ_SBF3D_M1-S12_SW01_P5-fillAct,S12_SW01_P5,S12_SW01_P5,fillAct,逻辑匹配,网络端口,,,S12_SW01,P5,按编号拆分；无本站安装位置
+234,NC_CTZ_SBF3D_M1-S12_SW01_P6-fillAct,S12_SW01_P6,S12_SW01_P6,fillAct,逻辑匹配,网络端口,,,S12_SW01,P6,按编号拆分；无本站安装位置
+235,NC_CTZ_SBF3D_M1-S12_SW01_P7-fillAct,S12_SW01_P7,S12_SW01_P7,fillAct,逻辑匹配,网络端口,,,S12_SW01,P7,按编号拆分；无本站安装位置
+236,NC_CTZ_SBF3D_M1-S12_SW01_P8-fillAct,S12_SW01_P8,S12_SW01_P8,fillAct,逻辑匹配,网络端口,,,S12_SW01,P8,按编号拆分；无本站安装位置
+237,NC_CTZ_SBF3D_M1-S12_SW07_P22-fillAct,S12_SW07_P22,S12_SW07_P22,fillAct,逻辑匹配,网络端口,,,S12_SW07,P22,按编号拆分；无本站安装位置
+238,NC_CTZ_SBF3D_M1-S12_SW07_P21-fillAct,S12_SW07_P21,S12_SW07_P21,fillAct,逻辑匹配,网络端口,,,S12_SW07,P21,按编号拆分；无本站安装位置
+239,NC_CTZ_SBF3D_M1-S12_SW07_P20-fillAct,S12_SW07_P20,S12_SW07_P20,fillAct,逻辑匹配,网络端口,,,S12_SW07,P20,按编号拆分；无本站安装位置
+240,NC_CTZ_SBF3D_M1-S12_SW07_P28-fillAct,S12_SW07_P28,S12_SW07_P28,fillAct,逻辑匹配,网络端口,,,S12_SW07,P28,按编号拆分；无本站安装位置
+241,NC_CTZ_SBF3D_M1-S12_SW07_P27-fillAct,S12_SW07_P27,S12_SW07_P27,fillAct,逻辑匹配,网络端口,,,S12_SW07,P27,按编号拆分；无本站安装位置
+242,NC_CTZ_SBF3D_M1-S12_SW07_P26-fillAct,S12_SW07_P26,S12_SW07_P26,fillAct,逻辑匹配,网络端口,,,S12_SW07,P26,按编号拆分；无本站安装位置
+243,NC_CTZ_SBF3D_M1-S12_SW07_P25-fillAct,S12_SW07_P25,S12_SW07_P25,fillAct,逻辑匹配,网络端口,,,S12_SW07,P25,按编号拆分；无本站安装位置
+244,NC_CTZ_SBF3D_M1-S12_SW07_P24-fillAct,S12_SW07_P24,S12_SW07_P24,fillAct,逻辑匹配,网络端口,,,S12_SW07,P24,按编号拆分；无本站安装位置
+245,NC_CTZ_SBF3D_M1-S12_SW07_P23-fillAct,S12_SW07_P23,S12_SW07_P23,fillAct,逻辑匹配,网络端口,,,S12_SW07,P23,按编号拆分；无本站安装位置
+246,NC_CTZ_SBF3D_M1-S12_SW07_P11-fillAct,S12_SW07_P11,S12_SW07_P11,fillAct,逻辑匹配,网络端口,,,S12_SW07,P11,按编号拆分；无本站安装位置
+247,NC_CTZ_SBF3D_M1-S12_SW07_P10-fillAct,S12_SW07_P10,S12_SW07_P10,fillAct,逻辑匹配,网络端口,,,S12_SW07,P10,按编号拆分；无本站安装位置
+248,NC_CTZ_SBF3D_M1-S12_SW07_P19-fillAct,S12_SW07_P19,S12_SW07_P19,fillAct,逻辑匹配,网络端口,,,S12_SW07,P19,按编号拆分；无本站安装位置
+249,NC_CTZ_SBF3D_M1-S12_SW07_P18-fillAct,S12_SW07_P18,S12_SW07_P18,fillAct,逻辑匹配,网络端口,,,S12_SW07,P18,按编号拆分；无本站安装位置
+250,NC_CTZ_SBF3D_M1-S12_SW07_P17-fillAct,S12_SW07_P17,S12_SW07_P17,fillAct,逻辑匹配,网络端口,,,S12_SW07,P17,按编号拆分；无本站安装位置
+251,NC_CTZ_SBF3D_M1-S12_SW07_P16-fillAct,S12_SW07_P16,S12_SW07_P16,fillAct,逻辑匹配,网络端口,,,S12_SW07,P16,按编号拆分；无本站安装位置
+252,NC_CTZ_SBF3D_M1-S12_SW07_P15-fillAct,S12_SW07_P15,S12_SW07_P15,fillAct,逻辑匹配,网络端口,,,S12_SW07,P15,按编号拆分；无本站安装位置
+253,NC_CTZ_SBF3D_M1-S12_SW07_P14-fillAct,S12_SW07_P14,S12_SW07_P14,fillAct,逻辑匹配,网络端口,,,S12_SW07,P14,按编号拆分；无本站安装位置
+254,NC_CTZ_SBF3D_M1-S12_SW07_P13-fillAct,S12_SW07_P13,S12_SW07_P13,fillAct,逻辑匹配,网络端口,,,S12_SW07,P13,按编号拆分；无本站安装位置
+255,NC_CTZ_SBF3D_M1-S12_SW07_P12-fillAct,S12_SW07_P12,S12_SW07_P12,fillAct,逻辑匹配,网络端口,,,S12_SW07,P12,按编号拆分；无本站安装位置
+256,NC_CTZ_SBF3D_M1-S12_SW01_P24-fillAct,S12_SW01_P24,S12_SW01_P24,fillAct,逻辑匹配,网络端口,,,S12_SW01,P24,按编号拆分；无本站安装位置
+257,NC_CTZ_SBF3D_M1-S12_SW01_P23-fillAct,S12_SW01_P23,S12_SW01_P23,fillAct,逻辑匹配,网络端口,,,S12_SW01,P23,按编号拆分；无本站安装位置
+258,NC_CTZ_SBF3D_M1-S12_SW01_P22-fillAct,S12_SW01_P22,S12_SW01_P22,fillAct,逻辑匹配,网络端口,,,S12_SW01,P22,按编号拆分；无本站安装位置
+259,NC_CTZ_SBF3D_M1-S12_SW01_P21-fillAct,S12_SW01_P21,S12_SW01_P21,fillAct,逻辑匹配,网络端口,,,S12_SW01,P21,按编号拆分；无本站安装位置
+260,NC_CTZ_SBF3D_M1-S12_SW03_P25_LC-fillAct,S12_SW03_P25_LC,S12_SW03_P25_LC,fillAct,逻辑匹配,网络端口,,,S12_SW03,P25_LC,按编号拆分；无本站安装位置
+261,NC_CTZ_SBF3D_M1-S12_SW01_P28-fillAct,S12_SW01_P28,S12_SW01_P28,fillAct,逻辑匹配,网络端口,,,S12_SW01,P28,按编号拆分；无本站安装位置
+262,NC_CTZ_SBF3D_M1-S12_SW01_P27-fillAct,S12_SW01_P27,S12_SW01_P27,fillAct,逻辑匹配,网络端口,,,S12_SW01,P27,按编号拆分；无本站安装位置
+263,NC_CTZ_SBF3D_M1-S12_SW01_P26-fillAct,S12_SW01_P26,S12_SW01_P26,fillAct,逻辑匹配,网络端口,,,S12_SW01,P26,按编号拆分；无本站安装位置
+264,NC_CTZ_SBF3D_M1-XH_CI2_XH_I_1_1_1-fillAct,CI板卡2,XH_CI2_XH_I_1_1_1,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜,BanKa_CI_XH,,,ci.xlsx 柜2/槽1/卡3：BanKa_CI_XH，原标识CI2_BanKa_CI_XH_I_1_1_1
+265,NC_CTZ_SBF3D_M1-CI2_LEU3_CLQB-fillAct,潮塘站LEU3处理器板状态,CI2_LEU3_CLQB,fillAct,已绑定,本站子件code精确匹配,机柜_LEU柜,BanKa_CRTE·CI2_LEU3_CLQB,,,已有精确code；补老版告警框名称
+266,NC_CTZ_SBF3D_M1-ExtendCabinet-strokeAct,潮塘站CI扩展机柜,ExtendCabinet,strokeAct,待核,柜级状态,,,,,未定位唯一显示对象
+267,NC_CTZ_SBF3D_M1-CTZDSC_12LDWZT-fillAct,交流2路状态,CTZDSC_12LDWZT,fillAct,待核,交流回路,,,,,未定位唯一显示对象
+268,NC_CTZ_SBF3D_M1-TXB1_CPU-fillAct,通信板1_CPU状态,TXB1_CPU,fillAct,已绑定,本站子件code精确匹配,机柜_集中监测柜,BanKa_COM·TXB1_CPU,,,已有精确code；补老版告警框名称
+269,NC_CTZ_SBF3D_M1-XH_CI2_XH_II_1_1_1-fillAct,CI板卡3,XH_CI2_XH_II_1_1_1,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜,BanKa_CI_XH,,,ci.xlsx 柜2/槽1/卡4：BanKa_CI_XH，原标识CI2_BanKa_CI_XH_II_1_1_1
+270,NC_CTZ_SBF3D_M1-CI2_LEU1_JCB-fillAct,潮塘站LEU1监测板状态,CI2_LEU1_JCB,fillAct,已绑定,本站子件code精确匹配,机柜_LEU柜,BanKa_MDRB·CI2_LEU1_JCB,,,已有精确code；补老版告警框名称
+271,NC_CTZ_SBF3D_M1-CTZ1_GZ-fillAct,机柜1故障灯状态,CTZ1_GZ,fillAct,待核,柜级状态,,,,,未定位唯一显示对象
+272,NC_CTZ_SBF3D_M1-CTZP1_TE1_1-fillAct,潮塘站屏1_TE1_1板卡状态,CTZP1_TE1_1,fillAct,已绑定,本站子件code精确匹配,机柜_智能电源屏,BanKa_TE1·1,,,本站屏号＋原设备类型＋原模块编号，接口精确命中
+273,NC_CTZ_SBF3D_M1-CI2_LEU2_JCB-fillAct,潮塘站LEU2监测板状态,CI2_LEU2_JCB,fillAct,已绑定,本站子件code精确匹配,机柜_LEU柜,BanKa_MDRB·CI2_LEU2_JCB,,,已有精确code；补老版告警框名称
+274,NC_CTZ_SBF3D_M1-IO_CI2_XH_II_1_1_1-fillAct,CI板卡4,IO_CI2_XH_II_1_1_1,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜,BanKa_CI_IO,,,ci.xlsx 柜2/槽1/卡5：BanKa_CI_IO，原标识CI2_BanKa_CI_XH_II_1_1_1
+275,NC_CTZ_SBF3D_M1-CI2_LEU3_JCB-fillAct,潮塘站LEU3监测板状态,CI2_LEU3_JCB,fillAct,已绑定,本站子件code精确匹配,机柜_LEU柜,BanKa_MDRB·CI2_LEU3_JCB,,,已有精确code；补老版告警框名称
+276,NC_CTZ_SBF3D_M1-IO_CI2_XH_I_1_1_2-fillAct,CI板卡5,IO_CI2_XH_I_1_1_2,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜,BanKa_CI_IO,,,ci.xlsx 柜2/槽1/卡6：BanKa_CI_IO，原标识CI2_BanKa_CI_XH_I_1_1_2
+277,NC_CTZ_SBF3D_M1-CTZP1_TE1_2-fillAct,潮塘站屏1_TE1_2板卡状态,CTZP1_TE1_2,fillAct,已绑定,本站子件code精确匹配,机柜_智能电源屏,BanKa_TE1·2,,,本站屏号＋原设备类型＋原模块编号，接口精确命中
+278,NC_CTZ_SBF3D_M1-XH_CI2_XH_I_1_1_2-fillAct,CI板卡6,XH_CI2_XH_I_1_1_2,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜,BanKa_CI_XH,,,ci.xlsx 柜2/槽1/卡7：BanKa_CI_XH，原标识CI2_BanKa_CI_XH_I_1_1_2
+279,NC_CTZ_SBF3D_M1-CI2_LEU1_SCB-fillAct,潮塘站LEU1输出板状态,CI2_LEU1_SCB,fillAct,已绑定,本站子件code精确匹配,机柜_LEU柜,BanKa_SERB·CI2_LEU1_SCB,,,已有精确code；补老版告警框名称
+280,NC_CTZ_SBF3D_M1-CTZP1_TE3_1-fillAct,潮塘站屏1_TE3_1板卡状态,CTZP1_TE3_1,fillAct,卡位候选,本站屏号+附列标识+编号,机柜_智能电源屏,Device_TH1·1,,,dyp.xls 第4行，槽1卡3；末列无表头，待确认
+281,NC_CTZ_SBF3D_M1-CI2_LEU2_SCB-fillAct,潮塘站LEU2输出板状态,CI2_LEU2_SCB,fillAct,已绑定,本站子件code精确匹配,机柜_LEU柜,BanKa_CRTE·CI2_LEU2_SCB,,,已有精确code；补老版告警框名称
+282,NC_CTZ_SBF3D_M1-XH_CI2_XH_II_1_1_2-fillAct,CI板卡7,XH_CI2_XH_II_1_1_2,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜,BanKa_CI_XH,,,ci.xlsx 柜2/槽1/卡8：BanKa_CI_XH，原标识CI2_BanKa_CI_XH_II_1_1_2
+283,NC_CTZ_SBF3D_M1-CTZP1_TE3_2-fillAct,潮塘站屏1_TE3_2板卡状态,CTZP1_TE3_2,fillAct,卡位候选,本站屏号+附列标识+编号,机柜_智能电源屏,Device_TH1·2,,,dyp.xls 第5行，槽1卡4；末列无表头，待确认
+284,NC_CTZ_SBF3D_M1-IO_CI2_XH_II_1_1_2-fillAct,CI板卡8,IO_CI2_XH_II_1_1_2,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜,BanKa_CI_IO,,,ci.xlsx 柜2/槽1/卡9：BanKa_CI_IO，原标识CI2_BanKa_CI_XH_II_1_1_2
+285,NC_CTZ_SBF3D_M1-CTZP1_FM_2-fillAct,潮塘站FM_2板卡状态,CTZP1_FM_2,fillAct,已绑定,本站子件code精确匹配,机柜_智能电源屏,BanKa_FM·2,,,本站屏号＋原设备类型＋原模块编号，接口精确命中
+286,NC_CTZ_SBF3D_M1-CI2_LEU3_SCB-fillAct,潮塘站LEU3输出板状态,CI2_LEU3_SCB,fillAct,已绑定,本站子件code精确匹配,机柜_LEU柜,BanKa_SERB·CI2_LEU3_SCB,,,已有精确code；补老版告警框名称
+287,NC_CTZ_SBF3D_M1-CTZP1_FM_1-fillAct,潮塘站FM_1板卡状态,CTZP1_FM_1,fillAct,已绑定,本站子件code精确匹配,机柜_智能电源屏,BanKa_FM·1,,,本站屏号＋原设备类型＋原模块编号，接口精确命中
+288,NC_CTZ_SBF3D_M1-IO_CI2_XH_I_1_1_3-fillAct,CI板卡9,IO_CI2_XH_I_1_1_3,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜,BanKa_CI_IO,,,ci.xlsx 柜2/槽1/卡10：BanKa_CI_IO，原标识CI2_BanKa_CI_XH_I_1_1_3
+289,NC_CTZ_SBF3D_M1-CTZP2_FM_3-fillAct,潮塘站FM_3板卡状态,CTZP2_FM_3,fillAct,已绑定,本站子件code精确匹配,机柜_智能电源屏_2,BanKa_FM·3,,,本站屏号＋原设备类型＋原模块编号，接口精确命中
+290,NC_CTZ_SBF3D_M1-XH_CI2_XH_I_1_1_3-fillAct,CI板卡10,XH_CI2_XH_I_1_1_3,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜,BanKa_CI_XH,,,ci.xlsx 柜2/槽1/卡11：BanKa_CI_XH，原标识CI2_BanKa_CI_XH_I_1_1_3
+291,NC_CTZ_SBF3D_M1-XH_CI2_XH_II_1_1_3-fillAct,CI板卡11,XH_CI2_XH_II_1_1_3,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜,BanKa_CI_XH,,,ci.xlsx 柜2/槽1/卡12：BanKa_CI_XH，原标识CI2_BanKa_CI_XH_II_1_1_3
+292,NC_CTZ_SBF3D_M1-CTZP3_TH1_1-fillAct,潮塘站屏3_TH1_1板卡状态,CTZP3_TH1_1,fillAct,已绑定,本站子件code精确匹配,机柜_智能电源屏_3,BanKa_TH1·1,,,本站屏号＋原设备类型＋原模块编号，接口精确命中
+293,NC_CTZ_SBF3D_M1-IO_CI2_XH_II_1_1_3-fillAct,CI板卡12,IO_CI2_XH_II_1_1_3,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜,BanKa_CI_IO,,,ci.xlsx 柜2/槽1/卡13：BanKa_CI_IO，原标识CI2_BanKa_CI_XH_II_1_1_3
+294,NC_CTZ_SBF3D_M1-CTZP3_TH1_2-fillAct,潮塘站屏3_TH1_2板卡状态,CTZP3_TH1_2,fillAct,已绑定,本站子件code精确匹配,机柜_智能电源屏_3,BanKa_TH1·2,,,本站屏号＋原设备类型＋原模块编号，接口精确命中
+295,NC_CTZ_SBF3D_M1-IO_CI2_XH_I_1_2_1-fillAct,CI板卡13,IO_CI2_XH_I_1_2_1,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜,BanKa_CI_IO,,,ci.xlsx 柜2/槽2/卡2：BanKa_CI_IO，原标识CI2_BanKa_CI_XH_I_1_2_1
+296,NC_CTZ_SBF3D_M1-CTZP3_TH1_3-fillAct,潮塘站屏3_TH1_3板卡状态,CTZP3_TH1_3,fillAct,已绑定,本站子件code精确匹配,机柜_智能电源屏_3,BanKa_TH1·3,,,本站屏号＋原设备类型＋原模块编号，接口精确命中
+297,NC_CTZ_SBF3D_M1-XH_CI2_XH_I_1_2_1-fillAct,CI板卡14,XH_CI2_XH_I_1_2_1,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜,BanKa_CI_XH,,,ci.xlsx 柜2/槽2/卡3：BanKa_CI_XH，原标识CI2_BanKa_CI_XH_I_1_2_1
+298,NC_CTZ_SBF3D_M1-CTZP3_TH1_4-fillAct,潮塘站屏3_TH1_4板卡状态,CTZP3_TH1_4,fillAct,已绑定,本站子件code精确匹配,机柜_智能电源屏_3,BanKa_TH1·4,,,本站屏号＋原设备类型＋原模块编号，接口精确命中
+299,NC_CTZ_SBF3D_M1-XH_CI2_XH_II_1_2_1-fillAct,CI板卡15,XH_CI2_XH_II_1_2_1,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜,BanKa_CI_XH,,,ci.xlsx 柜2/槽2/卡4：BanKa_CI_XH，原标识CI2_BanKa_CI_XH_II_1_2_1
+300,NC_CTZ_SBF3D_M1-CTZP3_FM_4-fillAct,潮塘站FM_4板卡状态,CTZP3_FM_4,fillAct,已绑定,本站子件code精确匹配,机柜_智能电源屏_3,BanKa_FM·4,,,本站屏号＋原设备类型＋原模块编号，接口精确命中
+301,NC_CTZ_SBF3D_M1-CTZP4_TH1_5-fillAct,潮塘站屏4_TH1_5板卡状态,CTZP4_TH1_5,fillAct,已绑定,本站子件code精确匹配,机柜_智能电源屏_4,BanKa_TH1·5,,,本站屏号＋原设备类型＋原模块编号，接口精确命中
+302,NC_CTZ_SBF3D_M1-IO_CI2_XH_II_1_2_1-fillAct,CI板卡16,IO_CI2_XH_II_1_2_1,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜,BanKa_CI_IO,,,ci.xlsx 柜2/槽2/卡5：BanKa_CI_IO，原标识CI2_BanKa_CI_XH_II_1_2_1
+303,NC_CTZ_SBF3D_M1-IO_CI2_XH_I_1_2_2-fillAct,CI板卡17,IO_CI2_XH_I_1_2_2,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜,BanKa_CI_IO,,,ci.xlsx 柜2/槽2/卡6：BanKa_CI_IO，原标识CI2_BanKa_CI_XH_I_1_2_2
+304,NC_CTZ_SBF3D_M1-CTZP4_TH1_6-fillAct,潮塘站屏4_TH1_6板卡状态,CTZP4_TH1_6,fillAct,已绑定,本站子件code精确匹配,机柜_智能电源屏_4,BanKa_TH1·6,,,本站屏号＋原设备类型＋原模块编号，接口精确命中
+305,NC_CTZ_SBF3D_M1-CTZP4_FM_5-fillAct,潮塘站FM_5板卡状态,CTZP4_FM_5,fillAct,已绑定,本站子件code精确匹配,机柜_智能电源屏_4,BanKa_FM·5,,,本站屏号＋原设备类型＋原模块编号，接口精确命中
+306,NC_CTZ_SBF3D_M1-XH_CI2_XH_I_1_2_2-fillAct,CI板卡18,XH_CI2_XH_I_1_2_2,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜,BanKa_CI_XH,,,ci.xlsx 柜2/槽2/卡7：BanKa_CI_XH，原标识CI2_BanKa_CI_XH_I_1_2_2
+307,NC_CTZ_SBF3D_M1-XH_CI2_XH_II_1_2_2-fillAct,CI板卡19,XH_CI2_XH_II_1_2_2,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜,BanKa_CI_XH,,,ci.xlsx 柜2/槽2/卡8：BanKa_CI_XH，原标识CI2_BanKa_CI_XH_II_1_2_2
+308,NC_CTZ_SBF3D_M1-IO_CI2_XH_II_1_2_2-fillAct,CI板卡20,IO_CI2_XH_II_1_2_2,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜,BanKa_CI_IO,,,ci.xlsx 柜2/槽2/卡9：BanKa_CI_IO，原标识CI2_BanKa_CI_XH_II_1_2_2
+309,NC_CTZ_SBF3D_M1-IO_CI2_XH_I_1_2_3-fillAct,CI板卡21,IO_CI2_XH_I_1_2_3,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜,BanKa_CI_IO,,,ci.xlsx 柜2/槽2/卡10：BanKa_CI_IO，原标识CI2_BanKa_CI_XH_I_1_2_3
+310,NC_CTZ_SBF3D_M1-XH_CI2_XH_I_1_2_3-fillAct,CI板卡22,XH_CI2_XH_I_1_2_3,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜,BanKa_CI_XH,,,ci.xlsx 柜2/槽2/卡11：BanKa_CI_XH，原标识CI2_BanKa_CI_XH_I_1_2_3
+311,NC_CTZ_SBF3D_M1-XH_CI2_XH_II_1_2_3-fillAct,CI板卡23,XH_CI2_XH_II_1_2_3,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜,BanKa_CI_XH,,,ci.xlsx 柜2/槽2/卡12：BanKa_CI_XH，原标识CI2_BanKa_CI_XH_II_1_2_3
+312,NC_CTZ_SBF3D_M1-IO_CI2_XH_II_1_2_3-fillAct,CI板卡24,IO_CI2_XH_II_1_2_3,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜,BanKa_CI_IO,,,ci.xlsx 柜2/槽2/卡13：BanKa_CI_IO，原标识CI2_BanKa_CI_XH_II_1_2_3
+313,NC_CTZ_SBF3D_M1-IO_CI2_LS_I_2_1_1-fillAct,CI板卡25,IO_CI2_LS_I_2_1_1,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_2,BanKa_CI_IO,,,ci.xlsx 柜3/槽1/卡2：BanKa_CI_IO，原标识CI2_BanKa_CI_LS_I_2_1_1
+314,NC_CTZ_SBF3D_M1-LS_CI2_LS_I_2_1_1-fillAct,CI板卡26,LS_CI2_LS_I_2_1_1,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_2,BanKa_CI_LS,,,ci.xlsx 柜3/槽1/卡3：BanKa_CI_LS，原标识CI2_BanKa_CI_LS_I_2_1_1
+315,NC_CTZ_SBF3D_M1-LS_CI2_LS_II_2_1_1-fillAct,CI板卡27,LS_CI2_LS_II_2_1_1,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_2,BanKa_CI_LS,,,ci.xlsx 柜3/槽1/卡4：BanKa_CI_LS，原标识CI2_BanKa_CI_LS_II_2_1_1
+316,NC_CTZ_SBF3D_M1-IO_CI2_LS_II_2_1_1-fillAct,CI板卡28,IO_CI2_LS_II_2_1_1,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_2,BanKa_CI_IO,,,ci.xlsx 柜3/槽1/卡5：BanKa_CI_IO，原标识CI2_BanKa_CI_LS_II_2_1_1
+317,NC_CTZ_SBF3D_M1-IO_CI2_LS_I_2_1_2-fillAct,CI板卡29,IO_CI2_LS_I_2_1_2,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_2,BanKa_CI_IO,,,ci.xlsx 柜3/槽1/卡6：BanKa_CI_IO，原标识CI2_BanKa_CI_LS_I_2_1_2
+318,NC_CTZ_SBF3D_M1-LS_CI2_LS_I_2_1_2-fillAct,CI板卡30,LS_CI2_LS_I_2_1_2,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_2,BanKa_CI_LS,,,ci.xlsx 柜3/槽1/卡7：BanKa_CI_LS，原标识CI2_BanKa_CI_LS_I_2_1_2
+319,NC_CTZ_SBF3D_M1-LS_CI2_LS_II_2_1_2-fillAct,CI板卡31,LS_CI2_LS_II_2_1_2,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_2,BanKa_CI_LS,,,ci.xlsx 柜3/槽1/卡8：BanKa_CI_LS，原标识CI2_BanKa_CI_LS_II_2_1_2
+320,NC_CTZ_SBF3D_M1-IO_CI2_LS_II_2_1_2-fillAct,CI板卡32,IO_CI2_LS_II_2_1_2,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_2,BanKa_CI_IO,,,ci.xlsx 柜3/槽1/卡9：BanKa_CI_IO，原标识CI2_BanKa_CI_LS_II_2_1_2
+321,NC_CTZ_SBF3D_M1-IO_CI2_LS_I_2_2_1-fillAct,CI板卡33,IO_CI2_LS_I_2_2_1,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_2,BanKa_CI_IO,,,ci.xlsx 柜3/槽2/卡2：BanKa_CI_IO，原标识CI2_BanKa_CI_LS_I_2_2_1
+322,NC_CTZ_SBF3D_M1-LS_CI2_LS_I_2_2_1-fillAct,CI板卡34,LS_CI2_LS_I_2_2_1,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_2,BanKa_CI_LS,,,ci.xlsx 柜3/槽2/卡3：BanKa_CI_LS，原标识CI2_BanKa_CI_LS_I_2_2_1
+323,NC_CTZ_SBF3D_M1-LS_CI2_LS_II_2_2_1-fillAct,CI板卡35,LS_CI2_LS_II_2_2_1,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_2,BanKa_CI_LS,,,ci.xlsx 柜3/槽2/卡4：BanKa_CI_LS，原标识CI2_BanKa_CI_LS_II_2_2_1
+324,NC_CTZ_SBF3D_M1-IO_CI2_LS_II_2_2_1-fillAct,CI板卡36,IO_CI2_LS_II_2_2_1,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_2,BanKa_CI_IO,,,ci.xlsx 柜3/槽2/卡5：BanKa_CI_IO，原标识CI2_BanKa_CI_LS_II_2_2_1
+325,NC_CTZ_SBF3D_M1-IO_CI2_LS_I_2_2_2-fillAct,CI板卡37,IO_CI2_LS_I_2_2_2,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_2,BanKa_CI_IO,,,ci.xlsx 柜3/槽2/卡6：BanKa_CI_IO，原标识CI2_BanKa_CI_LS_I_2_2_2
+326,NC_CTZ_SBF3D_M1-LS_CI2_LS_I_2_2_2-fillAct,CI板卡38,LS_CI2_LS_I_2_2_2,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_2,BanKa_CI_LS,,,ci.xlsx 柜3/槽2/卡7：BanKa_CI_LS，原标识CI2_BanKa_CI_LS_I_2_2_2
+327,NC_CTZ_SBF3D_M1-LS_CI2_LS_II_2_2_2-fillAct,CI板卡39,LS_CI2_LS_II_2_2_2,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_2,BanKa_CI_LS,,,ci.xlsx 柜3/槽2/卡8：BanKa_CI_LS，原标识CI2_BanKa_CI_LS_II_2_2_2
+328,NC_CTZ_SBF3D_M1-IO_CI2_LS_II_2_2_2-fillAct,CI板卡40,IO_CI2_LS_II_2_2_2,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_2,BanKa_CI_IO,,,ci.xlsx 柜3/槽2/卡9：BanKa_CI_IO，原标识CI2_BanKa_CI_LS_II_2_2_2
+329,NC_CTZ_SBF3D_M1-IO_CI2_DC_I_3_1_1-fillAct,CI板卡41,IO_CI2_DC_I_3_1_1,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_3,BanKa_CI_IO,,,ci.xlsx 柜4/槽1/卡2：BanKa_CI_IO，原标识CI2_BanKa_CI_DC_I_3_1_1
+330,NC_CTZ_SBF3D_M1-DC_CI2_DC_I_3_1_1-fillAct,CI板卡42,DC_CI2_DC_I_3_1_1,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_3,BanKa_CI_DC,,,ci.xlsx 柜4/槽1/卡3：BanKa_CI_DC，原标识CI2_BanKa_CI_DC_I_3_1_1
+331,NC_CTZ_SBF3D_M1-DC_CI2_DC_II_3_1_1-fillAct,CI板卡43,DC_CI2_DC_II_3_1_1,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_3,BanKa_CI_DC,,,ci.xlsx 柜4/槽1/卡4：BanKa_CI_DC，原标识CI2_BanKa_CI_DC_II_3_1_1
+332,NC_CTZ_SBF3D_M1-IO_CI2_DC_II_3_1_1-fillAct,CI板卡44,IO_CI2_DC_II_3_1_1,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_3,BanKa_CI_IO,,,ci.xlsx 柜4/槽1/卡5：BanKa_CI_IO，原标识CI2_BanKa_CI_DC_II_3_1_1
+333,NC_CTZ_SBF3D_M1-IO_CI2_DC_I_3_1_2-fillAct,CI板卡45,IO_CI2_DC_I_3_1_2,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_3,BanKa_CI_IO,,,ci.xlsx 柜4/槽1/卡6：BanKa_CI_IO，原标识CI2_BanKa_CI_DC_I_3_1_2
+334,NC_CTZ_SBF3D_M1-DC_CI2_DC_I_3_1_2-fillAct,CI板卡46,DC_CI2_DC_I_3_1_2,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_3,BanKa_CI_DC,,,ci.xlsx 柜4/槽1/卡7：BanKa_CI_DC，原标识CI2_BanKa_CI_DC_I_3_1_2
+335,NC_CTZ_SBF3D_M1-DC_CI2_DC_II_3_1_2-fillAct,CI板卡47,DC_CI2_DC_II_3_1_2,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_3,BanKa_CI_DC,,,ci.xlsx 柜4/槽1/卡8：BanKa_CI_DC，原标识CI2_BanKa_CI_DC_II_3_1_2
+336,NC_CTZ_SBF3D_M1-IO_CI2_DC_II_3_1_2-fillAct,CI板卡48,IO_CI2_DC_II_3_1_2,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_3,BanKa_CI_IO,,,ci.xlsx 柜4/槽1/卡9：BanKa_CI_IO，原标识CI2_BanKa_CI_DC_II_3_1_2
+337,NC_CTZ_SBF3D_M1-IO_CI2_DC_I_3_1_3-fillAct,CI板卡49,IO_CI2_DC_I_3_1_3,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_3,BanKa_CI_IO,,,ci.xlsx 柜4/槽1/卡10：BanKa_CI_IO，原标识CI2_BanKa_CI_DC_I_3_1_3
+338,NC_CTZ_SBF3D_M1-DC_CI2_DC_I_3_1_3-fillAct,CI板卡50,DC_CI2_DC_I_3_1_3,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_3,BanKa_CI_DC,,,ci.xlsx 柜4/槽1/卡11：BanKa_CI_DC，原标识CI2_BanKa_CI_DC_I_3_1_3
+339,NC_CTZ_SBF3D_M1-DC_CI2_DC_II_3_1_3-fillAct,CI板卡51,DC_CI2_DC_II_3_1_3,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_3,BanKa_CI_DC,,,ci.xlsx 柜4/槽1/卡12：BanKa_CI_DC，原标识CI2_BanKa_CI_DC_II_3_1_3
+340,NC_CTZ_SBF3D_M1-IO_CI2_DC_II_3_1_3-fillAct,CI板卡52,IO_CI2_DC_II_3_1_3,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_3,BanKa_CI_IO,,,ci.xlsx 柜4/槽1/卡13：BanKa_CI_IO，原标识CI2_BanKa_CI_DC_II_3_1_3
+341,NC_CTZ_SBF3D_M1-IO_CI2_DC_I_3_2_1-fillAct,CI板卡53,IO_CI2_DC_I_3_2_1,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_3,BanKa_CI_IO,,,ci.xlsx 柜4/槽2/卡2：BanKa_CI_IO，原标识CI2_BanKa_CI_DC_I_3_2_1
+342,NC_CTZ_SBF3D_M1-DC_CI2_DC_I_3_2_1-fillAct,CI板卡54,DC_CI2_DC_I_3_2_1,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_3,BanKa_CI_DC,,,ci.xlsx 柜4/槽2/卡3：BanKa_CI_DC，原标识CI2_BanKa_CI_DC_I_3_2_1
+343,NC_CTZ_SBF3D_M1-DC_CI2_DC_II_3_2_1-fillAct,CI板卡55,DC_CI2_DC_II_3_2_1,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_3,BanKa_CI_DC,,,ci.xlsx 柜4/槽2/卡4：BanKa_CI_DC，原标识CI2_BanKa_CI_DC_II_3_2_1
+344,NC_CTZ_SBF3D_M1-IO_CI2_DC_II_3_2_1-fillAct,CI板卡56,IO_CI2_DC_II_3_2_1,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_3,BanKa_CI_IO,,,ci.xlsx 柜4/槽2/卡5：BanKa_CI_IO，原标识CI2_BanKa_CI_DC_II_3_2_1
+345,NC_CTZ_SBF3D_M1-IO_CI2_DC_I_3_2_2-fillAct,CI板卡57,IO_CI2_DC_I_3_2_2,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_3,BanKa_CI_IO,,,ci.xlsx 柜4/槽2/卡6：BanKa_CI_IO，原标识CI2_BanKa_CI_DC_I_3_2_2
+346,NC_CTZ_SBF3D_M1-DC_CI2_DC_I_3_2_2-fillAct,CI板卡58,DC_CI2_DC_I_3_2_2,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_3,BanKa_CI_DC,,,ci.xlsx 柜4/槽2/卡7：BanKa_CI_DC，原标识CI2_BanKa_CI_DC_I_3_2_2
+347,NC_CTZ_SBF3D_M1-DC_CI2_DC_II_3_2_2-fillAct,CI板卡59,DC_CI2_DC_II_3_2_2,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_3,BanKa_CI_DC,,,ci.xlsx 柜4/槽2/卡8：BanKa_CI_DC，原标识CI2_BanKa_CI_DC_II_3_2_2
+348,NC_CTZ_SBF3D_M1-IO_CI2_DC_II_3_2_2-fillAct,CI板卡60,IO_CI2_DC_II_3_2_2,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_3,BanKa_CI_IO,,,ci.xlsx 柜4/槽2/卡9：BanKa_CI_IO，原标识CI2_BanKa_CI_DC_II_3_2_2
+349,NC_CTZ_SBF3D_M1-IO_CI2_DC_I_3_2_3-fillAct,CI板卡61,IO_CI2_DC_I_3_2_3,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_3,BanKa_CI_IO,,,ci.xlsx 柜4/槽2/卡10：BanKa_CI_IO，原标识CI2_BanKa_CI_DC_I_3_2_3
+350,NC_CTZ_SBF3D_M1-DC_CI2_DC_I_3_2_3-fillAct,CI板卡62,DC_CI2_DC_I_3_2_3,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_3,BanKa_CI_DC,,,ci.xlsx 柜4/槽2/卡11：BanKa_CI_DC，原标识CI2_BanKa_CI_DC_I_3_2_3
+351,NC_CTZ_SBF3D_M1-DC_CI2_DC_II_3_2_3-fillAct,CI板卡63,DC_CI2_DC_II_3_2_3,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_3,BanKa_CI_DC,,,ci.xlsx 柜4/槽2/卡12：BanKa_CI_DC，原标识CI2_BanKa_CI_DC_II_3_2_3
+352,NC_CTZ_SBF3D_M1-IO_CI2_DC_II_3_2_3-fillAct,CI板卡64,IO_CI2_DC_II_3_2_3,fillAct,已绑定,本站子件code精确匹配,机柜_联锁执行柜_3,BanKa_CI_IO,,,ci.xlsx 柜4/槽2/卡13：BanKa_CI_IO，原标识CI2_BanKa_CI_DC_II_3_2_3

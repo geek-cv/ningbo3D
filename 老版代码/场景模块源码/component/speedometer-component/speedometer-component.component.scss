@@ -1,0 +1,48 @@
+.container {
+  width: 23vw;
+  height: 127px;
+  color: #ffffff;
+  font-weight: 500;
+  font-style: italic;
+  background-image: url("/assets/three/images/vehicle/车载运行状态底图.png");
+  background-size: 100% 100%;
+}
+
+.speed {
+  width: 100%;
+  height: 30px;
+  line-height: 30px;
+  display: flex;
+  justify-content: space-evenly;
+  padding: 0 30px;
+  font-size: 14px;
+}
+
+.bottomC {
+  width: 100%;
+  height: 90px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+
+  .left {
+    text-align: center;
+
+    .text1 {
+      font-size: 18px;
+    }
+
+    .text2 {
+      font-size: 12px;
+      color: #c0c0c0;
+    }
+  }
+
+  .arrow {
+    width: 136px;
+    height: 10px;
+    background-image: url("/assets/three/images/arrow.png");
+    background-size: 100% 100%;
+    line-height: 0;
+    }
+}

@@ -1,0 +1,95 @@
+<div class="left">
+  <div class="top">
+    <div class="title">
+      <div style="font-size: 18px">环境监测</div>
+    </div>
+    <div class="box">
+      <div class="details" *ngFor="let item of environmentalMonitor">
+        <div class="name">
+          <div></div>
+          {{ item.name }}
+        </div>
+        <div class="monitor">
+          <div class="temperature">
+            <div>温度</div>
+            <div style="font-size: 22px; color: #00dc72">
+              {{ item.wd }}
+            </div>
+            <div>℃</div>
+          </div>
+          <div class="temperature">
+            <div>湿度</div>
+            <div style="line-height: 40px; font-size: 22px; color: #00dc72">
+              {{ item.sd }}
+            </div>
+            <div>%rh</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="bottom">
+    <div class="title">
+      <div>报警列表</div>
+      <div class="more-button" (click)="jumpMoreAlarms()">
+        <div>更多</div>
+        <img width="14" height="14" src="/assets/three/images/更多图标.png" alt="" />
+      </div>
+    </div>
+    <div style="display: flex; margin-left: 80px; justify-content: space-around">
+      <div class="grade">
+        <div style="background: rgb(186, 40, 67); border-radius: 2px"></div>
+        <div style="margin-left: 5px">一级</div>
+      </div>
+      <div class="grade">
+        <div style="background: rgb(250, 110, 28); border-radius: 2px"></div>
+        <div style="margin-left: 5px">二级</div>
+      </div>
+      <div class="grade">
+        <div style="background: rgb(247, 142, 28); border-radius: 2px"></div>
+        <div style="margin-left: 5px">三级</div>
+      </div>
+      <div class="grade">
+        <div style="background: rgb(170, 171, 114); border-radius: 2px"></div>
+        <div style="margin-left: 5px">四级</div>
+      </div>
+    </div>
+    <div class="title2">
+      <div style="width: 60px; color: #fff; font-size: 14px">报警级别</div>
+      <div style="width: 3.8vw; color: #fff; font-size: 14px">报警设备</div>
+      <div style="width: 4vw; color: #fff; font-size: 14px">报警名称</div>
+      <div style="width: 4.4vw; color: #fff; font-size: 14px">报警开始时间</div>
+    </div>
+    <div class="listC custom-scrollbar">
+      <div class="list" *ngFor="let item of alarms" (click)="alarmItemClick(item)">
+        <div style="
+            width: 60px;
+            display: flex;
+            font-size: 12px;
+            color: #fff;
+            align-items: center;
+            justify-content: center;
+          ">
+          <div [ngClass]="{
+              one: item.alarmLevelName == '一级',
+              two: item.alarmLevelName == '二级',
+              three: item.alarmLevelName == '三级',
+              four: item.alarmLevelName == '四级'
+            }"></div>
+          <div>{{ item.alarmLevelName }}</div>
+        </div>
+        <div style="width: 3.12vw" class="text-overflow" title="{{ item.monitorEqupCode }}">
+          {{ item.monitorEqupCode }}
+        </div>
+        <div title="{{ item.alarmInfo }}" style="width: 4.17vw" class="text-overflow">
+          {{ item.alarmInfo }}
+        </div>
+        <div style="width: 3.9vw; display: flex; flex-direction: column">
+          <div style="height: 20px; line-height: 20px">{{ item.data }}</div>
+          <div style="height: 20px; line-height: 20px">{{ item.time }}</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>

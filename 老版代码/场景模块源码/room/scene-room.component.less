@@ -1,0 +1,248 @@
+// .page {
+//   height: calc(100vh - 154px);
+//   overflow: hidden;
+//   position: relative;
+//   display: flex;
+//   flex-direction: column;
+// }
+.page {
+  overflow: hidden;
+  position: relative;
+}
+.header {
+  width: 100vw;
+  height: 18.15vh;
+  background-image: url("/assets/three/images/tabbar.png");
+  background-size: 100% 100%;
+}
+.mask {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  opacity: 0.9;
+  pointer-events: none;
+  background-image: url("/assets/three/images/蒙版.png");
+  background-size: 100% 100%;
+}
+.container {
+  width: 100vw;
+  height: calc(100vh - 154px);
+}
+.page-left {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 20px;
+}
+.page-right {
+  position: absolute;
+  z-index: 7;
+  top: 0px;
+  right: 0vw;
+  width: 14.3vw;
+}
+
+.wdsd-switch {
+  width: 6.77vw;
+  height: 30px;
+  position: absolute;
+  top: 1%;
+  right: 23.4vw;
+  font-size: 16px;
+  color: #f2f6ff;
+  display: flex;
+  justify-content: space-around;
+  ::ng-deep {
+    .ant-switch {
+      background-color: #8b8b8b;
+    }
+    .ant-switch-checked {
+      background-color: #1890ff;
+    }
+  }
+}
+
+.switch-perspective {
+  width: 6.1vw;
+  height: 28px;
+  line-height: 28px;
+  position: absolute;
+  top: 1%;
+  right: 4.63vw;
+  font-size: 16px;
+  color: #f2f6ff;
+  background-image: url("/assets/three/images/切换视角底图.png");
+  background-size: 100% 100%;
+  cursor: pointer;
+}
+
+.view-button {
+  width: 6.1vw;
+  height: 28px;
+  position: absolute;
+  top: 1%;
+  right: 11vw;
+  line-height: 28px;
+  font-size: 16px;
+  color: #f2f6ff;
+  padding: 0 10px;
+  background-image: url("/assets/three/images/恢复视角底图.png");
+  background-size: 100% 100%;
+  display: flex;
+  justify-content: center;
+  cursor: pointer;
+}
+.playback-button {
+  width: 6.1vw;
+  height: 29px;
+  position: absolute;
+  top: 1%;
+  right: 17.24vw;
+  line-height: 29px;
+  font-size: 16px;
+  color: #f2f6ff;
+  padding: 0 10px;
+  background-image: url("/assets/three/images/回放底图.png");
+  background-size: 100% 100%;
+  display: flex;
+  justify-content: center;
+  cursor: pointer;
+}
+.close-button {
+  width: 59px;
+  height: 28px;
+  position: absolute;
+  top: 1%;
+  right: 20px;
+  text-align: center;
+  background-image: url("/assets/three/images/界面关闭.png");
+  background-size: 100% 100%;
+  line-height: 33px;
+  font-size: 16px;
+  color: #ffff;
+  cursor: pointer;
+}
+
+.interact-prompt {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, 50px);
+  background-color: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 16px;
+  z-index: 1000;
+  pointer-events: none;
+}
+
+.modal-cabinet {
+  position: absolute;
+}
+
+.modal-card {
+  position: absolute;
+  top: 50%;
+  left: 30%;
+}
+
+.modal-name {
+  position: absolute;
+  width: 7.8vw;
+  height: 5.55vh;
+  text-align: center;
+  line-height: 5.55vh;
+  font-size: 20px;
+  color: #8cb7dd;
+  opacity: 0.8;
+  background-image: url("/assets/three/images/模型名称.png");
+  background-size: 100% 100%;
+}
+
+.tips {
+  width: 625px;
+  height: 458px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateX(-50%) translateY(-50%);
+  background-image: url("/assets/three/images/操作说明.png");
+  background-size: 100% 100%;
+  .close-tip {
+    position: absolute;
+    width: 147px;
+    height: 42px;
+    bottom: 30px;
+    left: 54%;
+    transform: translateX(-50%);
+    cursor: pointer;
+  }
+}
+
+.model-status {
+  width: 240px;
+  height: 30px;
+  position: absolute;
+  bottom: 5px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  justify-content: space-around;
+  color: #fff;
+  .model-status-item {
+    width: 60px;
+    height: 30px;
+    border: 1px solid #fff;
+    border-radius: 3px;
+    text-align: center;
+    line-height: 30px;
+    cursor: pointer;
+  }
+}
+nz-select {
+  width: 120px;
+}
+.select-button {
+  width: 13.75vw;
+  height: 4.63vh;
+  position: absolute;
+  top: 1%;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: left;
+
+  ::ng-deep {
+    .ant-select {
+      .ant-select-selector {
+        width: 13.75vw;
+        height: 4.63vh;
+        align-items: center;
+        font-size: 20px;
+        color: #ffffff;
+        padding: 0 1vw;
+        background-image: url("/assets/three/images/topSelect.png");
+        background-size: 100% 100%;
+        border: none;
+        background-color: transparent;
+      }
+      .ant-select-arrow {
+        font-size: 20px;
+        color: #fff;
+        position: absolute;
+        right: -6.25vw;
+        top: 2.31vh;
+      }
+      .ant-select-selection-item {
+        line-height: 3.24vh;
+        color: #fff;
+      }
+      .ant-select-item {
+        color: #fff;
+        padding-left: 2vw;
+      }
+    }
+  }
+}

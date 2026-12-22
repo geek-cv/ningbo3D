@@ -1,0 +1,58 @@
+/* You can add global styles to this file, and also import other style files */
+.three-scene {
+    .ant-select-dropdown {
+        background-color: rgba(25, 31, 47, 0.8);
+        color: white;
+        border-radius: 4px;
+    }
+
+    .ant-select-item-option-active {
+        color: white;
+    }
+
+    .ant-select-item-option-active.ant-select-item-option-active:not(.ant-select-item-option-disabled) {
+        background-color: #4b5f7b;
+    }
+
+    .ant-select-item {
+        color: white;
+    }
+
+    .ant-select-item-option-selected:not(.ant-select-item-option-disabled) {
+        color: aliceblue;
+        background-color: #334a6900;
+    }
+
+    .custom-scrollbar {
+        overflow-x: hidden;
+        overflow-y: scroll;
+
+        &::-webkit-scrollbar {
+            width: 2px;
+            height: 8px;
+            background-color: transparent;
+            padding: 1px;
+        }
+
+        &::-webkit-scrollbar-thumb {
+            background-color: hsla(222, 100%, 100%, 0.5);
+            border-radius: 999px;
+            margin: 2px;
+            transition: background-color 0.2s;
+        }
+
+        &::-webkit-scrollbar-thumb:hover {
+            background-color: hsla(222, 100%, 100%, 0.75);
+        }
+
+        &::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.1);
+        }
+    }
+}
+
+.text-overflow {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}

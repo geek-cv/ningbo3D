@@ -1,0 +1,23 @@
+<div class="container">
+  <div class="speed">
+    <div>服务号: {{ dmiStation.serviceNum }}</div>
+    <div>当前速度: {{ dmiStation.speed }} km/h</div>
+  </div>
+  <div class="bottomC">
+    <div class="left">
+      <div class="text1">
+        {{ dmiStation.NextStation }}
+      </div>
+      <div class="text2">
+        下一站
+      </div>
+    </div>
+    <div class="left arrow">
+      车次号 : {{dmiStation.TrainNum}}
+    </div>
+    <div class="left">
+      <div class="text1">{{dmiStation.Destination}}</div>
+      <div class="text2">目的地</div>
+    </div>
+  </div>
+</div>

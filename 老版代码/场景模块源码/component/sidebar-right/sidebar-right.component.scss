@@ -1,0 +1,340 @@
+.rightC {
+  position: absolute;
+  z-index: 9;
+  top: 50%;
+  transform: translateY(-50%);
+  right: 12px;
+  width: 14.3vw;
+}
+
+.page-1 {
+  width: 8.2vw;
+  height: 42.6vh;
+  position: absolute;
+  right: -1vw;
+  top: 20vh;
+  animation: pageROpen 1s forwards;
+
+  @keyframes pageROpen {
+    0% {
+      right: 20px;
+    }
+
+    50% {
+      right: -40.38vw; // 左移的距离
+    }
+
+    100% {
+      right: 20px; // 回到原位
+    }
+  }
+
+  .list {
+    width: 7.81vw;
+    height: 36px;
+    background-image: url("/assets/three/images/room/设备列表背景图.png");
+    background-size: 100% 100%;
+    font-size: 16px;
+    font-weight: 500;
+    color: #ffffff;
+    margin-bottom: 10px;
+    cursor: pointer;
+  }
+
+  .list:hover {
+    width: 7.81vw;
+    height: 36px;
+    background-image: url("/assets/three/images/room/设备列表背景图选中.png");
+    background-size: 100% 100%;
+    font-size: 16px;
+    font-weight: 500;
+    color: #52c8ff;
+    margin-bottom: 10px;
+    cursor: pointer;
+  }
+  .selectButton {
+    width: 7.81vw;
+    height: 36px;
+    background-image: url("/assets/three/images/room/设备列表背景图选中.png");
+    background-size: 100% 100%;
+    font-size: 16px;
+    font-weight: 500;
+    color: #52c8ff;
+    margin-bottom: 10px;
+    cursor: pointer;
+  }
+}
+
+.page-2 {
+  width: 100%;
+  height: 46.85vh;
+  position: absolute;
+  top: 20vh;
+  background-image: url("/assets/three/images/room/机柜设备详情框.png");
+  background-size: 100% 100%;
+  animation: pageROpen 1s forwards;
+
+  @keyframes pageROpen {
+    0% {
+      right: 20px;
+    }
+
+    50% {
+      right: -40.38vw; // 左移的距离
+    }
+
+    100% {
+      right: 20px; // 回到原位
+    }
+  }
+
+  .more {
+    color: #a8a8a8;
+    font-size: 14px;
+    width: 90px;
+    line-height: 48px;
+    cursor: pointer;
+  }
+
+  .bottom {
+    margin-top: 10px;
+    width: 100%;
+    height: 100%;
+    color: #babdc2;
+    font-size: 14px;
+    font-weight: 600;
+
+    .topList {
+      display: flex;
+      box-sizing: border-box;
+      font-weight: 500;
+      color: #b0dbee;
+      margin-left: 20px;
+      height: 3.24vh;
+      width: 12.4vw;
+      justify-content: space-around;
+      align-items: center;
+      background-image: url("/assets/three/images/room/设备状态标题框.png");
+      background-size: 100% 100%;
+    }
+
+    .bottomContent {
+      margin-left: 20px;
+      height: 350px;
+      width: 13vw;
+
+      border-top: 1px solid #37425c;
+      border-left: 1px solid #37425c;
+
+      // overflow-y: auto;
+      .header {
+        display: flex;
+        width: 100%;
+        height: 3.24vh;
+        background-color: #23293d;
+      }
+
+      .listItemC {
+        display: flex;
+        width: 100%;
+        height: 2.59vh;
+        cursor: pointer;
+      }
+
+      .listItemC:nth-child(2n) {
+        background: rgba(157, 157, 157, 0.1);
+      }
+
+      .listItemC:nth-child(2n-1) {
+        background: rgba(0, 0, 0, 0.15);
+      }
+
+      .listItem {
+        width: 6.25vw;
+        height: 2.59vh;
+        text-align: center;
+        line-height: 2.59vh;
+      }
+    }
+  }
+}
+
+.color1 {
+  color: #39df39;
+}
+
+.color2 {
+  color: #d41a22;
+}
+.color4 {
+  color: #b5d41a;
+}
+
+.color3 {
+  color: #ccc;
+}
+
+.page-3 {
+  width: 100%;
+  height: 46.85vh;
+  position: absolute;
+  top: 20vh;
+  background-image: url("/assets/three/images/room/机柜设备详情框.png");
+  background-size: 100% 100%;
+  animation: pageROpen 1s forwards;
+
+  @keyframes pageROpen {
+    0% {
+      right: 20px;
+    }
+
+    50% {
+      right: -40.38vw; // 左移的距离
+    }
+
+    100% {
+      right: 20px; // 回到原位
+    }
+  }
+
+  .top2 {
+    width: 100%;
+    height: 100%;
+    font-size: 14px;
+    font-weight: 600;
+
+    .topContent {
+      width: 100%;
+      font-size: 14px;
+      padding: 0 0.5vw;
+      color: #babdc2;
+      line-height: 30px;
+
+      .equipment-key {
+        width: 5.52vw;
+        height: 2.31vh;
+        font-size: 12px;
+        font-weight: 400;
+        color: #93b7ea;
+        text-align: center;
+        line-height: 2.31vh;
+        background: rgba(0, 0, 0, 0.32);
+        margin-right: 1px;
+        margin-bottom: 1px;
+      }
+
+      .equipment-value {
+        width: 8.28vw;
+        height: 2.31vh;
+        line-height: 2.31vh;
+        font-size: 12px;
+        font-weight: 400;
+        color: #fff;
+        text-align: left;
+        padding-left: 5px;
+        background: rgba(0, 0, 0, 0.2);
+        margin-right: 1px;
+        margin-bottom: 1px;
+      }
+    }
+  }
+}
+
+// 状态颜色
+.normal {
+  background: #00dc72;
+  width: 8px;
+  height: 8px;
+  border-radius: 4px;
+  margin: 15px 10px;
+}
+
+.abnormal {
+  background: #464f5d;
+  width: 8px;
+  height: 8px;
+  border-radius: 4px;
+  margin: 15px 10px;
+}
+
+.fault {
+  background: #d55e5a;
+  width: 8px;
+  height: 8px;
+  border-radius: 4px;
+  margin: 15px 10px;
+}
+
+.one {
+  width: 61px;
+  height: 26px;
+  margin-top: 10px;
+  line-height: 26px;
+  text-align: center;
+  color: #d41a22;
+  background-image: url("/assets/three/images/一级.png");
+  background-size: 100% 100%;
+}
+
+.two {
+  width: 61px;
+  height: 26px;
+  margin-top: 10px;
+  line-height: 26px;
+  text-align: center;
+  color: #fa6e1c;
+  background-image: url("/assets/three/images/二级.png");
+  background-size: 100% 100%;
+}
+
+.three {
+  width: 61px;
+  height: 26px;
+  margin-top: 10px;
+  line-height: 26px;
+  text-align: center;
+  color: #f7a212;
+  background-image: url("/assets/three/images/三级.png");
+  background-size: 100% 100%;
+}
+
+.four {
+  width: 61px;
+  height: 26px;
+  margin-top: 10px;
+  line-height: 26px;
+  text-align: center;
+  color: #a6ac6f;
+  background-image: url("/assets/three/images/四级.png");
+  background-size: 100% 100%;
+}
+
+.title {
+  width: 100%;
+  height: 4.35vh;
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+  line-height: 4.35vh;
+  padding-left: 1vw;
+  display: flex;
+  justify-content: space-between;
+}
+
+.right-animation {
+  animation: pageROpen 1s forwards;
+
+  @keyframes pageROpen {
+    0% {
+      right: 20px;
+    }
+
+    50% {
+      right: -40.38vw; // 左移的距离
+    }
+
+    100% {
+      right: 20px; // 回到原位
+    }
+  }
+}

@@ -1,0 +1,63 @@
+.loading {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  z-index: 9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url("/assets/three/images/加载背景.png");
+  background-size: 100% 100%;
+  .circle {
+    width: 120px;
+    height: 120px;
+    position: relative;
+    border-radius: 50%;
+    background: #2b6ac7;
+    margin-top: -45px;
+  }
+  .clip_left,
+  .clip_right {
+    width: 120px;
+    height: 120px;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+  }
+  #circle_left,
+  #circle_right {
+    width: 120px;
+    height: 120px;
+    position: absolute;
+    border-radius: 50%;
+    top: 0px;
+    left: 0px;
+    background: #192d43;
+    border: 1px solid #2f548be8;
+  }
+  #circle_right,
+  .clip_right {
+    clip: rect(0, auto, auto, 60px);
+  }
+  #circle_left,
+  .clip_left {
+    clip: rect(0, 60px, auto, 0);
+  }
+  .mask {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    left: 15px;
+    top: 15px;
+    position: absolute;
+    text-align: center;
+    line-height: 30px;
+    padding-top: 18px;
+    font-size: 16px;
+    background-image: url("/assets/three/images/加载圆.png");
+    background-size: 100% 100%;
+    color: #fff;
+  }
+}

@@ -1,0 +1,332 @@
+<!-- 加载动画 -->
+<app-loading-component [percent]="percent" *ngIf="!sceneLoaded">
+</app-loading-component>
+<div class="page three-scene">
+  <div class="mask"></div>
+  <div id="czcontainer" class="container"></div>
+
+  <div *ngIf="currentSceneNumber == 1" class="select-button">
+    <nz-select class="select-button" [(ngModel)]="selectValue" (ngModelChange)="switchScene($event)"
+      nzPlaceHolder="{{ selectedValue.value }}">
+      <nz-option *ngFor="let option of trainList" [nzValue]="option.value" [nzLabel]="option.label"></nz-option>
+    </nz-select>
+  </div>
+
+  <div *ngIf="currentSceneNumber == 1" class="view-button" (click)="setCameraPosition()">恢复视角</div>
+  <div *ngIf="currentSceneNumber == 1" class="view-button out" (click)="changeCameraOut()">车外视角</div>
+  <!-- 关闭按钮 -->
+  <div class="closeBtn" (click)="toTwoDimension()"></div>
+
+  <!-- 列车运行速度组件 -->
+  <div class="speed-model">
+    <app-speedometer-component [topic]="selectedValue" [dmiStation]="dmiStation">
+    </app-speedometer-component>
+  </div>
+
+  <!-- 报警详情弹窗 -->
+  <div *ngIf="isAlarmDetailShow" class="modal-card">
+    <app-device-details (deviceStatusChange)="onDeviceStatusChange()" [message]="cardAlarmItems"></app-device-details>
+  </div>
+
+  <!-- <div class="playback-button" (click)="cameraPosition()">
+    <img
+      src="/assets/images/回放icon.png"
+      width="17"
+      style="margin-top: 10px"
+      height="16"
+      alt=""
+    />
+    <div style="margin-left: 15px">回放</div>
+  </div> -->
+
+  <div class="left" [style.display="!isLoadingShow ?'bloack':'none'" ]>
+    <div class="top" *ngIf="selectedButton == 'left'">
+      <div class="title">
+        <div style="margin-left: 0.6vw">运行状态</div>
+      </div>
+      <div class="box">
+        <div class="topTitle">
+          <div class="titleLeft">
+            <div style="
+                width: 6px;
+                height: 6px;
+                background: #74b8f9;
+                border-radius: 50%;
+                margin-right: 5px;
+              "></div>
+            <div>通信</div>
+          </div>
+          <div class="titleRight">
+            <div style="display: flex; align-items: center">
+              <div style="
+                  width: 8px;
+                  height: 8px;
+                  background: #00af50;
+                  border-radius: 50%;
+                  margin-right: 5px;
+                "></div>
+              <div>正常</div>
+            </div>
+            <div style="display: flex; align-items: center">
+              <div style="
+                  width: 8px;
+                  height: 8px;
+                  background: #fd0000;
+                  border-radius: 50%;
+                  margin-right: 5px;
+                "></div>
+              <div>异常</div>
+            </div>
+            <div style="display: flex; align-items: center">
+              <div style="
+                  width: 8px;
+                  height: 8px;
+                  background: #a9a9aa;
+                  border-radius: 50%;
+                  margin-right: 5px;
+                "></div>
+              <div>未知</div>
+            </div>
+          </div>
+        </div>
+        <div class="listC">
+          <div class="listItem" *ngFor="let item of statusEndList1">
+            <div class="itemPoint" [style.background-color]="deviceStatusColorDisplay(item)"></div>
+            <div style="width: 50%">{{ item.name }}</div>
+          </div>
+        </div>
+        <div class="topTitle">
+          <div class="titleLeft">
+            <div style="
+                width: 6px;
+                height: 6px;
+                background: #28c5ff;
+                border-radius: 50%;
+                margin-right: 5px;
+              "></div>
+            <div>状态</div>
+          </div>
+        </div>
+        <div class="listC">
+          <div class="listItem" *ngFor="let item of statusEndList2">
+            <div class="itemPoint" [style.background-color]="deviceStatusColorDisplay(item)"></div>
+            <div style="width: 50%">{{ item.name }}</div>
+          </div>
+        </div>
+        <div class="topTitle">
+          <div class="titleLeft">
+            <div style="
+                width: 6px;
+                height: 6px;
+                background: #28c5ff;
+                border-radius: 50%;
+                margin-right: 5px;
+              "></div>
+            <div>车内</div>
+          </div>
+        </div>
+        <div class="listC">
+          <div class="listItem" *ngFor="let item of statusEndList3">
+            <div class="itemPoint" [style.background-color]="deviceStatusColorDisplay(item)"></div>
+            <div style="width: 50%">{{ item.name }}</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="top" *ngIf="selectedButton == 'right'">
+      <div class="title">
+        <div style="margin-left: 0.6vw">运行状态</div>
+      </div>
+      <div class="box">
+        <div class="topTitle">
+          <div class="titleLeft">
+            <div style="
+                width: 6px;
+                height: 6px;
+                background: #74b8f9;
+                border-radius: 50%;
+                margin-right: 5px;
+              "></div>
+            <div>通信</div>
+          </div>
+          <div class="titleRight">
+            <div style="display: flex; align-items: center">
+              <div style="
+                  width: 8px;
+                  height: 8px;
+                  background: #00af50;
+                  border-radius: 50%;
+                  margin-right: 5px;
+                "></div>
+              <div>正常</div>
+            </div>
+            <div style="display: flex; align-items: center">
+              <div style="
+                  width: 8px;
+                  height: 8px;
+                  background: #fd0000;
+                  border-radius: 50%;
+                  margin-right: 5px;
+                "></div>
+              <div>异常</div>
+            </div>
+            <div style="display: flex; align-items: center">
+              <div style="
+                  width: 8px;
+                  height: 8px;
+                  background: #a9a9aa;
+                  border-radius: 50%;
+                  margin-right: 5px;
+                "></div>
+              <div>未知</div>
+            </div>
+          </div>
+        </div>
+        <div class="listC">
+          <div class="listItem" *ngFor="let item of statusStartList1">
+            <div class="itemPoint" [style.background-color]="deviceStatusColorDisplay(item)"></div>
+            <div style="width: 50%">{{ item.name }}</div>
+          </div>
+        </div>
+        <div class="topTitle">
+          <div class="titleLeft">
+            <div style="
+                width: 6px;
+                height: 6px;
+                background: #28c5ff;
+                border-radius: 50%;
+                margin-right: 5px;
+              "></div>
+            <div>状态</div>
+          </div>
+        </div>
+        <div class="listC">
+          <div class="listItem" *ngFor="let item of statusStartList2">
+            <div class="itemPoint" [style.background-color]="deviceStatusColorDisplay(item)"></div>
+            <div style="width: 50%">{{ item.name }}</div>
+          </div>
+        </div>
+        <div class="topTitle">
+          <div class="titleLeft">
+            <div style="
+                width: 6px;
+                height: 6px;
+                background: #28c5ff;
+                border-radius: 50%;
+                margin-right: 5px;
+              "></div>
+            <div>车内</div>
+          </div>
+        </div>
+        <div class="listC">
+          <div class="listItem" *ngFor="let item of statusStartList3">
+            <div class="itemPoint" [style.background-color]="deviceStatusColorDisplay(item)"></div>
+            <div style="width: 50%">{{ item.name }}</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="bottom">
+      <div class="title">
+        <div style="margin-left: 0.3vw">报警列表</div>
+        <div class="more-button" (click)="moreAlarmItemClick()">
+          <div>更多</div>
+          <img width="14" height="14" src="/assets/three/images/更多图标.png" alt="" />
+        </div>
+      </div>
+      <div style="display: flex; margin-left: 80px; justify-content: space-around">
+        <div class="grade">
+          <div style="background: rgb(186, 40, 67); border-radius: 2px"></div>
+          <div>一级</div>
+        </div>
+        <div class="grade">
+          <div style="background: rgb(250, 110, 28); border-radius: 2px"></div>
+          <div>二级</div>
+        </div>
+        <div class="grade">
+          <div style="background: rgb(247, 142, 28); border-radius: 2px"></div>
+          <div>三级</div>
+        </div>
+        <div class="grade">
+          <div style="background: rgb(170, 171, 114); border-radius: 2px"></div>
+          <div>四级</div>
+        </div>
+      </div>
+      <div class="title2">
+        <div style="width: 65px; color: #fff; font-size: 14px">报警级别</div>
+        <div style="width: 80px; color: #fff; font-size: 14px">报警设备</div>
+        <div style="width: 80px; color: #fff; font-size: 14px">报警名称</div>
+        <div style="width: 85px; color: #fff; font-size: 14px">
+          报警开始时间
+        </div>
+      </div>
+      <div class="listC">
+        <div class="list" *ngFor="let item of alarms" (click)="onDealAlarm(item)">
+          <div style="
+              width: 65px;
+              display: flex;
+              font-size: 12px;
+              color: #fff;
+              align-items: center;
+              justify-content: center;
+            ">
+            <div [ngClass]="{
+                one: item.alarmLevelName == '一级',
+                two: item.alarmLevelName == '二级',
+                three: item.alarmLevelName == '三级',
+                four: item.alarmLevelName == '四级'
+              }"></div>
+            <div>{{ item.alarmLevelName }}</div>
+          </div>
+          <div style="width: 60px">
+            <span style="width: 4.17vw" class="status text-overflow"></span>{{ item.monitorEqupCode }}
+          </div>
+          <div title="{{ item.alarmInfo }}" class="text-overflow" style="width: 4.17vw">
+            {{ item.alarmInfo }}
+          </div>
+          <div style="width: 75px; display: flex; flex-direction: column">
+            <div style="height: 20px; line-height: 20px">{{ item.data }}</div>
+            <div style="height: 20px; line-height: 20px">{{ item.time }}</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="pageRight" *ngIf="pageLevel == 0" [style.display="!isLoadingShow ?'bloack':'none'" ]>
+    <div class="btnc">
+      <div [ngClass]="{ selectBtn: selectedBtn == 1, normalBtn: selectedBtn == 2 }" (click)="onChangeSelect(1)">
+        I端
+      </div>
+      <div class="itemBtn" [class.itemBtnS]="selectIndex == i" *ngFor="let item of btnList1; let i = index"
+        (click)="onChangeSelectItem(item, 1, i)">
+        {{ item.name }}
+      </div>
+      <div [ngClass]="{ selectBtn: selectedBtn == 2, normalBtn: selectedBtn == 1 }" (click)="onChangeSelect(2)">
+        II端
+      </div>
+      <div class="itemBtn" [class.itemBtnS]="selectIndex2 == i" *ngFor="let item of btnList2; let i = index"
+        (click)="onChangeSelectItem(item, 2, i)">
+        {{ item.name }}
+      </div>
+      <div class="itemBtn" [class.itemBtnS]="selectIndex3 == i" *ngFor="let item of btnList3; let i = index"
+        (click)="onChangeSelectItem2(item, i)">
+        {{ item.name }}
+      </div>
+    </div>
+  </div>
+
+  <!-- DMI二维组件调用 -->
+  <p-dialog [(visible)]="showDialog" (onHide)="onHideForDMI($event)" header="{{ popHeader }}"
+    [style]="{ width: '40%', height: '50%', left: '30%', top: '30%' }">
+    <ng-container class="dialog-body">
+      <monitoring-dmi_i #monitoringDMIIComponent></monitoring-dmi_i>
+    </ng-container>
+  </p-dialog>
+
+  <div style="position: absolute; top: 0; right: 0">
+    <app-sidebar-right (deviceStatusListChange)="OnDeviceStatusListChange($event)" [pageLevel]="pageLevel"
+      [themeId]="themeId" [cabinetAlarmCardData]="currentCabinetAlarmCard"></app-sidebar-right>
+  </div>
+</div>

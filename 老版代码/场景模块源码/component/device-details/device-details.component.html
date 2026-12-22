@@ -1,0 +1,62 @@
+<div class="device-status" [ngClass]="{
+    'alarm-level-1': message.alarmLevelName == '一级',
+    'alarm-level-2': message.alarmLevelName == '二级',
+    'alarm-level-3': message.alarmLevelName == '三级',
+    'alarm-level-4': message.alarmLevelName == '四级'
+  }">
+  <div class="off" (click)="onTurnOff()"></div>
+  <div *ngIf="loading" class="loading-message">数据正在加载中...</div>
+  <div class="status" *ngIf="!loading">
+    <div class="title">报警详情</div>
+    <div class="contents">
+      <div class="content">
+        <div class="equipment-key">报警名称：</div>
+        <div class="equipment-value text-overflow" title="{{message.alarmInfo}}">{{message.alarmInfo}}</div>
+      </div>
+      <div class="content">
+        <div class="equipment-key">所属线路：</div>
+        <div class="equipment-value">{{message.lineName}}</div>
+      </div>
+      <div class="content">
+        <div class="equipment-key">所属系统：</div>
+        <div class="equipment-value">{{message.systemSignalName}}</div>
+      </div>
+      <div class="content">
+        <div class="equipment-key">报警级别：</div>
+        <div class="equipment-value" [ngClass]="{
+            one: message.alarmLevelName == '一级',
+            two: message.alarmLevelName == '二级',
+            three: message.alarmLevelName == '三级',
+            four: message.alarmLevelName == '四级'
+          }">
+          {{ message.alarmLevelName }}
+        </div>
+      </div>
+      <div class="content">
+        <div class="equipment-key">报警设备：</div>
+        <div class="equipment-value">{{ message.monitorEqupCode }}</div>
+      </div>
+      <div class="content">
+        <div class="equipment-key">报警次数：</div>
+        <div class="equipment-value">{{ message.alarmCount }}</div>
+      </div>
+      <div class="content">
+        <div class="equipment-key">开始报警时间：</div>
+        <div class="equipment-value">{{message.data}} {{ message.time }}</div>
+      </div>
+      <div class="content">
+        <div class="equipment-key">最后报警时间：</div>
+        <div class="equipment-value">{{ message.alarmLatestTime }}</div>
+      </div>
+      <div class="content">
+        <div class="equipment-key">恢复报警时间：</div>
+        <div class="equipment-value">{{message.alarmResetTime}}</div>
+      </div>
+      <div class="content">
+        <div class="equipment-key">报警描述：</div>
+        <div class="equipment-value"></div>
+      </div>
+    </div>
+    <div class="button" (click)="onDealAlarm(message)">报警处理</div>
+  </div>
+</div>

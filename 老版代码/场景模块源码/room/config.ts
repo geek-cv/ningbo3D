@@ -1,0 +1,36 @@
+export const config = {
+  cabinet: "机柜",
+  card: "板卡",
+  temperature: "温度",
+  humidity: "湿度",
+  switch: "开关",
+  color: "颜色",
+  ON: "开",
+  OFF: "关",
+  BLACK:"黑",
+  BLUE:"蓝",
+  normal: "正常",
+  backup: "备机",
+  abnormal: "异常",
+  fault: "故障",
+  GROUP: "GROUP",
+  interlockingRegion: "联锁区",
+  modelName: {
+    roomName: "House",
+    roofName: "diaoding",
+    cardName: "BanKa",
+    device: "Device",
+    cardLampName: "L",
+    cabinetName: "GuiTi",
+  },
+};
+
+export const boardStatusMapping = {
+  ATS: [config.fault, config.normal, null, config.backup],
+  DCS: [null, config.normal, config.abnormal, config.fault],
+  CI: [null, config.normal, config.fault, null],
+  JZ: [null, config.normal, config.fault, null],
+  LEU: [config.fault, config.normal, null, null],
+  MSS: [null, null, config.fault, config.normal],
+  POWER: [config.normal, config.fault, null, null],
+};

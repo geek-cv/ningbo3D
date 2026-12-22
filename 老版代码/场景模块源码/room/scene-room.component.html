@@ -1,0 +1,96 @@
+<!-- 加载动画 -->
+<app-loading-component [percent]="percent" *ngIf="!sceneLoaded">
+</app-loading-component>
+<div class="page three-scene">
+  <div class="mask"></div>
+  <div id="container" class="container"></div>
+
+  <!-- 左侧页面展示 -->
+  <div class="page-left">
+    <app-sidebar-left
+      (deviceNameChange)="OnDeviceNameChange($event)"
+      (dataServiceChange)="OnDataServiceChange($event)"
+      [topicCode]="topicCode"
+      [lineCode]="lineCode"
+      [lineId]="lineId"
+      [sectionId]="sectionId"
+      [environmentalMonitor]="environmentalMonitor"
+      *ngIf="!isFirstPerson"
+    ></app-sidebar-left>
+  </div>
+
+  <!-- 右侧展示面板 -->
+  <div class="page-right" *ngIf="!isFirstPerson">
+    <app-sidebar-right
+      (deviceNameChange)="OnDeviceNameChange($event)"
+      (deviceStatusListChange)="OnDeviceStatusListChange($event)"
+      [pageLevel]="currentSceneNumber"
+      [cabinetAlarmCardData]="currentCabinetAlarmCards"
+      [abnormalCabinetNames]="abnormalCabinetNames"
+      [cabinets]="cabinets"
+      [themeId]="themeId"
+      [topicCode]="topicCode"
+      [lineCode]="lineCode"
+      [lineId]="lineId"
+      [sectionId]="sectionId"
+    ></app-sidebar-right>
+  </div>
+
+  <!-- 按F开/关柜门提示 -->
+  <div *ngIf="isFirstPerson && isInteractPromptVisible" class="interact-prompt">
+    {{ interactPromptText }}
+  </div>
+
+  <!-- 板卡弹窗 -->
+  <div *ngIf="isCardShow" class="modal-card">
+    <app-device-details
+      (deviceStatusChange)="onDeviceStatusChange1()"
+      [message]="cardAlarmItems"
+    ></app-device-details>
+  </div>
+
+  <!-- 切换站点下拉框 -->
+  <div *ngIf="!isFirstPerson && currentSceneNumber == 1" class="select-button">
+    <nz-select
+      [(ngModel)]="selectedValue"
+      (ngModelChange)="switchScene($event)"
+      nzPlaceHolder="{{ selectedValue?.label }}"
+    >
+      <nz-option
+        *ngFor="let option of optionList"
+        [nzValue]="option.value"
+        [nzLabel]="option.label"
+      ></nz-option>
+    </nz-select>
+  </div>
+
+  <div
+    class="switch-perspective"
+    (click)="viewingSwitch()"
+    *ngIf="currentSceneNumber == 1"
+  >
+    <div style="margin-left: 40px">切换视角</div>
+  </div>
+
+  <div *ngIf="!isFirstPerson && isLightShow" class="wdsd-switch">
+    <div>灯显</div>
+    <nz-switch [(ngModel)]="switchLight" (click)="lampDisplay()"></nz-switch>
+  </div>
+
+  <div
+    *ngIf="!isFirstPerson && currentSceneNumber == 1"
+    class="view-button"
+    (click)="backToInitPosition()"
+  >
+    <div style="margin-left: 15px">恢复视角</div>
+  </div>
+
+  <div class="close-button" (click)="toTwoDimension()"></div>
+
+  <div *ngIf="isNameShown" #modelName class="modal-name text-overflow">
+    {{ displayModelCode }}
+  </div>
+  <div *ngIf="isTipShow" class="tips">
+    <div class="close-tip" (click)="closeTip()"></div>
+  </div>
+</div>

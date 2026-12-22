@@ -1,0 +1,63 @@
+<div class="container" style="
+    background-image: url('/assets/three/images/wholeLine/{{deviceType}}弹窗底图.png');
+  ">
+  <div class="title">
+    <div style="display: flex; align-items: center">
+      <img src="/assets/three/images/wholeLine/{{ deviceType }}icon.png" width="18" height="18" alt="" />
+      <div style="margin-left: 5px">{{ deviceType }}</div>
+    </div>
+    <div class="close" (click)="onCloseModel()"></div>
+  </div>
+  <div class="tabs">
+    <div style="display: flex">
+      <div [ngStyle]="{
+          'border-bottom': tabs == 'left' ? '2px solid #7cb9e0' : 'none'
+        }" (click)="clickToggleTabs('left')">
+        设备监测
+      </div>
+      <div class="parting-line"></div>
+      <div [ngStyle]="{
+          'border-bottom': tabs == 'right' ? '2px solid #7cb9e0' : 'none'
+        }" (click)="clickToggleTabs('right')">
+        设备详情
+      </div>
+    </div>
+  </div>
+
+  <div class="content" *ngIf="tabs == 'left'">
+    <div class="custom-scrollbar" style="height: 180px;">
+      <div class="table-row" *ngFor="let item of deviceMonitor">
+        <div class="row-left">
+          <div class="key">{{item.pointName}}:</div>
+          <div class="value">{{ item.currentValueRemark }}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="content" *ngIf="tabs == 'right'">
+    <div class="table-row">
+      <div class="key">设备名称:</div>
+      <div class="value">{{devieDetail.equipmentName}}</div>
+    </div>
+    <div class="table-row">
+      <div class="key">运维组织:</div>
+      <div class="value">{{devieDetail.orgName}}</div>
+    </div>
+    <div class="table-row">
+      <div class="key">生产单位:</div>
+      <div class="value">{{devieDetail.manufacturer}}</div>
+    </div>
+    <div class="table-row">
+      <div class="key">信号系统:</div>
+      <div class="value">{{devieDetail.signalSystemName}}</div>
+    </div>
+    <div class="table-row">
+      <div class="key">设备类型:</div>
+      <div class="value">{{devieDetail.equipmentTypeName}}</div>
+    </div>
+    <div class="table-row">
+      <div class="key">设备型号:</div>
+      <div class="value">{{devieDetail.modelId}}</div>
+    </div>
+  </div>
+</div>
