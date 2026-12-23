@@ -5,6 +5,10 @@
 ## 当前状态
 
 - 更新时间：2026-12-23
+- **柜子生成方式已成文（12-23）**：`规则规范/宁慈柜子生成方式.md`——端到端流程总览（柜位 DWG→gen_eqr_real/朝向 ZHENGMIAN→朝南、柜内板卡两代流程：样板站 build_cabinet_interiors+build_scene_interiors 与现行六表逐行重建 package_top_down_slots→package_table_rooms→make_field_package、灰板/透明门/单柜对齐、模型登记修复、验收清单与红线）。与既有 4 份规范互引不重复：板卡细则看《宁慈设备室板卡规则》、JSON 写法看《宁8格式场景JSON生成规范》、单柜差异看《宁8与宁慈单柜JSON对照》。
+- **12-23 包 vs 12-21 包差异定案+板卡不渲染定性（12-23 核）**：解包逐项对比（新=现场更新包20261223.zip，旧=12-21 板卡绑定透明门部署包）。差异全部来自六表逐行重建，属有意变更：① 新增 19 套 `NC_Gray_*` 灰板（全新 ID，GLB 已验证=原板同几何+灰材质 0.32），1422 块灰板全部换挂新 ID；② 1141 个无类型卡位按表清空（潮塘 546→383 子件、全国 5229→4088；潮塘 FDB_1_10/JZB_1_16·17/SCB_1_16·17 五块板被移除是因潮塘 jz 表该 5 行类型为空，同编号在慈溪表有类型故仍在——核对 CSV 结果列=空位「移除原实体」）；③ 74 多层柜 4701 子件 Y 翻转小槽号在上；④ 2627 条正常绑定 ID/code/XZ 不变。**包内自洽**（72 模型文件齐全、_index/_list 含全部灰板 ID、visible=true）。**板卡不渲染定性**：1422 灰板要求现场模型库按 ID 合并这 19 套新模型+两个索引——与「现场 500 报错」条同根因（现场 `/3d/models/` 与索引不配套），修好后还须清浏览器 IndexedDB 坏缓存；1141 空位是设计内留空非故障；本地编辑器索引（323 条）与线上 8090 索引（184 条，已 SSH 实测 13 站场景引用 0 缺失但无灰板 ID）都没有灰板，把 12-23 场景丢进这些环境灰板必然不渲染；另 12-23 包顶层多一层 `更新包20261223/` 目录（12-21 透明门包 models/ 在 zip 根），按 zip 根找 models/ 的部署脚本会扑空。
+- **核验版包与潮塘接口 ID 已核（12-23）**：`更新包/宁慈更新包20261223/宁慈设备室-现场更新包20261223-核验版.zip`（SHA-256 `fe3ab839…129c082a`，与根目录同名副本逐字节一致；与主包 `da3b2458…` 不同但潮塘场景 JSON 逐字节一致）。`接口/1.txt` 352 行（351 唯一码，theme `NC_CTZ_SBF3D_M1`）比对包内潮塘场景：**命中 143（全部为柜内子件），与 12-22 三方交集口径完全一致**；缺失 208 = S12×155 + 无线/RRU×46 + 柜体级(MainCabinet/ExtendCabinet)×2 + 柜级灯/回路×5（CTZDSC_11/12LDWZT、CTZ1_GZ、JZJG_1、JZJG_1_jg_status）。全部属已知设计内缺项（网络类不在设备室场景、柜级点无板卡实体），非 12-23 包丢码。比对工具固化 `编辑工具3.0/scripts/check_interface_ids.py`，明细 `接口/接口与包ID比对-潮塘站.md`。
+- **现场 500 报错已定位（12-23，待现场执行）**：现场（192.168.1.20 老版引擎）`GET /3d/models/isomal` 返回 500 + GLTFLoader "Unsupported asset"。根因：现场 `/3d/models/` 缺该文件或 `_list.json` 与模型目录不配套（服务端把 JSON 错误体当响应返回）；老引擎 `loadWithIndexedDb` 不判 response.ok，错误体被当 GLB 解析并**永久缓存进 IndexedDB（localforage）**——服务器修好后浏览器必须清站点数据，否则继续读坏缓存。修复=按 id 合并最新现场包 models/ 三件套 + 清缓存。详见工作日志 12-23「定位现场 /3d/models 500」条。
 - **宁慈柜壳已与宁8对齐（12-23 复核）**：186 台宁慈单柜柜壳 100% 为宁8同款 4 种（c6d3c87f×116/3414ac9d×40/268cea06×21/84e3c117×9）；唯一「宁8有宁慈无」是 `68dff62b`(SJDB_GuiTi)×7（三级等保/智能运维机柜1·2/智能运维柜01·02/ATS柜01·02，宁慈无此柜型）。仍存 4 点用法差异（**均为有意设计，依据已写入对照文档第 8 节**）：① 平铺——2 层嵌套在宁8 仅 4/32 份模板有，宁8 整室权威场景与两份定稿规范均要求平铺、禁止槽位 GROUP；② scale≠1——有意的尺寸拟合：同一 GLB 固有尺寸按宁8 实柜（高 2.25/2.3m），宁慈缩放后为图纸实测尺寸（高 2.52/2.82m），强行 [1,1,1] 会导致排深/柜间距全部错位；柜型种类命名、空柜（宁慈 47 台 / 宁8 0 台）。详见 `规则规范/宁8与宁慈单柜JSON对照.md` 第 8 节。
 - **新老场景模块渲染/交互对照（12-23 已核）**：老版（`老版代码/场景模块源码`，Angular）是业务播放器——三层 scene 叠画（autoClear=false）、TourControls 第一人称（WASD+碰撞+F 键开门）、点柜克隆弹出 scene2/scene3 下钻、`boardCardMap[code]`+`itemId.split("-")[1]` 监测匹配、告警包围盒染色（正常 0x98fb98/故障 0xcd5c5c/备机 0xb5d41a）、wholeLine 有 UnrealBloom；新版（`编辑工具3.0`，Vue3）是编辑器——单场景按需渲染（静止即停）、OrbitControls+TransformControls、门名正则自动铰链 ±105° 动画与"机柜"开关状态回调双路、无监测/告警/第一人称/下钻。两边消费同一套 v1 场景 JSON 与 stateAspects/defaultStateSettings 状态机制（"开关"互通）；新版内部角度制、导出 toWireScene 转弧度+targetPosition，老版直接按弧度 wire 格式渲染。要在 3.0 复刻业务端体验需补三块：第一人称漫游、三层下钻弹窗、监测染色告警。
 - **更新包统一目录（12-23 定）**：工作区根 `更新包/`——`宁慈更新包<日期>/` 子目录 + 历史散包（更新包20261219.zip、宁慈线-信号设备室与模型-20261216.zip、ningci-room-models-20261218.zip）；**以后新出包一律放这里**，6 个脚本默认输出路径已改指该目录；models(2).zip、图纸/客户资料压缩包不属更新包，不挪。
@@ -86,6 +90,48 @@
   - 旧引擎离线单柜截图（`scripts/shot_cabinet.mjs`，隔离渲染不受上条限制）：柜体正面轴按模型系取（JCG 系局部 -x、GuiTi/ATS 系 +z，`FRONT` 可改）；GuiTi_48U_ChangSha 门/玻璃网格名是 `网格`/`网格_1`，用 `DOOR_RE='^网格(_1)?$'` 隐藏，`/men|door|门/i` 零命中；运行时 `cab.children[0]` 是 GLB 根 `Scene`，doc children 对应 child[1..]，**按 name/code 匹配勿按下标**；`page.evaluate` 传参不能带 Set；IDE 读大 PNG 偶发上传失败，转 jpg 再读
 
 ## 工作日志（新的在上）
+
+### 2026-12-23 撰写柜子生成方式文档
+- 任务：把当前柜子生成方式写成文档放 `规则规范/`，已有重复文件则改为补充。
+- 做法：通读既有 4 份规范（板卡规则/宁8 JSON 规范/单柜对照/需求文档）确认分工——均不讲端到端链路，属空缺非重复；再核对 scripts/README 与关键脚本头（gen_eqr_real/build_cabinet_interiors/build_scene_interiors/package_top_down_slots/package_table_rooms/bind_room_boards/patch_window_glass/gray_board_assets/sync_ningci_room_models）还原真实流程。
+- 改动：新增 `规则规范/宁慈柜子生成方式.md`（柜位/柜内两代流程/灰板/柜壳口径/模型登记/验收/红线，与既有文档互引）；WORKLOG 当前状态加一条。
+- 验证：文档中脚本名、参数、统计数（2627/1422/1141/622、186 柜/4088 子件/72 模型、c6d3c87f×116 等）逐项对照 WORKLOG 与脚本源码；无代码改动不需跑测试。
+- 遗留：无。
+
+### 2026-12-23 定位详情接口 /theme/item/equipment 报错
+- 任务：现场点板卡弹详情报错（`/gateway/imss-system/theme/item/equipment/e045cf1e918048468fd2a5cb8a9129ea/DC_CI2_DC_I_3_1_3`），核板卡 ID 是否与接口文档对上。
+- 做法：① 解析文档《与3D接口说明0325.docx》9 个接口；② 验证项点号 `DC_CI2_DC_I_3_1_3` 三方存在性（1.txt itemId 中段=「CI板卡50」、核验版包潮塘联锁执行柜_3/BanKa_CI_DC 子件 modelId 300a1bd8）；③ 解 `用户交付/拷贝到本地调试数据.zip`（文件名需 cp437→gbk 修正）得平台 web 源码，走读调用链：sidebar-right `requestDeviceData` → `QueryMonitorRoomDeviceStatusData(themeId, code)` → POST `/theme/item/equipment/{code}/{name}`（monitoring.service.ts L935），themeId 取自 `getTopicBySectionAndStationAndType` 的 `topic.id`（scene-room.component.ts L1027）。
+- 改动：无代码改动，仅诊断。
+- 验证：**板卡 ID 本身三方一致，前端拼 URL 正确，报错与 3D 数据无关**。本机访问 192.168.1.206 不通（HTTP 000）无法复现取响应体；themeId `e045cf1e…` 在工作区无出处，真伪待现场核。列表接口按 themeCode 查得到 352 点（含该码），说明 themeCode 维度点表全；详情接口走 themeId 维度，嫌疑=topic 注册表里的 id 不是潮塘主题当前 id，或后端 item 配置表缺该主题项点。
+- 遗留：现场三步——① 贴该请求状态码+响应体（404 主题不存在→themeId 错；项点不存在→后端补点表；500→看服务端日志）；② 后端 `SELECT id,theme_code FROM theme WHERE theme_code='NC_CTZ_SBF3D_M1'` 与 e045cf1e… 比对；③ 若 id 不符改平台 topic 配置。
+
+### 2026-12-23 对比最新部署包与旧包并定性板卡不渲染
+- 任务：回答"最新版部署包和之前的部署包有没有区别、为什么板卡渲染不出来"。
+- 做法：解包 `/tmp/pkg-cmp`（新=宁慈设备室-现场更新包20261223.zip 235 文件，旧=宁慈更新包20261221/…板卡绑定透明门部署包.zip 178 文件）逐项对比：模型目录 diff、`_index/_list` ID 集合 diff、潮塘等 13 站场景 JSON 按叶子/按 code 全量对比、NC_Gray GLB 二进制解剖（mesh/primitives/材质）、核对 CSV `结果` 列分布复核；另 SSH 线上 8090 实测索引与 13 站场景引用完整性、核对本地编辑器索引。
+- 改动：仅 WORKLOG（无代码改动）。
+- 验证：差异=① 19 套 NC_Gray_* 灰板新 ID（1422 块换挂，GLB 与原板同几何+灰材质，有效）；② 1141 无类型卡位清空（潮塘 546→383；潮塘 FDB_1_10/JZB_1_16·17/SCB_1_16·17 移除系潮塘 jz 表该 5 行类型为空，同编号慈溪有类型仍在）；③ 4701 子件 Y 翻转；④ 2627 正常绑定不变。包内 _index/_list/GLB 齐全自洽。不渲染定性：灰板需现场按 ID 合并 19 套新模型+两索引（与"现场 /3d/models 500"同根因），且修后必须清浏览器 IndexedDB 坏缓存；本地编辑器（323 条）与线上 8090（184 条）索引均无灰板 ID，直接导入 12-23 场景灰板必不渲染；12-23 包顶层多 `更新包20261223/` 目录，按 zip 根取 models/ 的部署脚本会扑空。
+- 遗留：现场待执行"合并模型+清缓存"（见「现场 500 报错已定位」条）；若需在 3.0 编辑器预览 12-23 场景，需先补 19 套灰板进 `public/models/` + 索引（未做）。
+
+### 2026-12-23 比对核验版包与潮塘接口 ID
+- 任务：核 `接口/1.txt`（潮塘 352 行监测响应）与核验版部署包的 ID 是否对上。
+- 做法：解析 itemId 取 `theme-业务码-动作` 中段；从核验版 zip 直读潮塘场景收集全部 `code`；双向比对并分类缺失项。比对脚本固化 `编辑工具3.0/scripts/check_interface_ids.py`（参数：txt、zip、站名）。
+- 改动：`编辑工具3.0/scripts/check_interface_ids.py`（新增）；`接口/接口与包ID比对-潮塘站.md`（明细产物）。
+- 验证：352 行/351 唯一码，**命中 143 且全部为柜内子件**，与 12-22《设备室板卡ID与潮塘接口核对.md》三方交集 143 完全一致；缺失 208 = S12×155+无线RRU×46+柜体级×2+柜级灯/回路×5，均为已知设计内缺项。另核：两处核验版 zip SHA 一致 `fe3ab839…082a`；核验版与主包 `da3b2458…` 潮塘场景 JSON 逐字节一致。
+- 遗留：MSS 78 项与 ATS 2 项接口未返回（待接口方确认主题点表）；联调详情接口需现场 `topic.id`。
+
+### 2026-12-23 定位现场 /3d/models 500 与 GLTFLoader 报错
+- 任务：诊断现场（192.168.1.20，老版 Angular 引擎）部署后控制台报 500 与 "Unsupported asset"。
+- 做法：走读老版源码定位加载链路：场景节点 `modelId` → 现场 `_list.json` 经 `idToName` 转名 → `/3d/models/<name>.glb`（`loadWithIndexedDb`）与 `<name>.json`（`readDeviceStatus`）。根因：现场 `/3d/models/` 缺文件或 `_list.json` 与模型目录不配套，服务端对 `isomal` 请求返回 500（JSON 错误体）；`loadWithIndexedDb`（老版 utils index.ts L495-523）不判 `response.ok`，把 500 错误体当 GLB 喂给 GLTFLoader → "Unsupported asset. glTF versions >=2.0 are supported."（次生错误，非模型版本问题）；且 `setItem` 把错误体永久缓存进 IndexedDB，服务器修好后同浏览器仍读坏缓存。踩坑提示：GLTFLoader 该报错文案有误导性，实义是"解析到的内容不是合法 glTF2"。
+- 改动：无代码改动，仅诊断；WORKLOG 更新。
+- 验证：本机源码走读；抽查 12-23 现场包 `_list.json`（格式 `[{id,name}]`，无 "isomal" 条目）→ 该名字来自现场旧库/混合部署，与 12-22 发现的"现场 _list.json 是老库缺 NC_Window_*"同类问题。
+- 遗留：现场执行——①按 id 合并最新现场包（`更新包/宁慈更新包20261223/宁慈设备室-现场更新包20261223.zip`）models/ 三件套，勿整文件覆盖两张索引；②浏览器清一次站点数据（清 IndexedDB/localforage）再强刷；③拿到现场完整 URL 与 `_list.json` 后可精确定位缺失 id 清单。
+
+### 2026-12-23 评估部署更新包是否需要重新生成
+- 任务：检查 12-23 现场包要不要重出。
+- 做法：复核主包 SHA 与 WORKLOG 记录一致性；扫包内 13 站柜壳分布与 _index；检查两仓库工作区状态；梳理包生成后全部改动是否触及包输入。
+- 改动：仅本日志（无代码改动）。
+- 验证：**结论=不必要**。① 主包 SHA-256 `da3b2458…50a09ebed` 与生成记录一致，包后未动；② 包生成后的改动（单柜样例对齐、更新包归拢、编号/槽位审计）均不触及包输入（12-22 透明门基线+六表+流水线口径），单柜样例不在包内；③ 包内 13 站柜壳全为 NC_Window_* 透明门系（联锁开关柜=e71d7188），_index 72 模型含 e71d7188 不含 c6d3c87f；④ 编号/槽位/静态三重验证已过。已向用户说明：单柜样例（c6d3c87f 实心）与整站（e71d7188 透明门）柜壳不同是用途差异；若要现场单柜模板应出附加包，若要整站换实心柜壳须确认（会失去透视）。
+- 遗留：附加单柜包与整站联锁开关柜换壳两项均待用户表态，未执行。
 
 ### 2026-12-23 解释平铺与 scale 差异的依据并落档
 - 任务：回答"为什么宁慈全平铺、scale 也不和宁8 保持一致"，结论落文档。
