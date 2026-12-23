@@ -84,6 +84,13 @@
 
 ## 工作日志（新的在上）
 
+### 2026-12-23 宁慈单柜样例对齐宁8风格
+- 任务：用户指令"柜子 板卡这些都帮我和宁8保持一致"（对象：`samples/ningci-cabinets/` 186 份单柜样例）。
+- 做法：新增 `scripts/align_single_cabinets_to_ning8.py`（幂等）：① 9 台联锁开关柜柜壳 e71d7188→c6d3c87f（scale 取 116 台 c6d3c87f 单柜众数 [1.0479,1.0959,0.6930]，rot=0；该 9 台本来是空柜，换壳无内容风险）；② 递归删除 specialAttribute（5193 节点，145 份文件变化）；③ 柜体 defaultStateSettings 按权威口径重写——踩坑：先按 `public/models/ATS_GuiTi.json` sidecar 重写会删掉「颜色」aspect，实测 **sidecar 与 `_index.json` 不一致、编辑器运行时从 `_index.json` 读模型元数据**，c6d3c87f 正确 settings=`[{开关:关},{颜色:蓝}]`，遂改为以 `_index.json` 为权威重跑纠正。板卡不换：12-22 已按 `ning8_selection.csv` 完成有确认对应的选型，其余为未确认保留件等客户资料，不猜换。
+- 改动：`编辑工具3.0` 186 份单柜 JSON、`scripts/align_single_cabinets_to_ning8.py`（新增）、`scripts/README.md`；根仓库 `规则规范/宁8与宁慈单柜JSON对照.md`（增第 7 节对齐记录）、本日志。
+- 验证：复跑幂等 0 变更；柜壳收敛为宁8 同款 4 种（c6d3c87f×116/3414ac9d×40/268cea06×21/84e3c117×9）；specialAttribute 残留 0；柜体 settings 与 `_index` stateAspects 不对齐数 0；深度保持 1 层、79 份空柜保持空柜；板卡子件逐个未动。
+- 遗留：未做实机渲染抽验（换壳 GLB 与 116 台在用单柜同款，风险低）；`public/models/` 部分模型 sidecar 与 `_index` 的 stateAspects 不一致属仓库预存问题未清理；宁8机柜目录 15 个 meta 未随复制进 `samples/ning8-cabinets/`。
+
 ### 2026-12-23 宁8与宁慈单柜JSON对照
 - 任务：比较 `宁8全景车站/信号设备室/机柜/` 32 份单柜 JSON 与 `samples/ningci-cabinets/` 186 份宁慈单柜有无区别。
 - 做法：Python 探针全量统计 218 份 JSON 的顶层键、cameras/boundingBox、柜壳与子件 modelId 集合及交集、children 深度、code/specialAttribute、柜型号命名、meta 配套。
