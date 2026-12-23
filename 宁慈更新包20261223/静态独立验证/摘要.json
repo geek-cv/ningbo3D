@@ -1,0 +1,15 @@
+{
+  "package": "/Users/sun/Desktop/program/ningbo3D/宁慈更新包20261223/宁慈设备室-现场更新包20261223.zip",
+  "sha256": "da3b2458dfb87cd7af7907e403615a5dbecef6c83d93f25d081a72150a09ebed",
+  "source": 5815,
+  "bindings": 2627,
+  "geometry": 4088,
+  "absent": [
+    "新城大道站",
+    "梅堰站",
+    "永茂路站",
+    "观海卫站"
+  ],
+  "errors": [],
+  "scope": "基础取证；未裁决新包逐行实体/空位、层序、灰板或柜内非板卡差异"
+}
