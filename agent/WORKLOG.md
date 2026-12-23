@@ -84,6 +84,13 @@
 
 ## 工作日志（新的在上）
 
+### 2026-12-23 宁8与宁慈单柜JSON对照
+- 任务：比较 `宁8全景车站/信号设备室/机柜/` 32 份单柜 JSON 与 `samples/ningci-cabinets/` 186 份宁慈单柜有无区别。
+- 做法：Python 探针全量统计 218 份 JSON 的顶层键、cameras/boundingBox、柜壳与子件 modelId 集合及交集、children 深度、code/specialAttribute、柜型号命名、meta 配套。
+- 改动：新增 `规则规范/宁8与宁慈单柜JSON对照.md`；本日志。
+- 验证：格式层基本同源（顶层 5 键/单柜实例/无 closedDoorYaw 一致）；柜壳选型对齐后 4/5 种同 ID（c6d3c87f/3414ac9d/268cea06/84e3c117），联锁开关柜例外（宁慈 e71d7188 透明壳 vs 宁8 68dff62b SJDB_GuiTi）；实质差异——宁慈节点多带空 `specialAttribute` 键、宁8 有 4 份 2 层嵌套模板（LTE/DCS 机组）而宁慈全平铺、子件模型交集仅 LEU_KB 1 个、柜型号同名仅 5 种、宁8 带 15 个 meta 而宁慈无 meta 无封面。
+- 遗留：宁8机柜目录 15 个 meta 未随复制进 `samples/ning8-cabinets/`；空名 `.json` 异常文件来历未查；如需单柜模板交付（附加包）待用户定用途。
+
 ### 2026-12-23 按规范重新生成宁慈线13站部署包
 - 任务：12-22 三个部署包从磁盘丢失（未入 git），按《宁慈设备室板卡规则》《宁8格式场景JSON生成规范》重新生成宁慈线部署包。
 - 做法：① 从根仓库 git `3630d3a4` 恢复上游基线——「绑定透明门部署包」（72,906,608 B 与记录一致）与「玻璃门含潮塘绑定包」（SHA `52bd929a…` 与记录一致）；② 发现当前 `public/samples/信号设备室-*.json`（12-22 选型对齐后）与 `public/models/_index.json`（LEU_KB/ATS_GuiTi/CI_KBB 3 个 ID 改名、29 个旧 ID 缺失）和流水线不兼容，出包期间临时 `git checkout 71ab470 -- public/models/_index.json 'public/samples/信号设备室-*'`，跑完还原，预览不受影响；③ 依次跑 `package_top_down_slots.py` → `package_table_rooms.py` → `make_field_package.py`（--date 20261223，--old-zip 玻璃门含潮塘包，--notes 本版说明-20261223.md）；④ `make_field_package.py` 适配「逐行重建核对」CSV 新口径（旧代码只认已修正/原已对应，会算出绑定 0 并指向不存在的 CSV），核对 CSV 按文件名含「逐行重建核对」识别；`qa_room_board_static.py` 加 `--base` 外部基线参数（12-22 固定基线哈希已无法校验）。
