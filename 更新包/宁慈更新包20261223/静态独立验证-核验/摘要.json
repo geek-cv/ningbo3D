@@ -1,0 +1,15 @@
+{
+  "package": "/Users/sun/Desktop/program/ningbo3D/更新包/宁慈更新包20261223/核验-六表逐行重建部署包.zip",
+  "sha256": "06979fca6956752c041bbbcd8f45ddc38fb02d42646006862c62f87ef5a2e8f9",
+  "source": 5815,
+  "bindings": 2627,
+  "geometry": 4088,
+  "absent": [
+    "新城大道站",
+    "梅堰站",
+    "永茂路站",
+    "观海卫站"
+  ],
+  "errors": [],
+  "scope": "基础取证；未裁决新包逐行实体/空位、层序、灰板或柜内非板卡差异"
+}
