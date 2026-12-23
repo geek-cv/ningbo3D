@@ -87,7 +87,7 @@
 ### 2026-12-23 按规范重新生成宁慈线13站部署包
 - 任务：12-22 三个部署包从磁盘丢失（未入 git），按《宁慈设备室板卡规则》《宁8格式场景JSON生成规范》重新生成宁慈线部署包。
 - 做法：① 从根仓库 git `3630d3a4` 恢复上游基线——「绑定透明门部署包」（72,906,608 B 与记录一致）与「玻璃门含潮塘绑定包」（SHA `52bd929a…` 与记录一致）；② 发现当前 `public/samples/信号设备室-*.json`（12-22 选型对齐后）与 `public/models/_index.json`（LEU_KB/ATS_GuiTi/CI_KBB 3 个 ID 改名、29 个旧 ID 缺失）和流水线不兼容，出包期间临时 `git checkout 71ab470 -- public/models/_index.json 'public/samples/信号设备室-*'`，跑完还原，预览不受影响；③ 依次跑 `package_top_down_slots.py` → `package_table_rooms.py` → `make_field_package.py`（--date 20261223，--old-zip 玻璃门含潮塘包，--notes 本版说明-20261223.md）；④ `make_field_package.py` 适配「逐行重建核对」CSV 新口径（旧代码只认已修正/原已对应，会算出绑定 0 并指向不存在的 CSV），核对 CSV 按文件名含「逐行重建核对」识别；`qa_room_board_static.py` 加 `--base` 外部基线参数（12-22 固定基线哈希已无法校验）。
-- 改动：`编辑工具3.0` `scripts/make_field_package.py`、`scripts/qa_room_board_static.py`、`scripts/README.md`；根仓库新增 `宁慈更新包20261223/`（现场包+自上而下包+六表重建包+核对 CSV+本版说明+静态独立验证证据）、恢复 `宁慈更新包20261221/` 2 个 zip、本 WORKLOG。
+- 改动：`编辑工具3.0` `a747a48`（scripts/make_field_package.py、scripts/qa_room_board_static.py、scripts/README.md，已推 gitee）；根仓库 `301c0fb8`（新增 `宁慈更新包20261223/`、恢复 `宁慈更新包20261221/` 2 个 zip、本 WORKLOG，已推 GitHub main）。
 - 验证：三步内置断言全过——top-down 统计 4701 子件/74 多层柜/2627 绑定/9 站与 12-22 记录逐字一致；重建 Counter 2627 正常+1422 灰板+1141 空位+622 缺柜+3 实体未绑定+1663 非本站与规则 §8 一致；现场包 13 站/186 柜/4088 子件/72 模型/55 引用 id 与 12-22 静态复核一致；`qa_room_board_static --base` 独立复核 0 项基础差异（5815 行/2627 绑定/4088 几何/4 无表站逐字节一致）。现场包 SHA-256 `da3b2458dfb87cd7af7907e403615a5dbecef6c83d93f25d081a72150a09ebed`，235 条目全带 UTF-8 文件名标志。
 - 遗留：包未部署、未在线联调；缺柜 622 行、实体未绑定 3 行仍待客户补资料；zip 时间戳导致与丢失的 12-22 包字节级 SHA 不同（数据级等价由断言与独立验收保证）。
 
